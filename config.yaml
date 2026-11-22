@@ -16,7 +16,7 @@ models:
   draft: "deepseek/deepseek-v4.1-flash"
 
 budget:
-  max_api_spend_eur: 15
+  max_api_spend_eur: 5
 
 tolerances:
   price_pct: 0.02            # auto-accept price changes up to 2% ...

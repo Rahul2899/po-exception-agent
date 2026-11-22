@@ -1,0 +1,13 @@
+supplier_id,name,country,currency,language
+S01,Veltmann Stahlhandel GmbH,DE,EUR,de
+S02,Hartwig Verbindungstechnik GmbH,DE,EUR,de
+S03,Sonnreuther Verpackungen KG,DE,EUR,de
+S04,Kellerbauer Zutaten GmbH,DE,EUR,de
+S05,Alpenrad Metallwaren GmbH,AT,EUR,de
+S06,Donauwerk Handels GmbH,AT,EUR,de
+S07,Van der Kolk Staalhandel B.V.,NL,EUR,de
+S08,Zuiderzee Packaging B.V.,NL,EUR,en
+S09,Kowalczyk Metal Sp. z o.o.,PL,EUR,en
+S10,Baltica Foods Sp. z o.o.,PL,EUR,en
+S11,Ashford & Pell Fixings Ltd,GB,GBP,en
+S12,Thornbury Wire & Sheet Ltd,GB,GBP,en

@@ -82,3 +82,26 @@ A "10 GeneralMind alternatives" article by Lleverage lists Lleverage, Ventura (s
 - Senior AI Engineer job ad: https://join.com/companies/generalmindcom/16939853-senior-ai-engineer-all-genders
 - Third-party listings: https://www.softwareadvice.co.uk/software/559671/GeneralMind and https://www.getapp.com.au/software/2105781/generalmind
 - Competitor blog: https://www.lleverage.ai/company/blog/10-generalmind-alternatives-in-2026
+
+## Their product demo, as seen in one screenshot ("AI PO Creation" screen)
+Source: a screenshot of their interactive demo, supplied by Raul on 22 Nov 2026. Their site is rendered with JavaScript and cannot be read by our tools, so only what is visible in that image is recorded. Demo data, not real customer data.
+- **Shell:** product name "GeneralMind", workspace "Procure to Pay", company code selector (Germany 2310), language selector (EN), "Start tour" button, an **AutoPilot toggle** (off), and a "+ New PO" button.
+- **Left navigation, four groups:**
+  - Purchase Orders: RFQs, PO Creation, **PO Confirmation**, PO Follow Up.
+  - Inbound Logistics: Freight Tracking, Quality, Customs.
+  - Invoices and Claims: AP Processing, AP Freight, 4 Way Match, Claims.
+  - Command Center: Open Actions, Emails, X Way Match, DocPilot, **Shared Memory**.
+- **User chip:** a named AP clerk with a stage label (Stage 1).
+- **This screen:** tabs "All Suppliers (4)", "All PO Draft Lines (6)", "Emails (56)". Four summary cards: suppliers, total POs, POs pending review, POs sent to vendor. A search box (PO, supplier, demand ref) and filters: Supplier, Status, Demand Source, More Filters.
+- **Table, one row per supplier:** supplier name and short code with an "Open items" link; vendor type (Distributor, Manufacturer, Wholesaler); the latest inbound email with subject, date and a **channel tag (EDI, PORTAL, EMAIL)**; an email category ("PO Creation"); PO value in EUR; a "Next action" button ("View PO Lines"). Pagination with rows per page.
+
+### What this suggests for our project (our reading, not facts from them)
+- Our project is the **PO Confirmation** module of that menu. We have not seen that screen, which is the one that matters most.
+- **AutoPilot** looks like a global or per-scope switch between manual and automatic handling. Our counterpart is the per-supplier mode `review` / `auto` in the gated learning loop.
+- **Shared Memory** may be where learned supplier knowledge lives. Our counterpart is supplier profiles and decision traces. This is a guess.
+- The work is organised **per supplier, with the channel (email, EDI, portal) shown on each message**. A per-supplier inbox with a visible channel tag and a "next action" column is a pattern worth considering for our UI. Copy the idea, not the design (SPEC guardrail 2: no GeneralMind branding or look).
+- The demo's own data looks inconsistent (a "Dispute" email subject filed under "PO Creation"). Do not read detail into the sample data.
+- Supplier names in the demo must not be reused in our data (SPEC guardrail 1).
+
+### Still missing
+Screenshots of: the PO Confirmation screen, Open Actions, Emails, Shared Memory, DocPilot, and each step of "Start tour".

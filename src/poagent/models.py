@@ -51,6 +51,35 @@ class ConfirmationExtract(BaseModel):
     notes: list[str]  # free-text remarks found in the document
 
 
+class Material(BaseModel):
+    """One of our materials. `criticality` sets how late a delivery may be."""
+
+    material_id: str
+    category: Literal["steel", "fastener", "packaging", "food"]
+    description_de: str
+    description_en: str
+    unit: Literal["PCE", "KG", "TNE"]  # canonical unit
+    criticality: Literal["A", "B", "C"]
+    base_price: Decimal  # EUR per canonical unit
+
+
+class Supplier(BaseModel):
+    supplier_id: str
+    name: str
+    country: str
+    currency: str
+    language: Literal["de", "en"]  # the language this supplier usually writes in
+
+
+class Alias(BaseModel):
+    """How one supplier names one of our materials (its own code and wording)."""
+
+    supplier_id: str
+    material_id: str
+    supplier_item_code: str
+    supplier_description: str
+
+
 class POLine(BaseModel):
     line_no: int
     material_id: str
