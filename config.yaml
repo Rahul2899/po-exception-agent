@@ -1,0 +1,71 @@
+# All tunable values live here. Code reads them; nothing is hard-coded.
+# Re-check model IDs and prices at https://openrouter.ai/models before the first paid run.
+
+llm:
+  base_url: "https://openrouter.ai/api/v1"
+  timeout_s: 60
+  max_retries: 3
+  cache_dir: ".cache/llm"
+
+models:
+  # Cheapest-tier models (USD per 1M tokens in/out, checked on openrouter.ai, 2026-11-21).
+  # Two different model families, so the two extraction passes are independent.
+  # Pin dated or versioned IDs, not "~...-latest" aliases, so eval runs stay reproducible.
+  extract_primary: "deepseek/deepseek-v4.1-flash"     # 0.05 / 0.199
+  extract_secondary: "qwen/qwen3.5-flash-02-23"       # 0.065 / 0.26
+  draft: "deepseek/deepseek-v4.1-flash"
+
+budget:
+  max_api_spend_eur: 15
+
+tolerances:
+  price_pct: 0.02            # auto-accept price changes up to 2% ...
+  price_abs_line_eur: 50     # ... and up to 50 EUR per line total
+  date_late_working_days: 2  # auto-accept deliveries up to 2 working days late
+  date_max_delay_days:       # hard limit by material criticality; beyond it the alert is "escalate"
+    A: 7
+    B: 14
+    C: 30
+
+dates:
+  kw_default_weekday: "friday"   # which day a calendar week ("KW 14") is recorded as
+  default_locale: "dmy"          # day before month, unless the supplier profile says otherwise
+
+routing:
+  auto_accept_min_confidence: 0.90   # tune on dev split only
+
+suggest:
+  history_window: 3                  # past decisions shown in the suggestion panel
+
+learning:
+  start_mode: "review"
+  promote_min_cases: 20
+  promote_max_edit_rate: 0.05
+  audit_sample_rate: 0.10            # share of auto-accepted lines still shown to a human
+  rule_proposal_min_repeats: 3
+
+monitoring:
+  baseline_weeks: 4
+  min_cases: 20
+  edit_rate_jump_factor: 3.0
+  calibration_gap_points: 5
+  rubber_stamp_seconds: 2
+
+matching:
+  fuzzy_min_score: 85                # rapidfuzz token_set_ratio, 0-100
+
+units:
+  equivalents:
+    "Stk": "PCE"
+    "St.": "PCE"
+    "Stück": "PCE"
+    "pcs": "PCE"
+    "pc": "PCE"
+    "kg": "KG"
+    "t": "TNE"
+  conversions:
+    "TNE->KG": 1000
+
+data:
+  seed: 42
+  root: "data"

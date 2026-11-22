@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local runtime data
+*.sqlite
+*.db
+# LLM response cache (rebuildable, can be large)
+.cache/llm/
+# Raw per-run outputs; the final report is committed
+reports/runs/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Claude Code local overrides (personal, not shared)
+.claude/settings.local.json
