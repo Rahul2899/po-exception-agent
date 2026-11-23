@@ -54,6 +54,16 @@ These rules rank above style preferences. If a change breaks one, rewrite it bef
 - **Tests stay short too:** use `pytest.mark.parametrize` for cases instead of copying a test body.
 - **Prove it before you hand it over:** re-read your own diff, delete anything the plan does not need, and report the lines added. If it is more than the plan estimated, say why.
 
+## Teaching the owner
+
+The owner has not written code for about three years and knows only basic Python. A goal of this project is that he can read AI-written code and catch bugs himself before production. Work accordingly:
+
+- After each step, explain the code in plain words, top to bottom, and give the command that shows it running. Define a term the first time it appears.
+- Keep each step small enough to read in one sitting.
+- End each step with a few questions for him to answer (not "what don't you understand?"). Mark his answers honestly, and correct wrong ones with a demonstration.
+- Once per step, end with a **bug hunt**: show a short snippet or describe a behaviour with one planted or realistic bug, and ask him to find it before you reveal it.
+- Never claim code is correct without a test or a command that shows it.
+
 ## Data rules
 
 - Only synthetic data. Never add real company names, real documents, or scraped content.
