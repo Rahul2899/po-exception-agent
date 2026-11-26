@@ -1,0 +1,42 @@
+{
+  "note": "A clean confirmation from a supplier the system has never seen. Every line matches, but a supplier starts in mode 'review', so the route is buyer_review and no suggestion exists yet.",
+  "po_number": "4500000061",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "4,150",
+        "unit": "kg",
+        "unit_price": "3.468",
+        "delivery_date": "19.05.2027"
+      },
+      "quantity": "4150",
+      "unit_price": "3.4680",
+      "delivery_date": "2027-05-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "buyer_review"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "4,250",
+        "unit": "kg",
+        "unit_price": "0.8585",
+        "delivery_date": "9 March 2027"
+      },
+      "quantity": "4250",
+      "unit_price": "0.8585",
+      "delivery_date": "2027-03-09",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "buyer_review"
+    }
+  ],
+  "route": "buyer_review",
+  "supplier_mode": "review"
+}

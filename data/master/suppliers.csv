@@ -1,0 +1,13 @@
+supplier_id,name,country,currency,language,email,sender_domains
+S01,Veltmann Stahlhandel GmbH,DE,EUR,de,verkauf@veltmann-stahl.example,veltmann-stahl.example;s01-supplier.example
+S02,Hartwig Verbindungstechnik GmbH,DE,EUR,de,auftrag@hartwig-verbindungstechnik.example,hartwig-verbindungstechnik.example;s02-supplier.example
+S03,Sonnreuther Verpackungen KG,DE,EUR,de,vertrieb@sonnreuther-verpackungen.example,sonnreuther-verpackungen.example;s03-supplier.example
+S04,Kellerbauer Zutaten GmbH,DE,EUR,de,bestellung@kellerbauer-zutaten.example,kellerbauer-zutaten.example;s04-supplier.example
+S05,Alpenrad Metallwaren GmbH,AT,EUR,de,verkauf@alpenrad-metall.example,alpenrad-metall.example;s05-supplier.example
+S06,Donauwerk Handels GmbH,AT,EUR,de,orders@donauwerk-handels.example,donauwerk-handels.example;s06-supplier.example
+S07,Van der Kolk Staalhandel B.V.,NL,EUR,de,verkoop@vanderkolk-staal.example,vanderkolk-staal.example;s07-supplier.example
+S08,Zuiderzee Packaging B.V.,NL,EUR,en,orders@zuiderzee-packaging.example,zuiderzee-packaging.example;s08-supplier.example
+S09,Kowalczyk Metal Sp. z o.o.,PL,EUR,en,sales@kowalczyk-metal.example,kowalczyk-metal.example;s09-supplier.example
+S10,Baltica Foods Sp. z o.o.,PL,EUR,en,orders@baltica-foods.example,baltica-foods.example;s10-supplier.example
+S11,Ashford & Pell Fixings Ltd,GB,GBP,en,sales@ashford-pell.example,ashford-pell.example;s11-supplier.example
+S12,Thornbury Wire & Sheet Ltd,GB,GBP,en,orders@thornbury-wire.example,thornbury-wire.example;s12-supplier.example

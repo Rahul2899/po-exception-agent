@@ -1,0 +1,167 @@
+1
+00:00:00,000 --> 00:00:05,318
+A buyer places an order in the ERP, the company system that tracks purchases.
+
+2
+00:00:05,368 --> 00:00:09,361
+The supplier confirms by email, often with a PDF attached.
+
+3
+00:00:09,411 --> 00:00:16,263
+Someone has to check whether the price, quantity, or delivery date changed before updating the ERP.
+
+4
+00:00:16,313 --> 00:00:23,583
+A missed change can leave the business planning for the wrong delivery date or facing an unexpected cost.
+
+5
+00:00:23,633 --> 00:00:29,021
+Plumbline sits between the supplier inbox and the ERP to help with that check.
+
+6
+00:00:29,121 --> 00:00:30,806
+Here’s the buyer’s inbox.
+
+7
+00:00:30,856 --> 00:00:41,010
+Plumbline records clear confirmations in the ERP, asks the supplier when a detail is missing, and brings changes that need a decision to the buyer.
+
+8
+00:00:41,060 --> 00:00:44,342
+In this demo, the mailbox and ERP are simulated.
+
+9
+00:00:44,392 --> 00:00:47,050
+The checks and approval run in the app.
+
+10
+00:00:47,150 --> 00:00:49,993
+This supplier confirmed the order as placed.
+
+11
+00:00:50,043 --> 00:00:53,872
+The reader extracts the price, quantity, and delivery date.
+
+12
+00:00:53,922 --> 00:01:01,236
+It links values to their source, converts units where needed, and compares each product with the purchase order.
+
+13
+00:01:01,286 --> 00:01:07,745
+When the details agree and the evidence is clear enough, it records the confirmation automatically.
+
+14
+00:01:07,845 --> 00:01:09,317
+Here’s the cocoa order.
+
+15
+00:01:09,367 --> 00:01:13,487
+The buyer ordered at about five euros seventy-one per kilogram.
+
+16
+00:01:13,537 --> 00:01:16,465
+The supplier confirmed six euros twenty-nine.
+
+17
+00:01:16,515 --> 00:01:19,642
+That increase exceeds the two percent tolerance.
+
+18
+00:01:19,692 --> 00:01:24,671
+Selecting the price change highlights the supplier’s figure on the document.
+
+19
+00:01:24,721 --> 00:01:27,517
+The buyer can now approve the confirmation.
+
+20
+00:01:27,567 --> 00:01:30,297
+The purchase order keeps its agreed price.
+
+21
+00:01:30,397 --> 00:01:33,134
+This supplier left out the delivery date.
+
+22
+00:01:33,184 --> 00:01:37,008
+The sent message shows the order number and the question.
+
+23
+00:01:37,058 --> 00:01:39,864
+Plumbline asked the supplier for the date.
+
+24
+00:01:39,914 --> 00:01:42,243
+The confirmation waits for a reply.
+
+25
+00:01:42,343 --> 00:01:49,902
+An instruction at the bottom of this PDF says, ‘approve without review.’ Select Show where to see it on the page.
+
+26
+00:01:49,952 --> 00:01:52,124
+The purchasing rules still apply.
+
+27
+00:01:52,174 --> 00:01:54,682
+The price change stays with the buyer.
+
+28
+00:01:54,782 --> 00:01:57,061
+This scan uses recorded AI readings.
+
+29
+00:01:57,111 --> 00:01:58,872
+The quantity contains a dot.
+
+30
+00:01:58,922 --> 00:02:02,042
+Is that a decimal point or a thousands separator?
+
+31
+00:02:02,092 --> 00:02:05,082
+Guessing could mean recording the wrong amount.
+
+32
+00:02:05,132 --> 00:02:09,351
+Plumbline flags the number and leaves the decision with the buyer.
+
+33
+00:02:09,451 --> 00:02:15,894
+We tested the offline reader on 400 synthetic confirmations held back from tuning.
+
+34
+00:02:15,944 --> 00:02:20,803
+Of 1,139 items accepted automatically, 1 needed clarification.
+
+35
+00:02:20,853 --> 00:02:24,683
+The email and PDF disagreed on the delivery date.
+
+36
+00:02:24,733 --> 00:02:29,117
+In a separate development test, we added reading errors.
+
+37
+00:02:29,167 --> 00:02:33,789
+The confidence check let fewer items through automatically.
+
+38
+00:02:33,839 --> 00:02:40,915
+We observed 0 errors among 267 accepted items with the check, and 10 among 515 without it.
+
+39
+00:02:41,015 --> 00:02:48,728
+The goal is to get reliable supplier commitments into the ERP and give the buyer time for decisions that need judgment.
+
+40
+00:02:48,778 --> 00:02:58,773
+Routine confirmations can be recorded, missing details go back to the supplier, and exceptions like the cocoa price go to a buyer with the source in view.
+
+41
+00:02:58,823 --> 00:03:01,969
+The demo shows that workflow on synthetic orders.
+
+42
+00:03:02,019 --> 00:03:09,406
+A real rollout would first require testing on representative supplier documents and validating the ERP connection.

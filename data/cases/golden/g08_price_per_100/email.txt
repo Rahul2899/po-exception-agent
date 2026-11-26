@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500000113
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000113. Wir bestätigen Ihnen folgende Positionen:
+
+Pos. 1 | AM-1002 | Sechskantschraube M10 x 50 A2 | 2.800 Stk | 53,35 EUR je 100 Stk | Liefertermin 31.03.2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

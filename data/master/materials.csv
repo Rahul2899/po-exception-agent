@@ -1,0 +1,41 @@
+material_id,category,description_de,description_en,unit,criticality,base_price
+M001,steel,"Stahlblech DC01 1,0 mm",Steel sheet DC01 1.0 mm,KG,A,1.15
+M002,steel,"Stahlblech DC01 1,5 mm",Steel sheet DC01 1.5 mm,KG,A,1.12
+M003,steel,"Stahlblech DC04 2,0 mm",Steel sheet DC04 2.0 mm,KG,B,1.20
+M004,steel,"Edelstahlblech 1.4301 1,0 mm",Stainless sheet 1.4301 1.0 mm,KG,A,3.40
+M005,steel,"Edelstahlblech 1.4301 2,0 mm",Stainless sheet 1.4301 2.0 mm,KG,B,3.35
+M006,steel,"Verzinktes Blech DX51 0,8 mm",Galvanised sheet DX51 0.8 mm,KG,B,1.30
+M007,steel,"Verzinktes Blech DX51 1,5 mm",Galvanised sheet DX51 1.5 mm,KG,C,1.28
+M008,steel,"Aluminiumblech EN AW-5754 2,0 mm",Aluminium sheet EN AW-5754 2.0 mm,KG,B,3.10
+M009,steel,"Warmband S235JR 3,0 mm",Hot-rolled coil S235JR 3.0 mm,TNE,B,780.00
+M010,steel,"Kaltband DC01 0,5 mm",Cold-rolled strip DC01 0.5 mm,TNE,C,920.00
+M011,fastener,Sechskantschraube M8x40 A2,Hex bolt M8x40 A2,PCE,A,0.32
+M012,fastener,Sechskantschraube M8x40 verzinkt,Hex bolt M8x40 zinc-plated,PCE,B,0.11
+M013,fastener,Sechskantschraube M10x50 A2,Hex bolt M10x50 A2,PCE,B,0.55
+M014,fastener,Sechskantschraube M12x60 8.8 verzinkt,Hex bolt M12x60 8.8 zinc-plated,PCE,C,0.28
+M015,fastener,Sechskantmutter M8 A2,Hex nut M8 A2,PCE,B,0.09
+M016,fastener,Sechskantmutter M10 verzinkt,Hex nut M10 zinc-plated,PCE,C,0.06
+M017,fastener,Unterlegscheibe M8 A2,Washer M8 A2,PCE,C,0.03
+M018,fastener,Unterlegscheibe M10 verzinkt,Washer M10 zinc-plated,PCE,C,0.02
+M019,fastener,Zylinderschraube M6x20 A2,Socket head screw M6x20 A2,PCE,A,0.21
+M020,fastener,Senkschraube M5x16 A2,Countersunk screw M5x16 A2,PCE,B,0.12
+M021,fastener,"Blechschraube 4,8x25 A2",Self-tapping screw 4.8x25 A2,PCE,C,0.07
+M022,fastener,Gewindestange M8x1000 8.8,Threaded rod M8x1000 8.8,PCE,C,1.90
+M023,packaging,Karton 400x300x200 mm,Carton 400x300x200 mm,PCE,B,0.85
+M024,packaging,Karton 600x400x300 mm,Carton 600x400x300 mm,PCE,B,1.35
+M025,packaging,Europalette EPAL,EUR pallet EPAL,PCE,A,11.50
+M026,packaging,Stretchfolie 500 mm 23 my,Stretch film 500 mm 23 micron,PCE,C,6.20
+M027,packaging,Umreifungsband PP 12 mm,PP strapping 12 mm,PCE,C,9.80
+M028,packaging,"Luftpolsterfolie 1,2 m",Bubble wrap 1.2 m,PCE,C,14.50
+M029,packaging,Schaumstoffeinlage 300x200,Foam insert 300x200,PCE,B,0.60
+M030,packaging,Versandbeutel 250x350,Mailing bag 250x350,PCE,C,0.09
+M031,packaging,Kantenschutz 50x50x1000,Edge protector 50x50x1000,PCE,C,0.42
+M032,food,Weizenmehl Type 550,Wheat flour type 550,KG,A,0.62
+M033,food,Zucker fein,Sugar fine,KG,A,0.85
+M034,food,Rapsöl raffiniert,Rapeseed oil refined,KG,B,1.45
+M035,food,Speisesalz,Table salt,KG,C,0.30
+M036,food,Backhefe frisch,Baker's yeast fresh,KG,A,1.90
+M037,food,Kakaopulver 20-22 %,Cocoa powder 20-22 %,KG,B,5.60
+M038,food,Haselnusskerne ganz,Hazelnut kernels whole,KG,B,9.80
+M039,food,Magermilchpulver,Skimmed milk powder,KG,B,3.40
+M040,food,Weizenmehl Type 550 lose,Wheat flour type 550 bulk,TNE,A,590.00

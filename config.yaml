@@ -1,0 +1,122 @@
+# All tunable values live here. Code reads them; nothing is hard-coded.
+# Re-check model IDs and prices at https://openrouter.ai/models before the first paid run.
+
+llm:
+  base_url: "https://openrouter.ai/api/v1"
+  timeout_s: 60
+  max_retries: 3                     # timeouts and server errors
+  cache_dir: ".cache/llm"
+  min_interval_s: 3.5                # per model: free models allow about 20 calls a minute
+  rate_limit_wait_s: 10              # first wait after HTTP 429 when the server gives no Retry-After
+  max_rate_limit_retries: 6          # 429s are expected on free models: wait longer, try more often
+
+models:
+  # Free OpenRouter models (checked 2026-11-25), from two different families so the two
+  # extraction passes are independent. Both support JSON-schema output; Nemotron also reads images.
+  extract_primary: "nvidia/nemotron-3.5-super-vl:free"
+  extract_secondary: "baidu/ernie-5.5-flash-preview:free"
+  draft: "nvidia/nemotron-3.5-super-vl:free"
+budget:
+  max_api_spend_eur: 5
+
+tolerances:
+  price_pct: 0.02            # auto-accept price changes up to 2% ...
+  price_abs_line_eur: 50     # ... and up to 50 EUR per line total
+  date_late_working_days: 2  # auto-accept deliveries up to 2 working days late
+  date_max_delay_days:       # hard limit by material criticality; beyond it the alert is "escalate"
+    A: 7
+    B: 14
+    C: 30
+
+dates:
+  kw_default_weekday: "friday"   # which day a calendar week ("KW 14") is recorded as
+  default_locale: "dmy"          # day before month, unless the supplier profile says otherwise
+
+routing:
+  auto_accept_min_confidence: 0.90   # tune on dev split only
+
+suggest:
+  history_window: 3                  # past decisions shown in the suggestion panel
+
+learning:
+  start_mode: "review"
+  promote_min_cases: 20
+  promote_max_edit_rate: 0.05
+  audit_sample_rate: 0.10            # share of auto-accepted lines still shown to a human
+  rule_proposal_min_repeats: 3
+  tolerance_proposal_min_cases: 8      # accepted deviations needed before a per-material tolerance is proposed
+  tolerance_proposal_max_pct: 0.05
+
+monitoring:
+  baseline_weeks: 4
+  min_cases: 20
+  edit_rate_jump_factor: 3.0
+  calibration_gap_points: 5
+  rubber_stamp_seconds: 2
+  layout_drift_similarity: 0.70       # a document whose layout fingerprint is less similar than this to the supplier's baseline counts as drift
+  layout_drift_min_docs: 2            # consecutive drifting documents from one supplier before an alert
+
+matching:
+  fuzzy_min_score: 85                # rapidfuzz token_set_ratio, 0-100
+
+units:
+  equivalents:
+    "Stk": "PCE"
+    "St.": "PCE"
+    "Stück": "PCE"
+    "pcs": "PCE"
+    "pc": "PCE"
+    "kg": "KG"
+    "t": "TNE"
+  conversions:
+    "TNE->KG": 1000
+
+data:
+  seed: 42
+  root: "data"
+extractor:
+  mode: "rule"                       # rule (offline baseline) | cached (replay recorded model replies) | live (OpenRouter)
+  record_dir: "data/recorded"        # optional local recorded model replies
+eval:
+  operator_error_rates: [0.0, 0.02, 0.05]
+  unsafe_target: 0.01
+  recall_target: 0.90
+  precision_target: 0.80
+  extraction_accuracy_target: 0.95
+  draft_pass_target: 0.95
+  wilson_z: 1.96
+  stress_rates: [0.0, 0.02, 0.05, 0.10]   # share of extracted fields deliberately corrupted in the stress test
+  minutes_per_action: {review_line: 2.0, ask_supplier_line: 3.0, auto_line: 0.1}   # assumptions, not measurements
+synth:
+  dev_docs: 300
+  test_docs: 400   # larger on purpose: a 1% unsafe rate cannot be proven with fewer than about 380 auto-accepted lines
+  dev_seed: 7
+  test_seed: 11
+  stream_weeks: 10
+  stream_start: "2027-03-01"
+ocr:
+  engine: "rapidocr"
+  min_confidence: 0.70                 # below this mean confidence an OCR'd attachment goes to a human
+  scan_dpi: 150
+intake:
+  max_upload_kb: 2048
+verify:
+  min_quote_chars: 4                   # a quote that is only a number shorter than this counts only if it occurs once in the document
+app:
+  db_path: "var/plumbline.db"          # SQLite store of the app (documents, activity, search, mock ERP)
+  uploads_dir: "var/uploads"           # uploaded files, one folder per document
+  workers: 2                           # documents processed at the same time
+  page_dpi: 110                        # resolution of the page images shown with boxes
+feed:                                  # the simulated supplier mailbox (demo): the dev stream with demo cases mixed in (never test or golden)
+  interval_s: 20                       # one supplier email every this many seconds
+  reply_after: 2                       # messages between a query to a supplier and its reply
+  seed_documents: 25                   # a fresh store starts with "this morning so far" ...
+  seed_hours: 3                        # ... spread over this many past hours: the dev stream plus these demo cases
+  seed_demo: [d12_injection_in_pdf_footer, d15_scanned_confirmation, d07_split_delivery_calendar_weeks, d02_email_vs_pdf_price, d13_gbp_month_first]
+  demo_every: 6                        # the feed mixes one demo case into about every 6th message
+autonomy:                              # what the agent does on its own after the pipeline decides
+  book_min_confidence: 0.90            # auto-accepted documents are booked to the ERP only at or above this
+  mailbox_dir: "var/mailbox"           # monitored mailbox: inbox/, processed/, failed/
+  outbox_dir: "var/outbox"             # queries sent to suppliers (simulated: written as .eml)
+  poll_s: 1                            # how often the mailbox is checked
+  read_timeout_s: 150                  # a model read longer than this is dropped; the rule reader reads it instead

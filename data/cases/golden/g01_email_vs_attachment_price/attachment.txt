@@ -1,0 +1,6 @@
+AUFTRAGSBESTÄTIGUNG
+Lieferant: Donauwerk Handels GmbH
+Ihre Bestellung: 4500000005
+
+Pos. 1 | DW-1001 | STAHLBLECH DC01 1,5 MM | 4.550 kg | 1,223 EUR je kg | Liefertermin 10. Mai 2027
+Pos. 2 | DW-1002 | VERZINKTES BLECH DX51 0,8 MM | 3.950 kg | 1,365 EUR je kg | Liefertermin 19.03.2027

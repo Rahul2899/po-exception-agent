@@ -1,0 +1,17 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500090018
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500090018. Wir bestätigen Ihnen folgende Positionen:
+
+Pos. 1 | KZ-1001 | Weizenmehl Type 550 | 5.000 kg | 0,62 EUR je kg | Liefertermin 14.01.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

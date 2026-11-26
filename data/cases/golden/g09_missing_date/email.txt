@@ -1,0 +1,18 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4500000026
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4500000026. We are pleased to confirm the following:
+
+Pos. 1 | ZP-1002 | EUR pallet EPAL | 2,250 pcs | EUR 11.385 per pcs
+Pos. 2 | ZP-1004 | PP strapping 12 mm | 200 pcs | EUR 10.29 per pcs | delivery 25.03.2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+
+--
+This message and any attachments are confidential and intended only for the addressee.

@@ -1,0 +1,1255 @@
+{
+  "split": "test",
+  "runs": {
+    "0%": [
+      {
+        "week": 1,
+        "n_lines": 119,
+        "auto_accept_rate": {
+          "k": 0,
+          "n": 119,
+          "rate": 0.0,
+          "low": 3.469446951953614e-18,
+          "high": 0.03127279358132749
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 2,
+        "n_lines": 145,
+        "auto_accept_rate": {
+          "k": 25,
+          "n": 145,
+          "rate": 0.1724137931034483,
+          "low": 0.11959690383831326,
+          "high": 0.2421406749031139
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.13319649395317873
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.13319649395317873
+        },
+        "promotions": 3,
+        "demotions": 0
+      },
+      {
+        "week": 3,
+        "n_lines": 126,
+        "auto_accept_rate": {
+          "k": 41,
+          "n": 126,
+          "rate": 0.3253968253968254,
+          "low": 0.24980759092236368,
+          "high": 0.41131796513979213
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 41,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.08567044886890744
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 66,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.05500446725160935
+        },
+        "promotions": 2,
+        "demotions": 0
+      },
+      {
+        "week": 4,
+        "n_lines": 138,
+        "auto_accept_rate": {
+          "k": 48,
+          "n": 138,
+          "rate": 0.34782608695652173,
+          "low": 0.27345711642211845,
+          "high": 0.43043793270310293
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 48,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.0741026511527422
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 114,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03259969314741144
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 5,
+        "n_lines": 145,
+        "auto_accept_rate": {
+          "k": 62,
+          "n": 145,
+          "rate": 0.42758620689655175,
+          "low": 0.34995269674190216,
+          "high": 0.5089577154009395
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 62,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.05834609122500061
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 176,
+          "rate": 0.0,
+          "low": 1.734723475976807e-18,
+          "high": 0.021361019919751596
+        },
+        "promotions": 5,
+        "demotions": 0
+      },
+      {
+        "week": 6,
+        "n_lines": 141,
+        "auto_accept_rate": {
+          "k": 123,
+          "n": 141,
+          "rate": 0.8723404255319149,
+          "low": 0.8072275308836183,
+          "high": 0.9177023235228505
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 123,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03028659367273828
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 299,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.012685179314862951
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 7,
+        "n_lines": 147,
+        "auto_accept_rate": {
+          "k": 110,
+          "n": 147,
+          "rate": 0.7482993197278912,
+          "low": 0.672428734307093,
+          "high": 0.8115226425014267
+        },
+        "unsafe_auto_accept": {
+          "k": 1,
+          "n": 110,
+          "rate": 0.00909090909090909,
+          "low": 0.0016065339495988408,
+          "high": 0.049706869937908016
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 409,
+          "rate": 0.0024449877750611247,
+          "low": 0.0004317197322849381,
+          "high": 0.013718017115939658
+        },
+        "promotions": 0,
+        "demotions": 1
+      },
+      {
+        "week": 8,
+        "n_lines": 155,
+        "auto_accept_rate": {
+          "k": 102,
+          "n": 155,
+          "rate": 0.6580645161290323,
+          "low": 0.5803726442360909,
+          "high": 0.7281107757244233
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 102,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03629574760774591
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 511,
+          "rate": 0.0019569471624266144,
+          "low": 0.00034552390392660406,
+          "high": 0.011000878562385366
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 9,
+        "n_lines": 154,
+        "auto_accept_rate": {
+          "k": 117,
+          "n": 154,
+          "rate": 0.7597402597402597,
+          "low": 0.6864667010177107,
+          "high": 0.8203705332728691
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 117,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03179037682387522
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 628,
+          "rate": 0.0015923566878980893,
+          "low": 0.00028113814705924174,
+          "high": 0.008964217017906154
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 10,
+        "n_lines": 122,
+        "auto_accept_rate": {
+          "k": 96,
+          "n": 122,
+          "rate": 0.7868852459016393,
+          "low": 0.7060439583463517,
+          "high": 0.8502108890173182
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 96,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03847694748481595
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 724,
+          "rate": 0.0013812154696132596,
+          "low": 0.0002438537956790214,
+          "high": 0.007782068328035808
+        },
+        "promotions": 0,
+        "demotions": 1
+      }
+    ],
+    "2%": [
+      {
+        "week": 1,
+        "n_lines": 119,
+        "auto_accept_rate": {
+          "k": 0,
+          "n": 119,
+          "rate": 0.0,
+          "low": 3.469446951953614e-18,
+          "high": 0.03127279358132749
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 2,
+        "n_lines": 145,
+        "auto_accept_rate": {
+          "k": 25,
+          "n": 145,
+          "rate": 0.1724137931034483,
+          "low": 0.11959690383831326,
+          "high": 0.2421406749031139
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.13319649395317873
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.13319649395317873
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 3,
+        "n_lines": 126,
+        "auto_accept_rate": {
+          "k": 4,
+          "n": 126,
+          "rate": 0.031746031746031744,
+          "low": 0.012413078146214646,
+          "high": 0.07878727674774846
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 4,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.48990002040399916
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 29,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.11697359446555587
+        },
+        "promotions": 4,
+        "demotions": 0
+      },
+      {
+        "week": 4,
+        "n_lines": 138,
+        "auto_accept_rate": {
+          "k": 38,
+          "n": 138,
+          "rate": 0.2753623188405797,
+          "low": 0.20768153784982568,
+          "high": 0.35521115371597733
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 38,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.09181293258383999
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 67,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.05422802421176257
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 5,
+        "n_lines": 145,
+        "auto_accept_rate": {
+          "k": 59,
+          "n": 145,
+          "rate": 0.4068965517241379,
+          "low": 0.330340421565979,
+          "high": 0.4882586797605317
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 59,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.061131479784092065
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 126,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.029586819632536877
+        },
+        "promotions": 3,
+        "demotions": 0
+      },
+      {
+        "week": 6,
+        "n_lines": 141,
+        "auto_accept_rate": {
+          "k": 105,
+          "n": 141,
+          "rate": 0.7446808510638298,
+          "low": 0.6668825936842737,
+          "high": 0.8094998820685486
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 105,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.035295328256842964
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 231,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.016358260206028232
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 7,
+        "n_lines": 147,
+        "auto_accept_rate": {
+          "k": 79,
+          "n": 147,
+          "rate": 0.5374149659863946,
+          "low": 0.4568869681790136,
+          "high": 0.6160372118880237
+        },
+        "unsafe_auto_accept": {
+          "k": 1,
+          "n": 79,
+          "rate": 0.012658227848101266,
+          "low": 0.002237936230769212,
+          "high": 0.06827736043177712
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 310,
+          "rate": 0.0032258064516129032,
+          "low": 0.000569646528673166,
+          "high": 0.018043564721843014
+        },
+        "promotions": 2,
+        "demotions": 1
+      },
+      {
+        "week": 8,
+        "n_lines": 155,
+        "auto_accept_rate": {
+          "k": 98,
+          "n": 155,
+          "rate": 0.632258064516129,
+          "low": 0.5540030375055804,
+          "high": 0.7041157424613802
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 98,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.037721324095458045
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 408,
+          "rate": 0.0024509803921568627,
+          "low": 0.0004327781896081885,
+          "high": 0.013751315889280392
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 9,
+        "n_lines": 154,
+        "auto_accept_rate": {
+          "k": 110,
+          "n": 154,
+          "rate": 0.7142857142857143,
+          "low": 0.6384006709801859,
+          "high": 0.7797400473095426
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 110,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03374513358912735
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 518,
+          "rate": 0.0019305019305019305,
+          "low": 0.00034085354747328406,
+          "high": 0.010853347911360202
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 10,
+        "n_lines": 122,
+        "auto_accept_rate": {
+          "k": 87,
+          "n": 122,
+          "rate": 0.7131147540983607,
+          "low": 0.6273141905622519,
+          "high": 0.7859036960507599
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 87,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.04228899535014795
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 605,
+          "rate": 0.001652892561983471,
+          "low": 0.00029182822756122166,
+          "high": 0.009302785543902486
+        },
+        "promotions": 0,
+        "demotions": 0
+      }
+    ],
+    "5%": [
+      {
+        "week": 1,
+        "n_lines": 119,
+        "auto_accept_rate": {
+          "k": 0,
+          "n": 119,
+          "rate": 0.0,
+          "low": 3.469446951953614e-18,
+          "high": 0.03127279358132749
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 2,
+        "n_lines": 145,
+        "auto_accept_rate": {
+          "k": 0,
+          "n": 145,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.02580998860533614
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 3,
+        "n_lines": 126,
+        "auto_accept_rate": {
+          "k": 0,
+          "n": 126,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.029586819632536877
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 0,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 1.0
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 4,
+        "n_lines": 138,
+        "auto_accept_rate": {
+          "k": 13,
+          "n": 138,
+          "rate": 0.09420289855072464,
+          "low": 0.055880001585092126,
+          "high": 0.15450679608216486
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 13,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.22810184305529166
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 13,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.22810184305529166
+        },
+        "promotions": 2,
+        "demotions": 0
+      },
+      {
+        "week": 5,
+        "n_lines": 145,
+        "auto_accept_rate": {
+          "k": 33,
+          "n": 145,
+          "rate": 0.22758620689655173,
+          "low": 0.16689282461508925,
+          "high": 0.302341582969887
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 33,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.10427343003561192
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 46,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.07707617732978073
+        },
+        "promotions": 4,
+        "demotions": 0
+      },
+      {
+        "week": 6,
+        "n_lines": 141,
+        "auto_accept_rate": {
+          "k": 66,
+          "n": 141,
+          "rate": 0.46808510638297873,
+          "low": 0.38766415979626306,
+          "high": 0.5501989955403254
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 66,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.05500446725160935
+        },
+        "cumulative_unsafe": {
+          "k": 0,
+          "n": 112,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.03316252537948371
+        },
+        "promotions": 1,
+        "demotions": 0
+      },
+      {
+        "week": 7,
+        "n_lines": 147,
+        "auto_accept_rate": {
+          "k": 59,
+          "n": 147,
+          "rate": 0.4013605442176871,
+          "low": 0.3256073552676101,
+          "high": 0.48213798819201914
+        },
+        "unsafe_auto_accept": {
+          "k": 1,
+          "n": 59,
+          "rate": 0.01694915254237288,
+          "low": 0.002998156692981528,
+          "high": 0.08995937462385317
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 171,
+          "rate": 0.005847953216374269,
+          "low": 0.0010330277288595376,
+          "high": 0.03237778525843868
+        },
+        "promotions": 0,
+        "demotions": 2
+      },
+      {
+        "week": 8,
+        "n_lines": 155,
+        "auto_accept_rate": {
+          "k": 52,
+          "n": 155,
+          "rate": 0.33548387096774196,
+          "low": 0.26592684807262523,
+          "high": 0.41299857196847223
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 52,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.06879459041288215
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 223,
+          "rate": 0.004484304932735426,
+          "low": 0.000792008628182005,
+          "high": 0.02495988167765255
+        },
+        "promotions": 2,
+        "demotions": 0
+      },
+      {
+        "week": 9,
+        "n_lines": 154,
+        "auto_accept_rate": {
+          "k": 80,
+          "n": 154,
+          "rate": 0.5194805194805194,
+          "low": 0.44106045588915077,
+          "high": 0.5969523366826427
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 80,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.0458197362645751
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 303,
+          "rate": 0.0033003300330033004,
+          "low": 0.0005828120523523866,
+          "high": 0.018455023756090795
+        },
+        "promotions": 0,
+        "demotions": 0
+      },
+      {
+        "week": 10,
+        "n_lines": 122,
+        "auto_accept_rate": {
+          "k": 59,
+          "n": 122,
+          "rate": 0.48360655737704916,
+          "low": 0.39679226961314173,
+          "high": 0.5714217391089342
+        },
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 59,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.061131479784092065
+        },
+        "cumulative_unsafe": {
+          "k": 1,
+          "n": 362,
+          "rate": 0.0027624309392265192,
+          "low": 0.0004877908916555854,
+          "high": 0.015479775399329362
+        },
+        "promotions": 0,
+        "demotions": 0
+      }
+    ]
+  },
+  "events": [
+    {
+      "week": 1,
+      "supplier_id": "S05",
+      "kind": "profile_change",
+      "exception": null,
+      "reason": "set kw_weekday=monday after 3 identical corrections: no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 1,
+      "supplier_id": "S05",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (20 cases, 0 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 3,
+      "supplier_id": "S01",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (24 cases, 0 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 3,
+      "supplier_id": "S08",
+      "kind": "profile_change",
+      "exception": null,
+      "reason": "set kw_weekday=monday after 5 identical corrections: no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 3,
+      "supplier_id": "S08",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (33 cases, 1 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 3,
+      "supplier_id": "S09",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (20 cases, 1 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 3,
+      "supplier_id": "S11",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (25 cases, 0 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 4,
+      "supplier_id": "S06",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (25 cases, 0 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 5,
+      "supplier_id": "S03",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (23 cases, 1 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 5,
+      "supplier_id": "S04",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (25 cases, 0 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 5,
+      "supplier_id": "S10",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (24 cases, 0 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 6,
+      "supplier_id": "S12",
+      "kind": "profile_change",
+      "exception": null,
+      "reason": "set date_locale=mdy after 3 identical corrections: no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 7,
+      "supplier_id": "S02",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (29 cases, 1 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 7,
+      "supplier_id": "S07",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (22 cases, 1 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 7,
+      "supplier_id": "S12",
+      "kind": "rejected",
+      "exception": "match",
+      "reason": "promote match to auto (23 cases, 1 edits) rejected by the gate: adds 1 unsafe auto-accept(s), e.g. golden/g11_ambiguous_date#1"
+    },
+    {
+      "week": 7,
+      "supplier_id": "S03",
+      "kind": "demote",
+      "exception": "match",
+      "reason": "alert layout_drift: 2 documents in a row match none of the 7 baseline layouts (best similarity 0.682, 0.682, in stream order; limit 0.7)"
+    },
+    {
+      "week": 8,
+      "supplier_id": "S02",
+      "kind": "profile_change",
+      "exception": null,
+      "reason": "set kw_weekday=monday after 3 identical corrections: no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 8,
+      "supplier_id": "S03",
+      "kind": "promote",
+      "exception": "match",
+      "reason": "promote match to auto (22 cases, 1 edits): no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 8,
+      "supplier_id": "S12",
+      "kind": "profile_change",
+      "exception": null,
+      "reason": "set kw_weekday=monday after 3 identical corrections: no new unsafe auto-accept on frozen sets"
+    },
+    {
+      "week": 8,
+      "supplier_id": "S12",
+      "kind": "rejected",
+      "exception": "match",
+      "reason": "promote match to auto (27 cases, 1 edits) rejected by the gate: adds 1 unsafe auto-accept(s), e.g. golden/g11_ambiguous_date#1"
+    },
+    {
+      "week": 9,
+      "supplier_id": "S12",
+      "kind": "rejected",
+      "exception": "match",
+      "reason": "promote match to auto (34 cases, 1 edits) rejected by the gate: adds 1 unsafe auto-accept(s), e.g. golden/g11_ambiguous_date#1"
+    },
+    {
+      "week": 10,
+      "supplier_id": "S12",
+      "kind": "rejected",
+      "exception": "match",
+      "reason": "promote match to auto (43 cases, 1 edits) rejected by the gate: adds 1 unsafe auto-accept(s), e.g. golden/g11_ambiguous_date#1"
+    }
+  ],
+  "proposals": [
+    {
+      "material_id": "M001",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M002",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 2,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "2 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M003",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M005",
+      "current_pct": 0.02,
+      "proposed_pct": 0.036,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M006",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 2,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "2 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M007",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M008",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 2,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "2 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M009",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 2,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "2 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M016",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M017",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M018",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M021",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M022",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M026",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M027",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M029",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M032",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M036",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M039",
+      "current_pct": 0.02,
+      "proposed_pct": 0.04,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    },
+    {
+      "material_id": "M040",
+      "current_pct": 0.02,
+      "proposed_pct": 0.05,
+      "n_accepted_deviations": 1,
+      "gate_passed": false,
+      "status": "not_enough_evidence",
+      "reason": "1 accepted deviations, need 8"
+    }
+  ],
+  "learned_profiles": {
+    "S01": {
+      "supplier_id": "S01",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S02": {
+      "supplier_id": "S02",
+      "date_locale": null,
+      "kw_weekday": "monday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S03": {
+      "supplier_id": "S03",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S04": {
+      "supplier_id": "S04",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S05": {
+      "supplier_id": "S05",
+      "date_locale": null,
+      "kw_weekday": "monday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S06": {
+      "supplier_id": "S06",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S07": {
+      "supplier_id": "S07",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S08": {
+      "supplier_id": "S08",
+      "date_locale": null,
+      "kw_weekday": "monday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S09": {
+      "supplier_id": "S09",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S10": {
+      "supplier_id": "S10",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S11": {
+      "supplier_id": "S11",
+      "date_locale": null,
+      "kw_weekday": "friday",
+      "mode": {
+        "match": "auto"
+      }
+    },
+    "S12": {
+      "supplier_id": "S12",
+      "date_locale": "mdy",
+      "kw_weekday": "monday",
+      "mode": {}
+    }
+  }
+}
