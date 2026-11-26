@@ -1,0 +1,113 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "auto_accept_rate": 0.0,
+      "edit_rate": 0.06666666666666667,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 0.4719235364396653
+    },
+    {
+      "week": 2,
+      "auto_accept_rate": 0.0,
+      "edit_rate": 0.1553398058252427,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 1.395413578313672
+    },
+    {
+      "week": 3,
+      "auto_accept_rate": 0.09574468085106383,
+      "edit_rate": 0.10465116279069768,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 1.5290170060245558
+    },
+    {
+      "week": 4,
+      "auto_accept_rate": 0.256198347107438,
+      "edit_rate": 0.1276595744680851,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 0.23930126569422727
+    },
+    {
+      "week": 5,
+      "auto_accept_rate": 0.5463917525773195,
+      "edit_rate": 0.10416666666666667,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.2614270406089495
+    },
+    {
+      "week": 6,
+      "auto_accept_rate": 0.7264150943396226,
+      "edit_rate": 0.24324324324324326,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.6656426011264722
+    },
+    {
+      "week": 7,
+      "auto_accept_rate": 0.660377358490566,
+      "edit_rate": 0.275,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -1.0651247717589776
+    },
+    {
+      "week": 8,
+      "auto_accept_rate": 0.74,
+      "edit_rate": 0.14285714285714285,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.42421915002560173
+    },
+    {
+      "week": 9,
+      "auto_accept_rate": 0.5212765957446809,
+      "edit_rate": 0.19148936170212766,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.991246418494188
+    },
+    {
+      "week": 10,
+      "auto_accept_rate": 0.75,
+      "edit_rate": 0.3870967741935484,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 0.16515839622431475
+    }
+  ],
+  "alerts": [
+    {
+      "week": 6,
+      "supplier_id": "S03",
+      "rule": "layout_drift",
+      "text": "2 documents in a row match none of the 6 baseline layouts (best similarity 0.674, 0.614, in stream order; limit 0.7)",
+      "case_ids": [
+        "177_s03",
+        "167_s03"
+      ]
+    },
+    {
+      "week": 7,
+      "supplier_id": "S11",
+      "rule": "edit_rate_jump",
+      "text": "7 of 20 recent lines edited (35%, Wilson 18.1% to 56.7%); lower bound above 15.0% = 3.0 x baseline 0 of 33 (floor 5%)",
+      "case_ids": [
+        "201_s11",
+        "183_s11",
+        "172_s11",
+        "160_s11",
+        "132_s11"
+      ]
+    },
+    {
+      "week": 10,
+      "supplier_id": "S12",
+      "rule": "edit_rate_jump",
+      "text": "11 of 20 recent lines edited (55%, Wilson 34.2% to 74.2%); lower bound above 33.3% = 3.0 x baseline 3 of 27 (floor 5%)",
+      "case_ids": [
+        "291_s12",
+        "285_s12",
+        "279_s12",
+        "175_s12",
+        "120_s12"
+      ]
+    }
+  ],
+  "layout_change_detected_after_cases": 10
+}

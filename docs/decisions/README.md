@@ -14,6 +14,8 @@ Each file records one decision: the context, the choice, the alternatives, and t
 | [0007](0007-two-families-confidence-first.md) | Two exception families; confidence is checked before rules; record is not accept | Accepted |
 | [0008](0008-suggest-and-accept-gated-learning.md) | Suggest and accept; learning only through a gate | Accepted |
 
+The [implementation register](implementation.md) explains the current decisions and trade-offs. ADR 0009 records the earlier delivery plan. See the [current architecture](../architecture.md) for the locally running product.
+
 Template for new records:
 
 ```

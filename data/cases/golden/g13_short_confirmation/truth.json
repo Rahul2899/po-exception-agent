@@ -1,0 +1,25 @@
+{
+  "note": "70% of the ordered quantity is confirmed and the supplier says nothing about the rest. Record the confirmed part, leave the rest open as unconfirmed (never reduce the PO), buyer review and alert to chase the supplier.",
+  "po_number": "4500000034",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "1,540",
+        "unit": "pcs",
+        "unit_price": "10.29",
+        "delivery_date": "13.05.2027"
+      },
+      "quantity": "1540",
+      "unit_price": "10.2900",
+      "delivery_date": "2027-05-13",
+      "parts": [],
+      "exceptions": [
+        "short_confirmation"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review"
+}

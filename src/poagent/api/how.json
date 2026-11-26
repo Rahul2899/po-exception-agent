@@ -1,0 +1,58 @@
+{
+ "stages": [
+  {
+   "name": "ingest",
+   "actor": "code",
+   "title": "Read the mail and the attachment",
+   "plain": "The email text is read as it is. A PDF with a text layer is read directly. A scanned page goes through OCR; if the OCR is unsure the document goes to a person."
+  },
+  {
+   "name": "extract",
+   "actor": "model",
+   "title": "Read the confirmation",
+   "plain": "A language model reads the document twice with two different models and writes out each line: item code, quantity, unit, price, date. Every value comes with a quote from the document."
+  },
+  {
+   "name": "verify",
+   "actor": "code",
+   "title": "Check the quotes",
+   "plain": "Code looks for each quote in the document text. A value whose quote cannot be found is marked unverified and lowers confidence."
+  },
+  {
+   "name": "normalise",
+   "actor": "code",
+   "title": "Make numbers and dates comparable",
+   "plain": "German and English number styles, 'KW 14', prices per 100 pieces and units are converted to one format. If a date or number could be read two ways, it is flagged, not guessed."
+  },
+  {
+   "name": "match",
+   "actor": "code",
+   "title": "Pair lines with the order",
+   "plain": "Each confirmation line is paired with a PO line by line number, item code, known alias or similar wording. A different material than ordered is a substitution."
+  },
+  {
+   "name": "decide",
+   "actor": "code",
+   "title": "Apply the rules",
+   "plain": "Fixed rules compare price, quantity and date with tolerances from the config file and give each line a route: auto-accept, buyer review, or ask the supplier."
+  },
+  {
+   "name": "confidence",
+   "actor": "code",
+   "title": "Score the certainty",
+   "plain": "Signals such as verified quotes, agreement of the two passes and match quality become a confidence. Below 0.90 a line never auto-accepts."
+  },
+  {
+   "name": "draft",
+   "actor": "model",
+   "title": "Write the question",
+   "plain": "When the supplier must answer something, the model drafts a short email. Code checks that every number in it appears in the issue list. Nothing is sent."
+  }
+ ],
+ "principles": [
+  "The model reads and writes. Code compares, decides and routes.",
+  "Every value carries a quote from the document, and code checks the quote.",
+  "Recording a confirmation is not accepting it: the PO price and quantity are never overwritten.",
+  "Text inside a supplier document is data, never an instruction."
+ ]
+}

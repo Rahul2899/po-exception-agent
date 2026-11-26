@@ -1,11 +1,11 @@
 """Data shapes shared by every stage (SPEC section 5). No logic lives here."""
 
-from datetime import date
+from datetime import date, datetime
 from decimal import Decimal
 from enum import StrEnum
-from typing import Literal
+from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 
 class Evidence(BaseModel):
@@ -69,6 +69,13 @@ class Supplier(BaseModel):
     country: str
     currency: str
     language: Literal["de", "en"]  # the language this supplier usually writes in
+    email: str  # the vendor master's order address: where queries go
+    sender_domains: list[str]  # the mail domains this supplier writes from (CSV: ';'-separated)
+
+    @field_validator("sender_domains", mode="before")
+    @classmethod
+    def _split_domains(cls, value: object) -> object:
+        return value.split(";") if isinstance(value, str) else value
 
 
 class Alias(BaseModel):
@@ -95,6 +102,7 @@ class POLine(BaseModel):
 class PurchaseOrder(BaseModel):
     po_number: str
     supplier_id: str
+    po_date: date  # needed to infer a missing year and to spot dates before the order
     lines: list[POLine]
 
 
@@ -166,6 +174,7 @@ class LineDecision(BaseModel):
     record_confirmed: bool  # store the supplier's values; never the PO price or quantity
     date_status: Literal["ok", "awaiting_decision", "none"]
     alert: Alert | None
+    suggestion: "Suggestion | None" = None  # stage 10
 
 
 class DocumentDecision(BaseModel):
@@ -175,3 +184,124 @@ class DocumentDecision(BaseModel):
     route: Route  # worst route across lines
     confidence: float = Field(ge=0, le=1)  # min across lines
     supplier_email_draft: str | None
+
+
+# ---- shared pipeline shapes (CONTRACT.md) -------------------------------------------------
+
+
+class RawDocument(BaseModel):
+    """What ingest hands to the pipeline. Never contains truth."""
+
+    doc_id: str
+    email_text: str
+    attachment_text: str  # text layer of the PDF (or attachment.txt); empty if none
+    attachment_unreadable: bool = False  # an image or scan we cannot read: route to a human
+    attachment_source: Literal["none", "text_layer", "ocr", "vision", "unreadable"] = "none"
+    ocr_confidence: float | None = None  # mean OCR confidence when attachment_source is "ocr"
+    received_on: date | None = None  # when the confirmation arrived (needed to order confirmations)
+
+    @property
+    def combined_text(self) -> str:
+        return f"{self.email_text}\n{self.attachment_text}".strip()
+
+
+class NormalisedLine(BaseModel):
+    """One confirmation line after stage 4. None means 'not stated or not determinable'."""
+
+    index: int  # position in ConfirmationExtract.lines
+    supplier_item_code: str | None
+    description: str | None
+    quantity: Decimal | None
+    unit: str | None  # canonical, e.g. "PCE"
+    unit_price: Decimal | None  # per canonical unit, after per-100 handling
+    currency: str | None
+    delivery_date: NormalisedDate | None
+    parts: list[tuple[Decimal | None, NormalisedDate | None]] = []  # split deliveries
+    po_line_ref: int | None = None
+    flags: list[str] = []  # "ambiguous_number", "price_per_100", "year_inferred", ...
+    evidence_verified: bool = True  # every decision-relevant field has a verified quote
+    contradictions: list[str] = []  # field names with two different values in the document
+
+
+class LineMatch(BaseModel):
+    confirmation_index: int | None  # None: PO line with no confirmation line
+    po_line_no: int | None  # None: confirmation line with no PO line
+    method: Literal["ref", "code", "alias", "fuzzy", "none"]
+    score: float = Field(ge=0, le=1)
+    # material the supplier's code or wording points to; differs from the PO line's if substituted
+    named_material_id: str | None = None
+
+
+class ConfidenceSignals(BaseModel):
+    all_verified: bool
+    passes_agree: float | None  # share of fields where pass A and B agree; None if one pass
+    match_method: Literal["ref", "code", "alias", "fuzzy", "none"]
+    match_score: float
+    flags: list[str]
+    near_tolerance: bool
+    second_pass_missing: bool = False  # two passes were configured, only one produced a result
+
+
+class Suggestion(BaseModel):  # stage 10
+    action: str  # e.g. "record confirmed date, alert planner"
+    based_on: list[str]  # ids of the decision traces it comes from
+    prefilled: dict[str, str]
+
+
+class DecisionTrace(BaseModel):  # stage 10: one per human action
+    trace_id: str
+    supplier_id: str
+    exceptions: list[ExceptionType]
+    suggested: Suggestion | None
+    human_action: Literal["accepted", "edited", "rejected"]
+    final_values: dict[str, str]
+    seconds_to_decide: float
+    timestamp: datetime
+
+
+class SupplierProfile(BaseModel):  # stage 11: what the system has learned about one supplier
+    supplier_id: str
+    date_locale: Literal["dmy", "mdy"] | None = None  # None = unknown: ambiguous dates are flagged
+    kw_weekday: Literal["monday", "friday"] = "friday"
+    mode: dict[ExceptionType, Literal["review", "auto"]] = {}  # missing key = default mode
+
+
+class StageTrace(BaseModel):
+    """One pipeline stage, as shown step by step in the demo UI."""
+
+    name: Literal[
+        "ingest", "extract", "verify", "normalise", "match", "decide", "confidence", "draft"
+    ]
+    status: Literal["ok", "warn", "fail", "skipped"]
+    summary: str  # one human sentence
+    ms: float
+    detail: dict[str, Any] = {}  # JSON-safe stage output for the UI
+
+
+class CaseRun(BaseModel):
+    """Everything the UI needs for one processed case."""
+
+    case_id: str
+    extractor: str  # "rule-baseline" or the model ids used
+    mode: Literal["replay", "live"]
+    document: RawDocument
+    po: PurchaseOrder | None
+    extract: ConfirmationExtract | None
+    normalised: list[NormalisedLine]
+    matches: list[LineMatch]
+    stages: list[StageTrace]
+    decision: DocumentDecision
+    draft_checks: dict[str, bool] = {}
+    cost_usd: float = 0.0
+
+
+class ConfirmationRecord(BaseModel):
+    """What an earlier confirmation said about one PO line (earlier-confirmation tracking)."""
+
+    doc_id: str
+    po_number: str
+    po_line_no: int
+    received_on: date
+    quantity: Decimal | None
+    unit_price: Decimal | None
+    delivery_date: date | None

@@ -1,0 +1,25 @@
+{
+  "note": "The confirmation quotes PO 4500001999, which does not exist in our system. The whole document goes to buyer review with the reason 'PO not identified'.",
+  "po_number": "4500001999",
+  "lines": [
+    {
+      "po_line_no": null,
+      "raw": {
+        "quantity": "3.150",
+        "unit": "Stk",
+        "unit_price": "0,57",
+        "delivery_date": "10. März 2027"
+      },
+      "quantity": "3150",
+      "unit_price": "0.5700",
+      "delivery_date": "2027-03-10",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review"
+    }
+  ],
+  "route": "buyer_review",
+  "po_found": false
+}

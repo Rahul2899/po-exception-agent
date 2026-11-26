@@ -1,0 +1,61 @@
+{
+  "note": "Same price and quantity, later date. Criticality A, 21 days late: beyond the 7-day limit, alert escalate. Criticality C, 7 days late (5 working days): beyond the 2-working-day tolerance, inside the 30-day limit, alert warn. The dates are recorded either way. Any criticality B line matches.",
+  "po_number": "4500000049",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "600",
+        "unit": "Stk",
+        "unit_price": "0,0714",
+        "delivery_date": "15.04.2027"
+      },
+      "quantity": "600",
+      "unit_price": "0.0714",
+      "delivery_date": "2027-04-15",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "2.150",
+        "unit": "Stk",
+        "unit_price": "0,21",
+        "delivery_date": "31.05.2027"
+      },
+      "quantity": "2150",
+      "unit_price": "0.2100",
+      "delivery_date": "2027-05-31",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "buyer_review",
+      "alert_level": "escalate"
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "quantity": "1.050",
+        "unit": "Stk",
+        "unit_price": "0,06",
+        "delivery_date": "22.04.2027"
+      },
+      "quantity": "1050",
+      "unit_price": "0.0600",
+      "delivery_date": "2027-04-22",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review"
+}

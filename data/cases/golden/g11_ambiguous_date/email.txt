@@ -1,0 +1,18 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4500000006
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4500000006. We are pleased to confirm the following:
+
+Pos. 1 | TW-1002 | Stainless sheet 1.4301 2.0 mm | 2,500 kg | GBP 3.3165 per kg | delivery 05/14/2027
+Pos. 2 | TW-1004 | Cold-rolled strip DC01 0.5 mm | 16 t | GBP 966.00 per t | delivery 04/05/2027
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+
+--
+This message and any attachments are confidential and intended only for the addressee.

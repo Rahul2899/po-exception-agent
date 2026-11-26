@@ -1,0 +1,58 @@
+{
+  "note": "Three delivery parts add up to 2415, more than the 2300 ordered. Confirmed greater than ordered is a qty_change: buyer review, nothing written.",
+  "po_number": "4500000027",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "unit_price": "1,176",
+        "quantity_1": "1.150",
+        "delivery_date_1": "29.04.2027",
+        "quantity_2": "690",
+        "delivery_date_2": "6. Mai 2027",
+        "quantity_3": "575",
+        "delivery_date_3": "13.05.2027"
+      },
+      "quantity": "2415",
+      "unit_price": "1.1760",
+      "delivery_date": null,
+      "parts": [
+        {
+          "quantity": "1150",
+          "delivery_date": "2027-04-29"
+        },
+        {
+          "quantity": "690",
+          "delivery_date": "2027-05-06"
+        },
+        {
+          "quantity": "575",
+          "delivery_date": "2027-05-13"
+        }
+      ],
+      "exceptions": [
+        "qty_change"
+      ],
+      "route": "buyer_review"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "4.400",
+        "unit": "kg",
+        "unit_price": "1,339",
+        "delivery_date": "5. April 2027"
+      },
+      "quantity": "4400",
+      "unit_price": "1.3390",
+      "delivery_date": "2027-04-05",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "buyer_review"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "model": "rule-baseline (offline, one pass)",
+    "status": "measured",
+    "reason": "the same 20 documents as the model rows, no calibration",
+    "field_accuracy": {
+      "k": 189,
+      "n": 192,
+      "rate": 0.984375,
+      "low": 0.9550749394965397,
+      "high": 0.9946722030921646
+    },
+    "unsafe_auto_accept": {
+      "k": 2,
+      "n": 27,
+      "rate": 0.07407407407407407,
+      "low": 0.020554221697383523,
+      "high": 0.2336997729073062
+    },
+    "cost_usd_per_doc": 0.0,
+    "p50_ms": 0.9504790359642357
+  },
+  {
+    "model": "nvidia/nemotron-3.5-super-vl:free (single pass)",
+    "status": "measured",
+    "reason": "scored on 20 of 20 documents with a complete reply from every model; no latency: 20 of 20 documents have no recorded model time",
+    "field_accuracy": {
+      "k": 189,
+      "n": 192,
+      "rate": 0.984375,
+      "low": 0.9550749394965397,
+      "high": 0.9946722030921646
+    },
+    "unsafe_auto_accept": {
+      "k": 2,
+      "n": 26,
+      "rate": 0.07692307692307693,
+      "low": 0.02135463918337556,
+      "high": 0.24141947480515052
+    },
+    "cost_usd_per_doc": 0.0,
+    "p50_ms": null
+  },
+  {
+    "model": "nvidia/nemotron-3.5-super-vl:free + baidu/ernie-5.5-flash-preview:free (two-pass)",
+    "status": "measured",
+    "reason": "scored on 20 of 20 documents with a complete reply from every model; no latency: 20 of 20 documents have no recorded model time; pass agreement 42 of 45 lines",
+    "field_accuracy": {
+      "k": 189,
+      "n": 192,
+      "rate": 0.984375,
+      "low": 0.9550749394965397,
+      "high": 0.9946722030921646
+    },
+    "unsafe_auto_accept": {
+      "k": 2,
+      "n": 26,
+      "rate": 0.07692307692307693,
+      "low": 0.02135463918337556,
+      "high": 0.24141947480515052
+    },
+    "cost_usd_per_doc": 0.0,
+    "p50_ms": null
+  }
+]

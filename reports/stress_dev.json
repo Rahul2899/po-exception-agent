@@ -1,0 +1,1666 @@
+{
+  "split": "dev",
+  "extractor": "rule-baseline",
+  "n_docs": 300,
+  "seed": 1,
+  "rates": [
+    {
+      "rate": 0.0,
+      "n_lines": 988,
+      "faults_injected": {
+        "digit_misread": 0,
+        "hallucinated": 0,
+        "swapped": 0,
+        "dropped": 0
+      },
+      "lines_corrupted": 0,
+      "lines_at_risk": 0,
+      "configs": [
+        {
+          "config": "full system",
+          "auto_accept_rate": {
+            "k": 817,
+            "n": 988,
+            "rate": 0.8269230769230769,
+            "low": 0.8020784448848167,
+            "high": 0.8492352326217528
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "corrupted_caught": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "no confidence gate",
+          "auto_accept_rate": {
+            "k": 817,
+            "n": 988,
+            "rate": 0.8269230769230769,
+            "low": 0.8020784448848167,
+            "high": 0.8492352326217528
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "corrupted_caught": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "no evidence verification",
+          "auto_accept_rate": {
+            "k": 817,
+            "n": 988,
+            "rate": 0.8269230769230769,
+            "low": 0.8020784448848167,
+            "high": 0.8492352326217528
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 817,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0046800746940700855
+          },
+          "corrupted_caught": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "single pass",
+          "auto_accept_rate": {
+            "k": 815,
+            "n": 988,
+            "rate": 0.8248987854251012,
+            "low": 0.7999542850217596,
+            "high": 0.8473264904569056
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 815,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.004691505658725692
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 815,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.004691505658725692
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 815,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.004691505658725692
+          },
+          "corrupted_caught": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "naive",
+          "auto_accept_rate": {
+            "k": 778,
+            "n": 988,
+            "rate": 0.7874493927125507,
+            "low": 0.7608505990057386,
+            "high": 0.8118214889566941
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 778,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.004913527241323562
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 778,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.004913527241323562
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 778,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.004913527241323562
+          },
+          "corrupted_caught": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 1.0
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 0,
+              "n": 0,
+              "rate": 0.0,
+              "low": 0.0,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        }
+      ],
+      "catch_breakdown": {},
+      "signals_fired": {},
+      "slipped": {
+        "lines": 0,
+        "value_wrong": 0,
+        "passes_disagreed": 0,
+        "value_wrong_and_passes_disagreed": 0
+      },
+      "reproduction_mismatches": 0
+    },
+    {
+      "rate": 0.02,
+      "n_lines": 988,
+      "faults_injected": {
+        "digit_misread": 45,
+        "hallucinated": 61,
+        "swapped": 49,
+        "dropped": 56
+      },
+      "lines_corrupted": 104,
+      "lines_at_risk": 85,
+      "configs": [
+        {
+          "config": "full system",
+          "auto_accept_rate": {
+            "k": 654,
+            "n": 988,
+            "rate": 0.6619433198380567,
+            "low": 0.6318692462376704,
+            "high": 0.6907629159946861
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 654,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005839703661185306
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 654,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005839703661185306
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 654,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005839703661185306
+          },
+          "corrupted_caught": {
+            "k": 85,
+            "n": 85,
+            "rate": 1.0,
+            "low": 0.9567589957857582,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 85,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.04324100421424198
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 18,
+              "n": 18,
+              "rate": 1.0,
+              "low": 0.8241154494176252,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 23,
+              "n": 23,
+              "rate": 1.0,
+              "low": 0.8568788745827374,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 25,
+              "n": 25,
+              "rate": 1.0,
+              "low": 0.8668035060468213,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 19,
+              "n": 19,
+              "rate": 1.0,
+              "low": 0.8318156346315496,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "no confidence gate",
+          "auto_accept_rate": {
+            "k": 750,
+            "n": 988,
+            "rate": 0.7591093117408907,
+            "low": 0.73147361526219,
+            "high": 0.7847378443095804
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 750,
+            "rate": 0.0,
+            "low": 4.336808689942018e-19,
+            "high": 0.005096030784185961
+          },
+          "wrong_value": {
+            "k": 7,
+            "n": 750,
+            "rate": 0.009333333333333334,
+            "low": 0.004528219710066195,
+            "high": 0.01913935183281496
+          },
+          "unsafe_any": {
+            "k": 7,
+            "n": 750,
+            "rate": 0.009333333333333334,
+            "low": 0.004528219710066195,
+            "high": 0.01913935183281496
+          },
+          "corrupted_caught": {
+            "k": 67,
+            "n": 85,
+            "rate": 0.788235294117647,
+            "low": 0.6899046779150664,
+            "high": 0.8616387431849588
+          },
+          "corrupted_wrong": {
+            "k": 7,
+            "n": 85,
+            "rate": 0.08235294117647059,
+            "low": 0.04046320889853023,
+            "high": 0.16036162991571895
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 18,
+              "n": 18,
+              "rate": 1.0,
+              "low": 0.8241154494176252,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 23,
+              "n": 23,
+              "rate": 1.0,
+              "low": 0.8568788745827374,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 18,
+              "n": 25,
+              "rate": 0.72,
+              "low": 0.5242302810344169,
+              "high": 0.8571632616261843
+            },
+            "dropped": {
+              "k": 8,
+              "n": 19,
+              "rate": 0.42105263157894735,
+              "low": 0.2314162039203038,
+              "high": 0.6372444853483988
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": "009_s11 line 5: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults ['swapped'], 0.00 wrongly accepted"
+        },
+        {
+          "config": "no evidence verification",
+          "auto_accept_rate": {
+            "k": 654,
+            "n": 988,
+            "rate": 0.6619433198380567,
+            "low": 0.6318692462376704,
+            "high": 0.6907629159946861
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 654,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005839703661185306
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 654,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005839703661185306
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 654,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005839703661185306
+          },
+          "corrupted_caught": {
+            "k": 85,
+            "n": 85,
+            "rate": 1.0,
+            "low": 0.9567589957857582,
+            "high": 1.0
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 85,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.04324100421424198
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 18,
+              "n": 18,
+              "rate": 1.0,
+              "low": 0.8241154494176252,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 23,
+              "n": 23,
+              "rate": 1.0,
+              "low": 0.8568788745827374,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 25,
+              "n": 25,
+              "rate": 1.0,
+              "low": 0.8668035060468213,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 19,
+              "n": 19,
+              "rate": 1.0,
+              "low": 0.8318156346315496,
+              "high": 1.0
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "single pass",
+          "auto_accept_rate": {
+            "k": 748,
+            "n": 988,
+            "rate": 0.757085020242915,
+            "low": 0.729381582095642,
+            "high": 0.782796975448224
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 748,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005109586912988054
+          },
+          "wrong_value": {
+            "k": 7,
+            "n": 748,
+            "rate": 0.009358288770053475,
+            "low": 0.0045403464226356,
+            "high": 0.019190184050804544
+          },
+          "unsafe_any": {
+            "k": 7,
+            "n": 748,
+            "rate": 0.009358288770053475,
+            "low": 0.0045403464226356,
+            "high": 0.019190184050804544
+          },
+          "corrupted_caught": {
+            "k": 67,
+            "n": 85,
+            "rate": 0.788235294117647,
+            "low": 0.6899046779150664,
+            "high": 0.8616387431849588
+          },
+          "corrupted_wrong": {
+            "k": 7,
+            "n": 85,
+            "rate": 0.08235294117647059,
+            "low": 0.04046320889853023,
+            "high": 0.16036162991571895
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 18,
+              "n": 18,
+              "rate": 1.0,
+              "low": 0.8241154494176252,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 23,
+              "n": 23,
+              "rate": 1.0,
+              "low": 0.8568788745827374,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 18,
+              "n": 25,
+              "rate": 0.72,
+              "low": 0.5242302810344169,
+              "high": 0.8571632616261843
+            },
+            "dropped": {
+              "k": 8,
+              "n": 19,
+              "rate": 0.42105263157894735,
+              "low": 0.2314162039203038,
+              "high": 0.6372444853483988
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": "009_s11 line 5: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults ['swapped'], 0.00 wrongly accepted"
+        },
+        {
+          "config": "naive",
+          "auto_accept_rate": {
+            "k": 717,
+            "n": 988,
+            "rate": 0.7257085020242915,
+            "low": 0.697053962253817,
+            "high": 0.7526146138575298
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 717,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005329326165415536
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 717,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005329326165415536
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 717,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005329326165415536
+          },
+          "corrupted_caught": {
+            "k": 64,
+            "n": 85,
+            "rate": 0.7529411764705882,
+            "low": 0.651652476458812,
+            "high": 0.8323550155269245
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 85,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.04324100421424198
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 15,
+              "n": 18,
+              "rate": 0.8333333333333334,
+              "low": 0.6077750036164076,
+              "high": 0.9416352959953425
+            },
+            "hallucinated": {
+              "k": 16,
+              "n": 23,
+              "rate": 0.6956521739130435,
+              "low": 0.49133870939427393,
+              "high": 0.8439617197902755
+            },
+            "swapped": {
+              "k": 25,
+              "n": 25,
+              "rate": 1.0,
+              "low": 0.8668035060468213,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 8,
+              "n": 19,
+              "rate": 0.42105263157894735,
+              "low": 0.2314162039203038,
+              "high": 0.6372444853483988
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        }
+      ],
+      "catch_breakdown": {
+        "rules": 54,
+        "disagreement": 18,
+        "verification": 13
+      },
+      "signals_fired": {
+        "rules": 54,
+        "verification": 41,
+        "disagreement": 85
+      },
+      "slipped": {
+        "lines": 0,
+        "value_wrong": 0,
+        "passes_disagreed": 0,
+        "value_wrong_and_passes_disagreed": 0
+      },
+      "reproduction_mismatches": 0
+    },
+    {
+      "rate": 0.05,
+      "n_lines": 988,
+      "faults_injected": {
+        "digit_misread": 124,
+        "hallucinated": 133,
+        "swapped": 110,
+        "dropped": 136
+      },
+      "lines_corrupted": 233,
+      "lines_at_risk": 186,
+      "configs": [
+        {
+          "config": "full system",
+          "auto_accept_rate": {
+            "k": 483,
+            "n": 988,
+            "rate": 0.4888663967611336,
+            "low": 0.45779968937144316,
+            "high": 0.5200193494750824
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 483,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007890862243489461
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 483,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007890862243489461
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 483,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007890862243489461
+          },
+          "corrupted_caught": {
+            "k": 185,
+            "n": 186,
+            "rate": 0.9946236559139785,
+            "low": 0.9701787472015778,
+            "high": 0.9990503364133939
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 186,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.02023581765008302
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 45,
+              "n": 45,
+              "rate": 1.0,
+              "low": 0.9213457380593594,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 53,
+              "n": 53,
+              "rate": 1.0,
+              "low": 0.9324156955469234,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 46,
+              "n": 46,
+              "rate": 1.0,
+              "low": 0.9229238226702192,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 53,
+              "n": 54,
+              "rate": 0.9814814814814815,
+              "low": 0.902283346415128,
+              "high": 0.996723596684648
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "no confidence gate",
+          "auto_accept_rate": {
+            "k": 661,
+            "n": 988,
+            "rate": 0.6690283400809717,
+            "low": 0.6390808475884358,
+            "high": 0.6976664717415864
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 661,
+            "rate": 0.0,
+            "low": 4.336808689942018e-19,
+            "high": 0.005778218450830994
+          },
+          "wrong_value": {
+            "k": 8,
+            "n": 661,
+            "rate": 0.012102874432677761,
+            "low": 0.006145125421005572,
+            "high": 0.02369897579047097
+          },
+          "unsafe_any": {
+            "k": 8,
+            "n": 661,
+            "rate": 0.012102874432677761,
+            "low": 0.006145125421005572,
+            "high": 0.02369897579047097
+          },
+          "corrupted_caught": {
+            "k": 154,
+            "n": 186,
+            "rate": 0.8279569892473119,
+            "low": 0.767223210543145,
+            "high": 0.8754178122885211
+          },
+          "corrupted_wrong": {
+            "k": 8,
+            "n": 186,
+            "rate": 0.043010752688172046,
+            "low": 0.02195252531516632,
+            "high": 0.08256408221447946
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 45,
+              "n": 45,
+              "rate": 1.0,
+              "low": 0.9213457380593594,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 53,
+              "n": 53,
+              "rate": 1.0,
+              "low": 0.9324156955469234,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 38,
+              "n": 46,
+              "rate": 0.8260869565217391,
+              "low": 0.6927636765607748,
+              "high": 0.9091431643111074
+            },
+            "dropped": {
+              "k": 30,
+              "n": 54,
+              "rate": 0.5555555555555556,
+              "low": 0.42375413911364457,
+              "high": 0.6799774312440219
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": "009_s11 line 5: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults ['swapped'], 0.00 wrongly accepted"
+        },
+        {
+          "config": "no evidence verification",
+          "auto_accept_rate": {
+            "k": 483,
+            "n": 988,
+            "rate": 0.4888663967611336,
+            "low": 0.45779968937144316,
+            "high": 0.5200193494750824
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 483,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007890862243489461
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 483,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007890862243489461
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 483,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007890862243489461
+          },
+          "corrupted_caught": {
+            "k": 185,
+            "n": 186,
+            "rate": 0.9946236559139785,
+            "low": 0.9701787472015778,
+            "high": 0.9990503364133939
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 186,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.02023581765008302
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 45,
+              "n": 45,
+              "rate": 1.0,
+              "low": 0.9213457380593594,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 53,
+              "n": 53,
+              "rate": 1.0,
+              "low": 0.9324156955469234,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 46,
+              "n": 46,
+              "rate": 1.0,
+              "low": 0.9229238226702192,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 53,
+              "n": 54,
+              "rate": 0.9814814814814815,
+              "low": 0.902283346415128,
+              "high": 0.996723596684648
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "single pass",
+          "auto_accept_rate": {
+            "k": 659,
+            "n": 988,
+            "rate": 0.667004048582996,
+            "low": 0.6370196339152571,
+            "high": 0.6956947833868606
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 659,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.0057956531394529245
+          },
+          "wrong_value": {
+            "k": 8,
+            "n": 659,
+            "rate": 0.012139605462822459,
+            "low": 0.00616381311043635,
+            "high": 0.023770337069636834
+          },
+          "unsafe_any": {
+            "k": 8,
+            "n": 659,
+            "rate": 0.012139605462822459,
+            "low": 0.00616381311043635,
+            "high": 0.023770337069636834
+          },
+          "corrupted_caught": {
+            "k": 154,
+            "n": 186,
+            "rate": 0.8279569892473119,
+            "low": 0.767223210543145,
+            "high": 0.8754178122885211
+          },
+          "corrupted_wrong": {
+            "k": 8,
+            "n": 186,
+            "rate": 0.043010752688172046,
+            "low": 0.02195252531516632,
+            "high": 0.08256408221447946
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 45,
+              "n": 45,
+              "rate": 1.0,
+              "low": 0.9213457380593594,
+              "high": 1.0
+            },
+            "hallucinated": {
+              "k": 53,
+              "n": 53,
+              "rate": 1.0,
+              "low": 0.9324156955469234,
+              "high": 1.0
+            },
+            "swapped": {
+              "k": 38,
+              "n": 46,
+              "rate": 0.8260869565217391,
+              "low": 0.6927636765607748,
+              "high": 0.9091431643111074
+            },
+            "dropped": {
+              "k": 30,
+              "n": 54,
+              "rate": 0.5555555555555556,
+              "low": 0.42375413911364457,
+              "high": 0.6799774312440219
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": "009_s11 line 5: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults ['swapped'], 0.00 wrongly accepted"
+        },
+        {
+          "config": "naive",
+          "auto_accept_rate": {
+            "k": 639,
+            "n": 988,
+            "rate": 0.6467611336032388,
+            "low": 0.6164404092396966,
+            "high": 0.6759449877833764
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 639,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005975966707817291
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 639,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005975966707817291
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 639,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.005975966707817291
+          },
+          "corrupted_caught": {
+            "k": 144,
+            "n": 186,
+            "rate": 0.7741935483870968,
+            "low": 0.7089091884701272,
+            "high": 0.8283808470120854
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 186,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.02023581765008302
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 37,
+              "n": 45,
+              "rate": 0.8222222222222222,
+              "low": 0.6866989315634587,
+              "high": 0.9070572107414617
+            },
+            "hallucinated": {
+              "k": 42,
+              "n": 53,
+              "rate": 0.7924528301886793,
+              "low": 0.6654199754433079,
+              "high": 0.8799552427067794
+            },
+            "swapped": {
+              "k": 46,
+              "n": 46,
+              "rate": 1.0,
+              "low": 0.9229238226702192,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 30,
+              "n": 54,
+              "rate": 0.5555555555555556,
+              "low": 0.42375413911364457,
+              "high": 0.6799774312440219
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        }
+      ],
+      "catch_breakdown": {
+        "verification": 26,
+        "rules": 128,
+        "disagreement": 31,
+        "not caught: value still right": 1
+      },
+      "signals_fired": {
+        "verification": 96,
+        "disagreement": 184,
+        "rules": 128
+      },
+      "slipped": {
+        "lines": 1,
+        "value_wrong": 0,
+        "passes_disagreed": 0,
+        "value_wrong_and_passes_disagreed": 0
+      },
+      "reproduction_mismatches": 0
+    },
+    {
+      "rate": 0.1,
+      "n_lines": 988,
+      "faults_injected": {
+        "digit_misread": 239,
+        "hallucinated": 322,
+        "swapped": 198,
+        "dropped": 278
+      },
+      "lines_corrupted": 420,
+      "lines_at_risk": 350,
+      "configs": [
+        {
+          "config": "full system",
+          "auto_accept_rate": {
+            "k": 267,
+            "n": 988,
+            "rate": 0.2702429149797571,
+            "low": 0.24348082945795005,
+            "high": 0.29878479037489436
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 267,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.014183936293390674
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 267,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.014183936293390674
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 267,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.014183936293390674
+          },
+          "corrupted_caught": {
+            "k": 348,
+            "n": 350,
+            "rate": 0.9942857142857143,
+            "low": 0.9794071030092028,
+            "high": 0.9984315683058717
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 350,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.010856835374924824
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 90,
+              "n": 90,
+              "rate": 1.0,
+              "low": 0.9590629315783191,
+              "high": 0.9999999999999999
+            },
+            "hallucinated": {
+              "k": 122,
+              "n": 122,
+              "rate": 1.0,
+              "low": 0.9694727339766817,
+              "high": 0.9999999999999999
+            },
+            "swapped": {
+              "k": 75,
+              "n": 75,
+              "rate": 1.0,
+              "low": 0.9512744540953,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 111,
+              "n": 113,
+              "rate": 0.9823008849557522,
+              "low": 0.9377540468123469,
+              "high": 0.9951328701761231
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "no confidence gate",
+          "auto_accept_rate": {
+            "k": 515,
+            "n": 988,
+            "rate": 0.521255060728745,
+            "low": 0.49008324015853044,
+            "high": 0.5522622311344663
+          },
+          "unsafe_route": {
+            "k": 1,
+            "n": 515,
+            "rate": 0.001941747572815534,
+            "low": 0.00034283957881430134,
+            "high": 0.01091608800139515
+          },
+          "wrong_value": {
+            "k": 10,
+            "n": 515,
+            "rate": 0.019417475728155338,
+            "low": 0.01058061341873298,
+            "high": 0.03537098336918842
+          },
+          "unsafe_any": {
+            "k": 10,
+            "n": 515,
+            "rate": 0.019417475728155338,
+            "low": 0.01058061341873298,
+            "high": 0.03537098336918842
+          },
+          "corrupted_caught": {
+            "k": 301,
+            "n": 350,
+            "rate": 0.86,
+            "low": 0.8197261842625281,
+            "high": 0.892456894267526
+          },
+          "corrupted_wrong": {
+            "k": 9,
+            "n": 350,
+            "rate": 0.025714285714285714,
+            "low": 0.013586037837257259,
+            "high": 0.04814101743267143
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 90,
+              "n": 90,
+              "rate": 1.0,
+              "low": 0.9590629315783191,
+              "high": 0.9999999999999999
+            },
+            "hallucinated": {
+              "k": 122,
+              "n": 122,
+              "rate": 1.0,
+              "low": 0.9694727339766817,
+              "high": 0.9999999999999999
+            },
+            "swapped": {
+              "k": 66,
+              "n": 75,
+              "rate": 0.88,
+              "low": 0.7874015748031495,
+              "high": 0.9355670103092784
+            },
+            "dropped": {
+              "k": 73,
+              "n": 113,
+              "rate": 0.6460176991150443,
+              "low": 0.5543738004428792,
+              "high": 0.7280598533242723
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": "009_s11 line 5: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults ['swapped'], 0.00 wrongly accepted"
+        },
+        {
+          "config": "no evidence verification",
+          "auto_accept_rate": {
+            "k": 267,
+            "n": 988,
+            "rate": 0.2702429149797571,
+            "low": 0.24348082945795005,
+            "high": 0.29878479037489436
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 267,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.014183936293390674
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 267,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.014183936293390674
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 267,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.014183936293390674
+          },
+          "corrupted_caught": {
+            "k": 348,
+            "n": 350,
+            "rate": 0.9942857142857143,
+            "low": 0.9794071030092028,
+            "high": 0.9984315683058717
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 350,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.010856835374924824
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 90,
+              "n": 90,
+              "rate": 1.0,
+              "low": 0.9590629315783191,
+              "high": 0.9999999999999999
+            },
+            "hallucinated": {
+              "k": 122,
+              "n": 122,
+              "rate": 1.0,
+              "low": 0.9694727339766817,
+              "high": 0.9999999999999999
+            },
+            "swapped": {
+              "k": 75,
+              "n": 75,
+              "rate": 1.0,
+              "low": 0.9512744540953,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 111,
+              "n": 113,
+              "rate": 0.9823008849557522,
+              "low": 0.9377540468123469,
+              "high": 0.9951328701761231
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        },
+        {
+          "config": "single pass",
+          "auto_accept_rate": {
+            "k": 513,
+            "n": 988,
+            "rate": 0.5192307692307693,
+            "low": 0.4880617042569316,
+            "high": 0.5502508650081609
+          },
+          "unsafe_route": {
+            "k": 1,
+            "n": 513,
+            "rate": 0.001949317738791423,
+            "low": 0.00034417650750642476,
+            "high": 0.01095831926682753
+          },
+          "wrong_value": {
+            "k": 10,
+            "n": 513,
+            "rate": 0.01949317738791423,
+            "low": 0.010621994240995195,
+            "high": 0.03550741949040723
+          },
+          "unsafe_any": {
+            "k": 10,
+            "n": 513,
+            "rate": 0.01949317738791423,
+            "low": 0.010621994240995195,
+            "high": 0.03550741949040723
+          },
+          "corrupted_caught": {
+            "k": 301,
+            "n": 350,
+            "rate": 0.86,
+            "low": 0.8197261842625281,
+            "high": 0.892456894267526
+          },
+          "corrupted_wrong": {
+            "k": 9,
+            "n": 350,
+            "rate": 0.025714285714285714,
+            "low": 0.013586037837257259,
+            "high": 0.04814101743267143
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 90,
+              "n": 90,
+              "rate": 1.0,
+              "low": 0.9590629315783191,
+              "high": 0.9999999999999999
+            },
+            "hallucinated": {
+              "k": 122,
+              "n": 122,
+              "rate": 1.0,
+              "low": 0.9694727339766817,
+              "high": 0.9999999999999999
+            },
+            "swapped": {
+              "k": 66,
+              "n": 75,
+              "rate": 0.88,
+              "low": 0.7874015748031495,
+              "high": 0.9355670103092784
+            },
+            "dropped": {
+              "k": 73,
+              "n": 113,
+              "rate": 0.6460176991150443,
+              "low": 0.5543738004428792,
+              "high": 0.7280598533242723
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": "009_s11 line 5: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults ['swapped'], 0.00 wrongly accepted"
+        },
+        {
+          "config": "naive",
+          "auto_accept_rate": {
+            "k": 523,
+            "n": 988,
+            "rate": 0.5293522267206477,
+            "low": 0.49817448113777846,
+            "high": 0.560302598266836
+          },
+          "unsafe_route": {
+            "k": 0,
+            "n": 523,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007291755244840194
+          },
+          "wrong_value": {
+            "k": 0,
+            "n": 523,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007291755244840194
+          },
+          "unsafe_any": {
+            "k": 0,
+            "n": 523,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.007291755244840194
+          },
+          "corrupted_caught": {
+            "k": 269,
+            "n": 350,
+            "rate": 0.7685714285714286,
+            "low": 0.7216146940722429,
+            "high": 0.8096964914977974
+          },
+          "corrupted_wrong": {
+            "k": 0,
+            "n": 350,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.010856835374924824
+          },
+          "caught_by_kind": {
+            "digit_misread": {
+              "k": 73,
+              "n": 90,
+              "rate": 0.8111111111111111,
+              "low": 0.7181618666315032,
+              "high": 0.8785884019061175
+            },
+            "hallucinated": {
+              "k": 98,
+              "n": 122,
+              "rate": 0.8032786885245902,
+              "low": 0.7239511941763339,
+              "high": 0.8640896444652599
+            },
+            "swapped": {
+              "k": 75,
+              "n": 75,
+              "rate": 1.0,
+              "low": 0.9512744540953,
+              "high": 1.0
+            },
+            "dropped": {
+              "k": 71,
+              "n": 113,
+              "rate": 0.6283185840707964,
+              "low": 0.5363721871689842,
+              "high": 0.711827084323361
+            }
+          },
+          "value_weighted_unsafe": 0.0,
+          "worst_miss": null
+        }
+      ],
+      "catch_breakdown": {
+        "verification": 53,
+        "disagreement": 47,
+        "rules": 248,
+        "not caught: value still right": 2
+      },
+      "signals_fired": {
+        "verification": 202,
+        "disagreement": 344,
+        "rules": 248
+      },
+      "slipped": {
+        "lines": 2,
+        "value_wrong": 0,
+        "passes_disagreed": 0,
+        "value_wrong_and_passes_disagreed": 0
+      },
+      "reproduction_mismatches": 0
+    }
+  ]
+}

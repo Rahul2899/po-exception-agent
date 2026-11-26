@@ -1,0 +1,58 @@
+{
+  "note": "'Liefertermin KW 14' is a week, not the 14th. ISO week 14 of 2027 is 5-11 April; recorded as Friday 9 April (kw_default_weekday), which equals the requested date, so no date shift. Precision is 'week' and the flag from_calendar_week lowers confidence in real runs; the route here assumes confidence 1.0.",
+  "po_number": "4500000024",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "4.350",
+        "unit": "kg",
+        "unit_price": "3,216",
+        "delivery_date": "KW 14"
+      },
+      "quantity": "4350",
+      "unit_price": "3.2160",
+      "delivery_date": "2027-04-09",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "2.700",
+        "unit": "kg",
+        "unit_price": "1,352",
+        "delivery_date": "18.05.2027"
+      },
+      "quantity": "2700",
+      "unit_price": "1.3520",
+      "delivery_date": "2027-05-18",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "quantity": "1.600",
+        "unit": "kg",
+        "unit_price": "1,1155",
+        "delivery_date": "18.03.2027"
+      },
+      "quantity": "1600",
+      "unit_price": "1.1155",
+      "delivery_date": "2027-03-18",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "auto_accept"
+}
