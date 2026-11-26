@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000059",
+  "supplier_id": "S11",
+  "po_date": "2027-03-09",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "0.0864",
+      "currency": "GBP",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "0.0693",
+      "currency": "GBP",
+      "requested_date": "2027-04-05",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000047 - Auftragsbestätigung
+Date: Wed, 10 Mar 2027 17:07:00 +0100
+Sehr geehrte Damen und Herren,
+
+Thank you for your order no. 4600000047. We are pleased to confirm the following:
+Please see attachment.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+This message and any attachments are confidential and intended only for the addressee.

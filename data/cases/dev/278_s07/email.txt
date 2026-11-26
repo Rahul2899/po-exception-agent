@@ -1,0 +1,16 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4609000277
+Date: Tue, 4 May 2027 13:09:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4609000277. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 3011 Rotterdam, Amtsgericht 3011 Rotterdam, HRB 35295

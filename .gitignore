@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Local runtime data (app store, uploads, page images)
+var/
+*.sqlite
+*.db
+.cache/
+# Frontend
+web/node_modules/
+web/dist/
+web/.vite/
+.wrangler/
+.DS_Store
+# Videos are large (20+ MB); keep them out of git and upload to LinkedIn directly
+docs/video/*.mp4
+# Replay trails: trail_test.json (1,036,121 bytes) is over the 1000 KB pre-commit limit; both trails are ignored because `poagent replay --split <split>` writes them again
+reports/trail_*.json
+
+# Local coverage and reproducible web export
+.coverage
+.coverage.*
+htmlcov/
+web/public/demo/
+*.sqlite-*
+*.db-*
+
+# Local model recordings
+data/recorded/

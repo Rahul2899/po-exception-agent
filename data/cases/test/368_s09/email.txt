@@ -1,0 +1,18 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Updated order confirmation - 4700000331
+Date: Mon, 3 May 2027 10:22:00 +0100
+Hello,
+
+Thank you for your order no. 4700000331. We are pleased to confirm the following:
+Please note the updated confirmation.
+Pos. 1 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | 1,050 kg | EUR 3.162 per kg | delivery 1 June 2027
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+This message and any attachments are confidential and intended only for the addressee.

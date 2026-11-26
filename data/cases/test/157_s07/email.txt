@@ -1,0 +1,19 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000157
+Date: Fri, 26 Mar 2027 12:33:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000157. Wir bestätigen Ihnen folgende Positionen:
+1) VK-1002 Stahlblech DC04 2,0 mm: 2.150 kg, 1,14 EUR je kg, Liefertermin 15.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+Havenstraat 40, 3011 Rotterdam
+Tel. +31 10 5550 123
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 3011 Rotterdam, Amtsgericht 3011 Rotterdam, HRB 77794

@@ -1,0 +1,18 @@
+{
+  "po_number": "4700000235",
+  "supplier_id": "S08",
+  "po_date": "2027-04-07",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "1100",
+      "unit": "PCE",
+      "unit_price": "9.8000",
+      "currency": "EUR",
+      "requested_date": "2027-04-30",
+      "criticality": "C"
+    }
+  ]
+}

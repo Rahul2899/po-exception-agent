@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000093",
+  "supplier_id": "S07",
+  "po_date": "2027-03-18",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M003",
+      "description": "Stahlblech DC04 2,0 mm",
+      "quantity": "2900",
+      "unit": "KG",
+      "unit_price": "1.2480",
+      "currency": "EUR",
+      "requested_date": "2027-04-30",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M008",
+      "description": "Aluminiumblech EN AW-5754 2,0 mm",
+      "quantity": "3700",
+      "unit": "KG",
+      "unit_price": "3.0380",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M006",
+      "description": "Verzinktes Blech DX51 0,8 mm",
+      "quantity": "600",
+      "unit": "KG",
+      "unit_price": "1.3390",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M002",
+      "description": "Stahlblech DC01 1,5 mm",
+      "quantity": "3400",
+      "unit": "KG",
+      "unit_price": "1.1424",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "A"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000300",
+  "supplier_id": "S04",
+  "po_date": "2027-04-20",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "15",
+      "unit": "TNE",
+      "unit_price": "584.1000",
+      "currency": "EUR",
+      "requested_date": "2027-05-14",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "4800",
+      "unit": "KG",
+      "unit_price": "5.4320",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "3350",
+      "unit": "KG",
+      "unit_price": "3.2980",
+      "currency": "EUR",
+      "requested_date": "2027-05-11",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1950",
+      "unit": "KG",
+      "unit_price": "1.3775",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "B"
+    }
+  ]
+}

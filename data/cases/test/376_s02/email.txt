@@ -1,0 +1,24 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000376
+Date: Wed, 5 May 2027 08:29:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000376. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 400 St. | 0,3136 EUR je St. | Liefertermin 11. Juni 2027
+Pos. 2 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 4.250 St. | 1,824 EUR je St. | Liefertermin 21.06.2027
+Pos. 3 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERZINKT | 2.500 St. | 0,2716 EUR je St. | Liefertermin 21.05.2027
+Pos. 4 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 2.900 St. | 0,1164 EUR je St. | Liefertermin KW 21
+Pos. 5 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 3.750 St. | 0,0618 EUR je St. | Liefertermin 7. Juni 2027
+Pos. 6 | HV-1005 | UNTERLEGSCHEIBE M8 A2 | 2.350 St. | 0,0291 EUR je St. | Liefertermin 16.06.2027
+Pos. 7 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 1.300 St. | 0,55 EUR je St. | Liefertermin 23.06.2027
+Pos. 8 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 600 St. | 0,2037 EUR je St. | Liefertermin 15.06.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 90411 Nürnberg, Amtsgericht 90411 Nürnberg, HRB 57969

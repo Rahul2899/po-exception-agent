@@ -1,0 +1,15 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500000002
+Date: Mon, 15 Feb 2027 11:29:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000002. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,22 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4700000269
+Date: Thu, 15 Apr 2027 09:21:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000269. We are pleased to confirm the following:
+Pos. 1 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 5 t | EUR 811.20 per t | delivery 6 May 2027
+Pos. 2 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | Part 1: 1,400 kg on 3 June 2027; Part 2: 1,900 kg on 8 June 2027 | EUR 3.255 per kg
+Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 4,050 kg | EUR 1.20 per kg | delivery 20.05.2027
+Pos. 4 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 3,850 kg | EUR 3.366 per kg | delivery 10 May 2027
+The detailed confirmation is attached.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 40-001 Katowice, company no. 8443

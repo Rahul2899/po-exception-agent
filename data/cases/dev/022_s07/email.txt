@@ -1,0 +1,23 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000022
+Date: Thu, 4 Mar 2027 17:56:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000022. Wir bestätigen Ihnen folgende Positionen:
+10) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 1.350 kg, 3,4194 EUR je kg, Liefertermin 22.04.2027
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+Havenstraat 40, 3011 Rotterdam
+Tel. +31 10 5550 123
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 3011 Rotterdam, Amtsgericht 3011 Rotterdam, HRB 92505
+
+Am 01.03.2027 um 09:14 schrieb Pieter de Vries <orders@s07-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> 1) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 1.350 kg, 3,5904 EUR je kg, Liefertermin 4. Mai 2027

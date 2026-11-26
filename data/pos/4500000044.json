@@ -1,0 +1,73 @@
+{
+  "po_number": "4500000044",
+  "supplier_id": "S10",
+  "po_date": "2027-02-19",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "600",
+      "unit": "KG",
+      "unit_price": "3.3320",
+      "currency": "EUR",
+      "requested_date": "2027-03-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "4950",
+      "unit": "KG",
+      "unit_price": "0.8585",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "4050",
+      "unit": "KG",
+      "unit_price": "1.4210",
+      "currency": "EUR",
+      "requested_date": "2027-04-29",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "2950",
+      "unit": "KG",
+      "unit_price": "5.7120",
+      "currency": "EUR",
+      "requested_date": "2027-04-02",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "2800",
+      "unit": "KG",
+      "unit_price": "0.2970",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "450",
+      "unit": "KG",
+      "unit_price": "1.9760",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4709000132
+Date: Tue, 23 Mar 2027 10:59:00 +0100
+Hi all,
+
+the confirmation from Thornbury Wire & Sheet Ltd for PO 4709000132 just arrived, please check.
+
+Regards
+Mehmet
+
+---------- Forwarded message ----------
+From: Helen Thornbury <orders@s12-supplier.example>
+Sent: Tuesday, March 23, 2027 10:59 AM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4709000132
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4709000132. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.

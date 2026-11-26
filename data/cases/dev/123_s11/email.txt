@@ -1,0 +1,18 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation (resent) - 4600000117
+Date: Mon, 29 Mar 2027 12:54:00 +0100
+Hello,
+
+Thank you for your order no. 4600000117. We are pleased to confirm the following:
+We are sending the confirmation once more to be safe.
+Pos. 1 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 4,750 pc | GBP 0.1078 per pc | delivery May 7, 2027
+Pos. 2 | AP-1006 | SOCKET HEAD SCREW M6X20 A2 | 3,500 pc | GBP 0.1995 per pc | delivery 04/30/2027
+Pos. 3 | AP-1002 | HEX BOLT M10X50 A2 | 3,550 pc | GBP 0.55 per pc | delivery May 6, 2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.

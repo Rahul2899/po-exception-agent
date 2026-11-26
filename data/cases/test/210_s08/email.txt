@@ -1,0 +1,42 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000210
+Date: Mon, 5 Apr 2027 14:45:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000210. We are pleased to confirm the following:
+Pos. 1 | ZP-1005 | Bubble wrap 1.2 m | 1,900 pc | EUR 15.225 per pc | delivery 26.04.2027
+Pos. 2 | ZP-1001 | Carton 600x400x300 mm | 2,100 pc | EUR 1.3635 per pc | delivery 17 May 2027
+Pos. 3 | ZP-1006 | Mailing bag 250x350 | 450 pc | EUR 0.0927 per pc | delivery 21.05.2027
+Pos. 4 | ZP-1007 | Edge protector 50x50x1000 | 3,200 pc | EUR 0.42 per pc | delivery 23.04.2027
+The detailed confirmation is attached.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+Industrieweg 3, 1013 Amsterdam
+Tel. +31 20 5550 456
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+On 2 Apr 2027 at 09:14, Eva Jansen <orders@s08-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1 | ZP-1005 | Bubble wrap 1.2 m | 1,900 pc | EUR 15.9862 per pc | delivery 6 May 2027
+> Pos. 2 | ZP-1001 | Carton 600x400x300 mm | 2,100 pc | EUR 1.4317 per pc | delivery 27.05.2027
+> Pos. 3 | ZP-1006 | Mailing bag 250x350 | 450 pc | EUR 0.0973 per pc | delivery 2 June 2027
+> Pos. 4 | ZP-1007 | Edge protector 50x50x1000 | 3,200 pc | EUR 0.441 per pc | delivery 5 May 2027
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Wednesday, March 31, 2027 02:00 PM
+To: Zuiderzee Packaging B.V. <orders@s08-supplier.example>
+Subject: Purchase order 4700000210
+
+Dear Sir or Madam,
+
+please find our order 4700000210 below, kindly send your order confirmation.
+Pos. 1 | ZP-1005 | Bubble wrap 1.2 m | 1,900 pc | EUR 15.225 per pc | delivery 26.04.2027
+Pos. 2 | ZP-1001 | Carton 600x400x300 mm | 2,100 pc | EUR 1.3635 per pc | delivery 17.05.2027
+Pos. 3 | ZP-1006 | Mailing bag 250x350 | 450 pc | EUR 0.0927 per pc | delivery 21.05.2027
+Pos. 4 | ZP-1007 | Edge protector 50x50x1000 | 3,200 pc | EUR 0.42 per pc | delivery 23.04.2027

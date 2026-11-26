@@ -1,0 +1,18 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung (erneut gesendet) - 4600000242
+Date: Tue, 4 May 2027 12:26:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000242. Wir bestätigen Ihnen folgende Positionen:
+Zur Sicherheit senden wir Ihnen die Bestätigung noch einmal.
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+Mühlenstraße 19, 86150 Augsburg
+Tel. +49 821 5550 210
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

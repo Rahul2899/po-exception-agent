@@ -1,0 +1,62 @@
+{
+  "po_number": "4600000277",
+  "supplier_id": "S02",
+  "po_date": "2027-04-29",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "1600",
+      "unit": "PCE",
+      "unit_price": "0.0600",
+      "currency": "EUR",
+      "requested_date": "2027-06-21",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M017",
+      "description": "Unterlegscheibe M8 A2",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "0.0285",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M014",
+      "description": "Sechskantschraube M12x60 8.8 verzinkt",
+      "quantity": "100",
+      "unit": "PCE",
+      "unit_price": "0.2912",
+      "currency": "EUR",
+      "requested_date": "2027-05-26",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "200",
+      "unit": "PCE",
+      "unit_price": "0.5555",
+      "currency": "EUR",
+      "requested_date": "2027-06-22",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "2700",
+      "unit": "PCE",
+      "unit_price": "0.3264",
+      "currency": "EUR",
+      "requested_date": "2027-06-11",
+      "criticality": "A"
+    }
+  ]
+}

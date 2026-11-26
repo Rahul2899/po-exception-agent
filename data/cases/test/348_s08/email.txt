@@ -1,0 +1,17 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000348
+Date: Thu, 29 Apr 2027 15:41:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000348. We are pleased to confirm the following:
+Pos. 1 | ZP-1006 | Mailing bag 250x350 | 1,050 pc | EUR 0.0945 per pc | delivery 28.05.2027
+Pos. 2 | ZP-1003 | Stretch film 500 mm 23 micron | 3,600 pc | EUR 6.51 per pc | delivery 15.06.2027
+The detailed confirmation is attached.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

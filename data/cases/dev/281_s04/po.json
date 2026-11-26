@@ -1,0 +1,73 @@
+{
+  "po_number": "4600000242",
+  "supplier_id": "S04",
+  "po_date": "2027-04-20",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "1400",
+      "unit": "KG",
+      "unit_price": "10.2900",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "3650",
+      "unit": "KG",
+      "unit_price": "1.4790",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "4550",
+      "unit": "KG",
+      "unit_price": "1.9190",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "150",
+      "unit": "KG",
+      "unit_price": "0.8840",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "3850",
+      "unit": "KG",
+      "unit_price": "5.7680",
+      "currency": "EUR",
+      "requested_date": "2027-06-04",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "22",
+      "unit": "TNE",
+      "unit_price": "601.8000",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "A"
+    }
+  ]
+}

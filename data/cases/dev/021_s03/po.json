@@ -1,0 +1,29 @@
+{
+  "po_number": "4600000021",
+  "supplier_id": "S03",
+  "po_date": "2027-03-01",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "2000",
+      "unit": "PCE",
+      "unit_price": "0.4410",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "2400",
+      "unit": "PCE",
+      "unit_price": "0.8500",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "B"
+    }
+  ]
+}

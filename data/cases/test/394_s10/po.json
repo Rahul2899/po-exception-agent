@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000394",
+  "supplier_id": "S10",
+  "po_date": "2027-04-30",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "2700",
+      "unit": "KG",
+      "unit_price": "3.3660",
+      "currency": "EUR",
+      "requested_date": "2027-06-23",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "1650",
+      "unit": "KG",
+      "unit_price": "1.8050",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "A"
+    }
+  ]
+}

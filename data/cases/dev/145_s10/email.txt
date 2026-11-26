@@ -1,0 +1,41 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order acknowledgement PO 4600000145
+Date: Thu, 1 Apr 2027 10:52:00 +0100
+Hi all,
+
+the confirmation from Baltica Foods Sp. z o.o. for PO 4600000145 just arrived, please check.
+
+Regards
+Mehmet
+
+---------- Forwarded message ----------
+From: Marta Nowak <orders@s10-supplier.example>
+Sent: Thursday, April 1, 2027 10:52 AM
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4600000145
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000145. We are pleased to confirm the following:
+1) BF-1004 Baker's yeast fresh: 3,650 kg, EUR 1.995 per kg, delivery 26 April 2027
+2) BF-1001 Sugar fine: 3,300 kg, EUR 0.8755 per kg, delivery 25 May 2027
+3) BF-1006 Skimmed milk powder: 550 kg, EUR 3.23 per kg, delivery 25.05.2027
+4) BF-1005 Cocoa powder 20-22 %: 4,000 kg, EUR 5.544 per kg, delivery 20.05.2027
+The detailed confirmation is attached.
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 80-001 Gdansk, company no. 67221
+
+On 29 Mar 2027 at 09:14, Marta Nowak <orders@s10-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> 1) BF-1004 Baker's yeast fresh: 3,650 kg, EUR 2.0948 per kg, delivery 6 May 2027
+> 2) BF-1001 Sugar fine: 3,300 kg, EUR 0.9193 per kg, delivery 4 June 2027
+> 3) BF-1006 Skimmed milk powder: 550 kg, EUR 3.3915 per kg, delivery 4 June 2027
+> 4) BF-1005 Cocoa powder 20-22 %: 4,000 kg, EUR 5.8212 per kg, delivery 1 June 2027

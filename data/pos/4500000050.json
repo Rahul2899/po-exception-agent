@@ -1,0 +1,84 @@
+{
+  "po_number": "4500000050",
+  "supplier_id": "S05",
+  "po_date": "2027-02-15",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "4950",
+      "unit": "PCE",
+      "unit_price": "0.1111",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "4250",
+      "unit": "PCE",
+      "unit_price": "0.0618",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "350",
+      "unit": "PCE",
+      "unit_price": "1.8620",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "0.0918",
+      "currency": "EUR",
+      "requested_date": "2027-05-13",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M018",
+      "description": "Unterlegscheibe M10 verzinkt",
+      "quantity": "4900",
+      "unit": "PCE",
+      "unit_price": "0.0190",
+      "currency": "EUR",
+      "requested_date": "2027-03-24",
+      "criticality": "C"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "3550",
+      "unit": "PCE",
+      "unit_price": "0.5335",
+      "currency": "EUR",
+      "requested_date": "2027-04-01",
+      "criticality": "B"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "4500",
+      "unit": "PCE",
+      "unit_price": "0.2142",
+      "currency": "EUR",
+      "requested_date": "2027-03-08",
+      "criticality": "A"
+    }
+  ]
+}

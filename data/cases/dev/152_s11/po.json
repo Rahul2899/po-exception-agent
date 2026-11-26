@@ -1,0 +1,84 @@
+{
+  "po_number": "4600000152",
+  "supplier_id": "S11",
+  "po_date": "2027-04-02",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "700",
+      "unit": "PCE",
+      "unit_price": "1.8620",
+      "currency": "GBP",
+      "requested_date": "2027-05-17",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "4300",
+      "unit": "PCE",
+      "unit_price": "0.0900",
+      "currency": "GBP",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "0.0665",
+      "currency": "GBP",
+      "requested_date": "2027-05-05",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "500",
+      "unit": "PCE",
+      "unit_price": "0.5280",
+      "currency": "GBP",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "4250",
+      "unit": "PCE",
+      "unit_price": "0.1155",
+      "currency": "GBP",
+      "requested_date": "2027-05-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M018",
+      "description": "Unterlegscheibe M10 verzinkt",
+      "quantity": "4250",
+      "unit": "PCE",
+      "unit_price": "0.0198",
+      "currency": "GBP",
+      "requested_date": "2027-05-04",
+      "criticality": "C"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "300",
+      "unit": "PCE",
+      "unit_price": "0.0582",
+      "currency": "GBP",
+      "requested_date": "2027-05-24",
+      "criticality": "C"
+    }
+  ]
+}

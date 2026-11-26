@@ -1,0 +1,18 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Aktualisierte Auftragsbestätigung - 4700000307
+Date: Fri, 23 Apr 2027 14:04:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000307. Wir bestätigen Ihnen folgende Positionen:
+Bitte beachten Sie die aktualisierte Bestätigung.
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

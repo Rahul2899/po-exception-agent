@@ -1,0 +1,73 @@
+{
+  "po_number": "4600000075",
+  "supplier_id": "S05",
+  "po_date": "2027-03-12",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "3550",
+      "unit": "PCE",
+      "unit_price": "0.0594",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "3050",
+      "unit": "PCE",
+      "unit_price": "0.2079",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "1600",
+      "unit": "PCE",
+      "unit_price": "1.9000",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "1250",
+      "unit": "PCE",
+      "unit_price": "0.5665",
+      "currency": "EUR",
+      "requested_date": "2027-05-06",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "2500",
+      "unit": "PCE",
+      "unit_price": "0.0936",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M018",
+      "description": "Unterlegscheibe M10 verzinkt",
+      "quantity": "100",
+      "unit": "PCE",
+      "unit_price": "0.0200",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "C"
+    }
+  ]
+}

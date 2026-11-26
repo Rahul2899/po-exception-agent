@@ -1,0 +1,84 @@
+{
+  "po_number": "4600000257",
+  "supplier_id": "S03",
+  "po_date": "2027-04-26",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "1900",
+      "unit": "PCE",
+      "unit_price": "14.3550",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "1400",
+      "unit": "PCE",
+      "unit_price": "11.9600",
+      "currency": "EUR",
+      "requested_date": "2027-05-27",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "3800",
+      "unit": "PCE",
+      "unit_price": "0.4116",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "850",
+      "unit": "PCE",
+      "unit_price": "0.0882",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "1150",
+      "unit": "PCE",
+      "unit_price": "9.8980",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "2600",
+      "unit": "PCE",
+      "unit_price": "0.6120",
+      "currency": "EUR",
+      "requested_date": "2027-06-11",
+      "criticality": "B"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "1000",
+      "unit": "PCE",
+      "unit_price": "0.8500",
+      "currency": "EUR",
+      "requested_date": "2027-05-20",
+      "criticality": "B"
+    }
+  ]
+}

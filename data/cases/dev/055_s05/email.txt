@@ -1,0 +1,22 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4609000054
+Date: Fri, 12 Mar 2027 16:35:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4609000054. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1008 | Gewindestange M8 x 1000 8.8 | 3.800 Stk | 199,50 EUR je 100 Stk | Liefertermin KW 14
+Pos. 2 | AM-1007 | Blechschraube 4,8 x 25 A2 | 300 Stk | 7,07 EUR je 100 Stk | Liefertermin 26.04.2027
+Pos. 3 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 3.500 Stk | 11,44 EUR je 100 Stk | Liefertermin 2. April 2027
+Pos. 4 | AM-1003 | Sechskantmutter M8 A2 | 2.600 Stk | 8,91 EUR je 100 Stk | Liefertermin 5. April 2027
+Pos. 5 | AM-1002 | Sechskantschraube M10 x 50 A2 | 50 Stk | 52,25 EUR je 100 Stk | Liefertermin 12. April 2027
+Pos. 6 | AM-1004 | Sechskantmutter M10 verzinkt | 3.050 Stk | 5,95 EUR je 100 Stk | Liefertermin 2. April 2027
+Pos. 7 | AM-1005 | Unterlegscheibe M10 verzinkt | 3.250 Stk | 2,06 EUR je 100 Stk | Liefertermin 23.04.2027
+Pos. 8 | AM-ALT8 | Sechskantschraube M8x40 A2 | 3.950 Stk | 20,37 EUR je 100 Stk | Liefertermin 5. April 2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

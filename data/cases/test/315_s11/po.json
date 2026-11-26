@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000315",
+  "supplier_id": "S11",
+  "po_date": "2027-04-16",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "4250",
+      "unit": "PCE",
+      "unit_price": "0.0606",
+      "currency": "GBP",
+      "requested_date": "2027-05-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "4300",
+      "unit": "PCE",
+      "unit_price": "0.1067",
+      "currency": "GBP",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    }
+  ]
+}

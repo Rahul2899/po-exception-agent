@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000163",
+  "supplier_id": "S10",
+  "po_date": "2027-04-05",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "5000",
+      "unit": "KG",
+      "unit_price": "3.3660",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "1100",
+      "unit": "KG",
+      "unit_price": "5.3760",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "4350",
+      "unit": "KG",
+      "unit_price": "1.5080",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "1350",
+      "unit": "KG",
+      "unit_price": "0.2850",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "C"
+    }
+  ]
+}

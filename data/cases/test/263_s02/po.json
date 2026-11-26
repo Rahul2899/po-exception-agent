@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000263",
+  "supplier_id": "S02",
+  "po_date": "2027-04-12",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "3750",
+      "unit": "PCE",
+      "unit_price": "0.0570",
+      "currency": "EUR",
+      "requested_date": "2027-05-28",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "4250",
+      "unit": "PCE",
+      "unit_price": "1.9000",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "C"
+    }
+  ]
+}

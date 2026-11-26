@@ -1,0 +1,19 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation (resent) - 4700000220
+Date: Thu, 8 Apr 2027 10:34:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000220. We are pleased to confirm the following:
+We are sending the confirmation once more to be safe.
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 2,500 kg | EUR 3.366 per kg | delivery 24.05.2027
+Pos. 2 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | 2,700 kg | EUR 3.007 per kg | delivery 10 May 2027
+Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 4,300 kg | EUR 1.248 per kg | delivery 17.05.
+The detailed confirmation is attached.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.

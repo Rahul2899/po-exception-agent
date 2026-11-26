@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000146",
+  "supplier_id": "S10",
+  "po_date": "2027-03-23",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "600",
+      "unit": "KG",
+      "unit_price": "5.6560",
+      "currency": "EUR",
+      "requested_date": "2027-05-13",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "1400",
+      "unit": "KG",
+      "unit_price": "0.8160",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "3000",
+      "unit": "KG",
+      "unit_price": "0.3090",
+      "currency": "EUR",
+      "requested_date": "2027-05-11",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "450",
+      "unit": "KG",
+      "unit_price": "1.8240",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "A"
+    }
+  ]
+}

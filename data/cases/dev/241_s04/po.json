@@ -1,0 +1,29 @@
+{
+  "po_number": "4600000241",
+  "supplier_id": "S04",
+  "po_date": "2027-04-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "12",
+      "unit": "TNE",
+      "unit_price": "601.8000",
+      "currency": "EUR",
+      "requested_date": "2027-06-04",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "4950",
+      "unit": "KG",
+      "unit_price": "0.8245",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "A"
+    }
+  ]
+}

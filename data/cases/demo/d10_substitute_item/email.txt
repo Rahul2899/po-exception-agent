@@ -1,0 +1,18 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4500000011
+Date: Mon, 22 Feb 2027 09:47:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000011. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-ALT1 | Unterlegscheibe M8 A2 | 550 Stk | 0,1122 EUR je Stk | Liefertermin 12. März 2027
+Pos. 2 | AM-1002 | Sechskantschraube M10 x 50 A2 | 4.950 Stk | 0,5335 EUR je Stk | Liefertermin 18. März 2027
+Pos. 3 | AM-1005 | Unterlegscheibe M10 verzinkt | 3.550 Stk | 0,0194 EUR je Stk | Liefertermin 2. April 2027
+Pos. 4 | AM-1008 | Gewindestange M8 x 1000 8.8 | 3.900 Stk | 1,919 EUR je Stk | Liefertermin 26.03.2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

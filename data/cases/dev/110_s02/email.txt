@@ -1,0 +1,34 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000110
+Date: Thu, 25 Mar 2027 17:38:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000110. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1002 | SECHSKANTSCHRUABE M10X50 A2 | 1.000 St. | 52,07 EUR je 100 St. | Liefertermin 4. Mai 2027
+Pos. 2 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 650 St. | 184,30 EUR je 100 St. | Liefertermin 11. Mai 2027
+Pos. 3 | HV-1001 | SECHSKANTSCRAUBE M8X40 A2 | 4.400 St. | 32,32 EUR je 100 St. | Liefertermin 19.04.2027
+Pos. 4 | HV-1007 | SENKSCCHRAUBE M5X16 A2 | 2.700 St. | 12,00 EUR je 100 St. | Liefertermin 7. Mai 2027
+Pos. 5 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERIZNKT | Teillieferung 1: 250 St. am 26.04.2027; Teillieferung 2: 600 St. am 27.04.2027; Teillieferung 3: 1.300 St. am 6. Mai 2027 | 26,60 EUR je 100 St.
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Montag, 22. März 2027 14:00
+An: Hartwig Verbindungstechnik GmbH <orders@s02-supplier.example>
+Betreff: Bestellung 4600000110
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4600000110 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 1.000 St. | 56,65 EUR je 100 St. | Liefertermin 4. Mai 2027
+Pos. 2 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 650 St. | 184,30 EUR je 100 St. | Liefertermin 11. Mai 2027
+Pos. 3 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 4.400 St. | 32,32 EUR je 100 St. | Liefertermin 19.04.2027
+Pos. 4 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 2.700 St. | 12,00 EUR je 100 St. | Liefertermin 7. Mai 2027
+Pos. 5 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERZINKT | 2.150 St. | 26,60 EUR je 100 St. | Liefertermin 27.04.2027

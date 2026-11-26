@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000145",
+  "supplier_id": "S10",
+  "po_date": "2027-03-31",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "3650",
+      "unit": "KG",
+      "unit_price": "1.9950",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "3300",
+      "unit": "KG",
+      "unit_price": "0.8755",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "550",
+      "unit": "KG",
+      "unit_price": "3.2300",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "4000",
+      "unit": "KG",
+      "unit_price": "5.5440",
+      "currency": "EUR",
+      "requested_date": "2027-05-20",
+      "criticality": "B"
+    }
+  ]
+}

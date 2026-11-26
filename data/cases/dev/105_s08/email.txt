@@ -1,0 +1,18 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4600000105
+Date: Wed, 24 Mar 2027 17:12:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000105. We are pleased to confirm the following:
+Pos. 1 | ZP-1003 | Stretch film 500 mm 23 micron | 1,650 pc | EUR 6.324 per pc | delivery 13.04.2027
+Pos. 2 | ZP-1004 | PP strapping 12 mm | 200 pc | EUR 9.80 per pc | delivery 3 May 2027
+Pos. 3 | ZP-1005 | Bubble wrap 1.2 m | 400 pc | EUR 14.645 per pc | delivery 4 May 2027
+Pos. 4 | ZP-1006 | Mailing bag 250x350 | 1,050 pc | EUR 0.0864 per pc | delivery 14.04.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

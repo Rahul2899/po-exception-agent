@@ -1,0 +1,19 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4500000093
+Date: Wed, 17 Feb 2027 17:01:00 +0100
+Hello,
+
+Thank you for your order no. 4500000093. We are pleased to confirm the following:
+Pos. 1 | ZP-1007 | Edge protector 50x50x1000 | 1,050 pc | EUR 0.4116 per pc
+Pos. 2 | ZP-1003 | Stretch film 500 mm 23 micron | 1,650 pc | EUR 5.89 per pc | delivery 13 May 2027
+Pos. 3 | ZP-1004 | PP strapping 12 mm | 2,400 pc | EUR 10.094 per pc | delivery 12 March 2027
+Pos. 4 | ZP-1005 | Bubble wrap 1.2 m | 800 pc | EUR 14.355 per pc | delivery 9 March 2027
+The detailed confirmation is attached.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

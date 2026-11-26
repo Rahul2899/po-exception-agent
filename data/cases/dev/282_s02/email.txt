@@ -1,0 +1,17 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000282 - Auftragsbestätigung
+Date: Tue, 4 May 2027 14:28:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000282. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

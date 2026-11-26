@@ -1,0 +1,16 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Aktualisierte Auftragsbestätigung - 4700000242
+Date: Mon, 19 Apr 2027 17:33:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000242. Wir bestätigen Ihnen folgende Positionen:
+Bitte beachten Sie die aktualisierte Bestätigung.
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

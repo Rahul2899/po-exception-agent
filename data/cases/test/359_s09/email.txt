@@ -1,0 +1,41 @@
+From: tobias.wendt@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4700000359
+Date: Fri, 30 Apr 2027 16:26:00 +0100
+Hi all,
+
+the confirmation from Kowalczyk Metal Sp. z o.o. for PO 4700000359 just arrived, please check.
+
+Regards
+Tobias
+
+---------- Forwarded message ----------
+From: Anna Wojcik <orders@s09-supplier.example>
+Sent: Friday, April 30, 2027 04:26 PM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000359
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000359. We are pleased to confirm the following:
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 2,250 kg | EUR 3.264 per kg | delivery 14.06.2027
+Pos. 2 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | 1,900 kg | EUR 3.162 per kg | delivery 7 June 2027
+Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 1,700 kg | EUR 1.164 per kg | delivery 18.06.2027
+Pos. 4 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 18 t | EUR 780.00 per t | delivery 1 June 2027
+The detailed confirmation is attached.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 40-001 Katowice, company no. 48103
+
+On 27 Apr 2027 at 09:14, Anna Wojcik <orders@s09-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 2,250 kg | EUR 3.4272 per kg | delivery 24.06.2027
+> Pos. 2 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | 1,900 kg | EUR 3.3201 per kg | delivery 17.06.2027
+> Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 1,700 kg | EUR 1.2222 per kg | delivery 30.06.2027
+> Pos. 4 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 18 t | EUR 819.00 per t | delivery 11 June 2027

@@ -1,0 +1,33 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Auftragsbestätigung zu Ihrer Bestellung 4700000071
+Date: Thu, 11 Mar 2027 14:15:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Sonnreuther Verpackungen KG zu Bestellung 4700000071 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Lena
+
+-------- Weitergeleitete Nachricht --------
+Von: Monika Sonnreuther <orders@s03-supplier.example>
+Gesendet: Donnerstag, 11. März 2027 14:15
+An: purchasing@buyer.example
+Betreff: Auftragsbestätigung zu Ihrer Bestellung 4700000071
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000071. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 350 Stück
+  Preis: 0,4242 EUR je Stück
+  Liefertermin: 5. April 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 90304

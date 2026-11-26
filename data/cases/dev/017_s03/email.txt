@@ -1,0 +1,38 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000017 - Auftragsbestätigung
+Date: Wed, 3 Mar 2027 10:10:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000017. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 4.400 Stück
+  Preis: 0,4326 EUR je Stück
+  Liefertermin: 21. April 2027
+Pos. 2: SV-1003 - Europalette EPAL
+  Menge: 4.050 Stück
+  Preis: 11,27 EUR je Stück
+  Liefertermin: 24.03.
+Pos. 3: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 1.750 Stück
+  Preis: 14,21 EUR je Stück
+  Liefertermin: 12. April 2027
+Pos. 4: SV-1007 - Versandbeutel 250x350
+  Menge: 2.600 Stück
+  Preis: 0,0945 EUR je Stück
+  Liefertermin: 16. April 2027
+Pos. 5: SV-1002 - Karton 600x400x300 mm
+  Menge: 2.800 Stück
+  Preis: 1,3365 EUR je Stück
+  Liefertermin: KW 12
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 10600

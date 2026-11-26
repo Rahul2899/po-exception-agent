@@ -1,0 +1,73 @@
+{
+  "po_number": "4500000055",
+  "supplier_id": "S10",
+  "po_date": "2027-02-24",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "2100",
+      "unit": "KG",
+      "unit_price": "1.9950",
+      "currency": "EUR",
+      "requested_date": "2027-05-20",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "3550",
+      "unit": "KG",
+      "unit_price": "3.2300",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "1600",
+      "unit": "KG",
+      "unit_price": "0.8925",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "1550",
+      "unit": "KG",
+      "unit_price": "0.2880",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "8",
+      "unit": "TNE",
+      "unit_price": "601.8000",
+      "currency": "EUR",
+      "requested_date": "2027-03-17",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "250",
+      "unit": "KG",
+      "unit_price": "1.3775",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "B"
+    }
+  ]
+}

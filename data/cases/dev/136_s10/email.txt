@@ -1,0 +1,18 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000136
+Date: Wed, 31 Mar 2027 15:37:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000136. We are pleased to confirm the following:
+1) BF-1007 Wheat flour type 550 bulk: 32 t, EUR 619.50 per t, delivery 17.05.2027
+2) BF-1005 Cocoa powder 20-22 %: 4,900 kg, EUR 5.376 per kg, delivery 7 May 2027
+The detailed confirmation is attached.
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 80-001 Gdansk, company no. 32492

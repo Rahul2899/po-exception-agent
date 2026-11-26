@@ -1,0 +1,17 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000386
+Date: Thu, 6 May 2027 12:07:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000386. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+Donaulände 12, 4020 Linz
+Tel. +43 732 5550 91
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

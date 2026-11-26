@@ -1,0 +1,19 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000145 - Auftragsbestätigung
+Date: Thu, 25 Mar 2027 09:23:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000145. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1003 | Rapsöl raffiniert | 1.250 kg | 1,479 EUR je kg | Liefertermin 22. April 2027
+Pos. 2 | KZ-1006 | Haselnusskerne ganz | 2.100 kg | 9,80 EUR je kg | Liefertermin 21.04.2027
+Pos. 3 | KZ-1007 | Magermilchpulver | 450 kg | 3,468 EUR je kg | Liefertermin 10. Mai 2027
+Pos. 4 | KZ-1004 | Backhefe frisch | 3.100 kg | 1,938 EUR je kg | Liefertermin 19.04.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 2218

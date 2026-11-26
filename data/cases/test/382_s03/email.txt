@@ -1,0 +1,35 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000382
+Date: Wed, 5 May 2027 10:23:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000382. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 2.100 Stück
+  Preis: 0,606 EUR je Stück
+  Liefertermin: 31.05.2027
+Pos. 2: SV-1001 - Karton 400x300x200 mm
+  Menge: 350 Stück
+  Preis: 0,8245 EUR je Stück
+  Liefertermin: 14.06.2027
+Pos. 3: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 4.750 Stück
+  Preis: 9,996 EUR je Stück
+  Liefertermin: 25.05.2027
+Pos. 4: SV-1002 - Karton 600x400x300 mm
+  Menge: 3.800 Stück
+  Preis: 1,377 EUR je Stück
+  Liefertermin: 7. Juni 2027
+Pos. 5: SV-1007 - Versandbeutel 250x350
+  Menge: 2.800 Stück
+  Preis: 0,09 EUR je Stück
+  Liefertermin: 21.06.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

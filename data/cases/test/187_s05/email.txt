@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000187 - Auftragsbestätigung
+Date: Thu, 1 Apr 2027 14:46:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000187. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1008 | Gewindestange M8 x 1000 8.8 | 3.200 Stk | 193,80 EUR je 100 Stk | Liefertermin 10. Mai 2027
+Pos. 2 | AM-1002 | Sechskantschraube M10 x 50 A2 | 4.850 Stk | 55,00 EUR je 100 Stk | Liefertermin 23. April 2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 6020 Innsbruck, Amtsgericht 6020 Innsbruck, HRB 60159

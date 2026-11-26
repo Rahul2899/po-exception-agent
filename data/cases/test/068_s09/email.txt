@@ -1,0 +1,17 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4709000067
+Date: Thu, 11 Mar 2027 10:42:00 +0100
+Dear Sir or Madam,
+
+vielen Dank für Ihre Bestellung 4709000067. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

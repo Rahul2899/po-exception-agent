@@ -1,0 +1,30 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: WG: AB zu Ihrer Bestellung 4700000345
+Date: Wed, 28 Apr 2027 11:51:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Alpenrad Metallwaren GmbH zu Bestellung 4700000345 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Lena
+
+-------- Weitergeleitete Nachricht --------
+Von: Sabine Gruber <orders@s05-supplier.example>
+Gesendet: Mittwoch, 28. April 2027 11:51
+An: purchasing@buyer.example
+Betreff: AB zu Ihrer Bestellung 4700000345
+
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000345. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1008 | Gewindestange M8 x 1000 8.8 | 2.950 Stk | 1,90 EUR je Stk | Liefertermin 19.05.2027
+Pos. 2 | AM-1004 | Sechskantmutter M10 verzinkt | 4.150 Stk | 0,0612 EUR je Stk | Liefertermin 20.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

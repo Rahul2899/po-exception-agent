@@ -1,0 +1,17 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4700000010
+Date: Tue, 2 Mar 2027 12:07:00 +0100
+Hello,
+
+Thank you for your order no. 4700000010. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.

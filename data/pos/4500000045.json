@@ -1,0 +1,51 @@
+{
+  "po_number": "4500000045",
+  "supplier_id": "S04",
+  "po_date": "2027-03-10",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "1600",
+      "unit": "KG",
+      "unit_price": "5.4320",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "1100",
+      "unit": "KG",
+      "unit_price": "9.3100",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "4500",
+      "unit": "KG",
+      "unit_price": "0.6448",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "300",
+      "unit": "KG",
+      "unit_price": "0.8330",
+      "currency": "EUR",
+      "requested_date": "2027-03-31",
+      "criticality": "A"
+    }
+  ]
+}

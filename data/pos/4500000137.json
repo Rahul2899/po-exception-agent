@@ -1,0 +1,40 @@
+{
+  "po_number": "4500000137",
+  "supplier_id": "S01",
+  "po_date": "2027-03-02",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "6",
+      "unit": "TNE",
+      "unit_price": "764.4000",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M006",
+      "description": "Verzinktes Blech DX51 0,8 mm",
+      "quantity": "1450",
+      "unit": "KG",
+      "unit_price": "1.3260",
+      "currency": "EUR",
+      "requested_date": "2027-03-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M001",
+      "description": "Stahlblech DC01 1,0 mm",
+      "quantity": "2000",
+      "unit": "KG",
+      "unit_price": "1.0925",
+      "currency": "EUR",
+      "requested_date": "2027-03-23",
+      "criticality": "A"
+    }
+  ]
+}

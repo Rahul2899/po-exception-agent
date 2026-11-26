@@ -1,0 +1,26 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Aktualisierte Auftragsbestätigung - 4500000090
+Date: Sun, 21 Mar 2027 13:15:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000090. Wir bestätigen Ihnen folgende Positionen:
+Bitte beachten Sie die aktualisierte Bestätigung.
+Pos. 1: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 2.200 Stück
+  Preis: 15,225 EUR je Stück
+  Liefertermin: 6. April 2027
+Pos. 2: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 4.300 Stück
+  Preis: 0,441 EUR je Stück
+  Liefertermin: 12. Mai 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

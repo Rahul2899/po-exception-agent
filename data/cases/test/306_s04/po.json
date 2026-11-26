@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000306",
+  "supplier_id": "S04",
+  "po_date": "2027-04-21",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "2850",
+      "unit": "KG",
+      "unit_price": "1.9950",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "1650",
+      "unit": "KG",
+      "unit_price": "0.8925",
+      "currency": "EUR",
+      "requested_date": "2027-05-27",
+      "criticality": "A"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "po_number": "4700000382",
+  "supplier_id": "S03",
+  "po_date": "2027-05-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "2100",
+      "unit": "PCE",
+      "unit_price": "0.6060",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "350",
+      "unit": "PCE",
+      "unit_price": "0.8245",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "4750",
+      "unit": "PCE",
+      "unit_price": "9.9960",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "3800",
+      "unit": "PCE",
+      "unit_price": "1.3770",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "2800",
+      "unit": "PCE",
+      "unit_price": "0.0900",
+      "currency": "EUR",
+      "requested_date": "2027-06-21",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000154",
+  "supplier_id": "S01",
+  "po_date": "2027-03-24",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M005",
+      "description": "Edelstahlblech 1.4301 2,0 mm",
+      "quantity": "3700",
+      "unit": "KG",
+      "unit_price": "3.4505",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M001",
+      "description": "Stahlblech DC01 1,0 mm",
+      "quantity": "1950",
+      "unit": "KG",
+      "unit_price": "1.1040",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "A"
+    }
+  ]
+}

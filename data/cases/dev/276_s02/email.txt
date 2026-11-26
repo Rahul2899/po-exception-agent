@@ -1,0 +1,18 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung (erneut gesendet) - 4600000255
+Date: Mon, 3 May 2027 12:33:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000255. Wir bestätigen Ihnen folgende Positionen:
+Zur Sicherheit senden wir Ihnen die Bestätigung noch einmal.
+Pos. 1 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 750 St. | 1,862 EUR je St. | Liefertermin 28. Mai 2027
+Pos. 2 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 2.350 St. | 0,0576 EUR je St. | Liefertermin 8. Juni 2027
+Pos. 3 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 3.800 St. | 0,1224 EUR je St. | Liefertermin 26.05.2027
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

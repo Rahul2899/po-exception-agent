@@ -1,0 +1,18 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000182 - Auftragsbestätigung
+Date: Mon, 12 Apr 2027 08:09:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000182. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1001 | Weizennmehl Type 550 | 1.900 kg | 0,6324 EUR je kg | Liefertermin 7. Juni 2027
+Pos. 2 | KZ-1003 | Rapsöl raffiniiert | 4.500 kg | 1,4645 EUR je kg | Liefertermin 3. Mai 2027
+Pos. 3 | KZ-1007 | Magermilchpulver | 550 kg | 3,332 EUR je kg | Liefertermin 18.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000071",
+  "supplier_id": "S11",
+  "po_date": "2027-03-11",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "1450",
+      "unit": "PCE",
+      "unit_price": "0.0936",
+      "currency": "GBP",
+      "requested_date": "2027-04-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "1100",
+      "unit": "PCE",
+      "unit_price": "0.1056",
+      "currency": "GBP",
+      "requested_date": "2027-04-20",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "0.5665",
+      "currency": "GBP",
+      "requested_date": "2027-04-02",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "150",
+      "unit": "PCE",
+      "unit_price": "0.0672",
+      "currency": "GBP",
+      "requested_date": "2027-04-13",
+      "criticality": "C"
+    }
+  ]
+}

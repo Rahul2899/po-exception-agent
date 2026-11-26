@@ -1,0 +1,73 @@
+{
+  "po_number": "4600000080",
+  "supplier_id": "S04",
+  "po_date": "2027-03-17",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "2600",
+      "unit": "KG",
+      "unit_price": "5.3760",
+      "currency": "EUR",
+      "requested_date": "2027-04-07",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "4350",
+      "unit": "KG",
+      "unit_price": "9.3100",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "1200",
+      "unit": "KG",
+      "unit_price": "3.4680",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "36",
+      "unit": "TNE",
+      "unit_price": "607.7000",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "3750",
+      "unit": "KG",
+      "unit_price": "0.6076",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "3950",
+      "unit": "KG",
+      "unit_price": "0.8160",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "A"
+    }
+  ]
+}

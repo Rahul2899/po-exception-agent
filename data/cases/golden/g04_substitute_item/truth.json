@@ -1,0 +1,127 @@
+{
+  "note": "The supplier offers 'M8x40 verzinkt' instead of the ordered 'M8x40 A2'. Price, quantity and date are unchanged, but a different material is always a buyer decision.",
+  "po_number": "4500000002",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "3.600",
+        "unit": "Stk",
+        "unit_price": "0,3136",
+        "delivery_date": "21.05.2027",
+        "description": "Sechskantschraube M8x40 verzinkt"
+      },
+      "quantity": "3600",
+      "unit_price": "0.3136",
+      "delivery_date": "2027-05-21",
+      "parts": [],
+      "exceptions": [
+        "item_substitution"
+      ],
+      "route": "buyer_review"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "2.700",
+        "unit": "Stk",
+        "unit_price": "1,862",
+        "delivery_date": "23.04.2027"
+      },
+      "quantity": "2700",
+      "unit_price": "1.8620",
+      "delivery_date": "2027-04-23",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "quantity": "1.800",
+        "unit": "Stk",
+        "unit_price": "0,114",
+        "delivery_date": "18.03.2027"
+      },
+      "quantity": "1800",
+      "unit_price": "0.1140",
+      "delivery_date": "2027-03-18",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "quantity": "2.200",
+        "unit": "Stk",
+        "unit_price": "0,5445",
+        "delivery_date": "16.03.2027"
+      },
+      "quantity": "2200",
+      "unit_price": "0.5445",
+      "delivery_date": "2027-03-16",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "quantity": "4.900",
+        "unit": "Stk",
+        "unit_price": "0,03",
+        "delivery_date": "8. März 2027"
+      },
+      "quantity": "4900",
+      "unit_price": "0.0300",
+      "delivery_date": "2027-03-08",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 6,
+      "raw": {
+        "quantity": "2.450",
+        "unit": "Stk",
+        "unit_price": "0,2688",
+        "delivery_date": "7. April 2027"
+      },
+      "quantity": "2450",
+      "unit_price": "0.2688",
+      "delivery_date": "2027-04-07",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 7,
+      "raw": {
+        "quantity": "3.900",
+        "unit": "Stk",
+        "unit_price": "0,2079",
+        "delivery_date": "4. März 2027"
+      },
+      "quantity": "3900",
+      "unit_price": "0.2079",
+      "delivery_date": "2027-03-04",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "buyer_review"
+}

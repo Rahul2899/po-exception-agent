@@ -1,0 +1,94 @@
+{
+  "note": "Price and quantity are given but no date. Only the supplier can supply it.",
+  "po_number": "4500000093",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,050",
+        "unit_price": "0.4116"
+      },
+      "quantity": "1050",
+      "unit_price": "0.4116",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,650",
+        "unit_price": "5.89",
+        "delivery_date": "13 May 2027"
+      },
+      "quantity": "1650",
+      "unit_price": "5.8900",
+      "delivery_date": "2027-05-13",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,400",
+        "unit_price": "10.094",
+        "delivery_date": "12 March 2027"
+      },
+      "quantity": "2400",
+      "unit_price": "10.0940",
+      "delivery_date": "2027-03-12",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "pc",
+        "quantity": "800",
+        "unit_price": "14.355",
+        "delivery_date": "9 March 2027"
+      },
+      "quantity": "800",
+      "unit_price": "14.3550",
+      "delivery_date": "2027-03-09",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-02-17",
+  "title": "No delivery date on one line",
+  "tags": [
+    "en",
+    "email_pdf",
+    "match",
+    "missing_info",
+    "demo"
+  ],
+  "layout": "list",
+  "scan_of": null,
+  "follow_up_of": null
+}

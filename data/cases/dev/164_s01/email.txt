@@ -1,0 +1,18 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000164 - Auftragsbestätigung
+Date: Wed, 7 Apr 2027 09:29:00 +0100
+Sehr geehrte Damen und Herren,
+
+Thank you for your order no. 4600000164. We are pleased to confirm the following:
+Pos. 1 | VS-1001 | Stahlblech DC01 1,0 mm | 1.350 kg | EUR 1,1155 per kg | delivery 27.05.2027
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+Hafenallee 31, 28217 Bremen
+Tel. +49 421 5550 120
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 28217 Bremen, company no. 30873

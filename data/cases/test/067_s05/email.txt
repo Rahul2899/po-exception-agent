@@ -1,0 +1,29 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000067 - Auftragsbestätigung
+Date: Wed, 10 Mar 2027 08:13:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000067. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Montag, 8. März 2027 14:00
+An: Alpenrad Metallwaren GmbH <orders@s05-supplier.example>
+Betreff: Bestellung 4700000067
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4700000067 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | AM-1002 | Sechskantschraube M10 x 50 A2 | 1.500 Stk | 53,35 EUR je 100 Stk | Liefertermin 5. April 2027
+Pos. 2 | AM-1004 | Sechskantmutter M10 verzinkt | 4.750 Stk | 6,06 EUR je 100 Stk | Liefertermin 8. April 2027
+Pos. 3 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 1.900 Stk | 11,33 EUR je 100 Stk | Liefertermin 30.03.2027

@@ -1,0 +1,18 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000273 - Auftragsbestätigung
+Date: Mon, 3 May 2027 10:29:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000273. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1002 | Zucker fein | 1400 kg | 0,816 EUR je kg | Liefertermin 1. Juni 2027
+Pos. 2 | KZ-1004 | Backhefe frisch | 750 kg | 1,862 EUR je kg | Liefertermin 2. Juni 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 36453

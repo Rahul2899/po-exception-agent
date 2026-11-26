@@ -1,0 +1,22 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000219
+Date: Tue, 20 Apr 2027 16:47:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000219. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1005 | UNTERLEGSCHEIBE M8 A2 | 750 St. | 0,0288 EUR je St. | Liefertermin 14.05.2027
+Pos. 2 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 1.950 St. | 0,304 EUR je St. | Liefertermin 2. Juni 2027
+Pos. 3 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERZINKT | 4.550 St. | 0,2716 EUR je St. | Liefertermin 4. Juni 2027
+Pos. 4 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 4.100 St. | 0,2163 EUR je St. | Liefertermin 7. Juni 2027
+Pos. 5 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 800 St. | 0,528 EUR je St. | Liefertermin 14.06.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

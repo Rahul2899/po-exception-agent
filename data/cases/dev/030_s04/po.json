@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000030",
+  "supplier_id": "S04",
+  "po_date": "2027-03-01",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "2600",
+      "unit": "KG",
+      "unit_price": "0.8925",
+      "currency": "EUR",
+      "requested_date": "2027-03-31",
+      "criticality": "A"
+    }
+  ]
+}

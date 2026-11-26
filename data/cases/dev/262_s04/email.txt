@@ -1,0 +1,17 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000262
+Date: Thu, 29 Apr 2027 13:05:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000262. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1005 | Kakaopulver 20-22 % | 950 kg | 5,768 EUR je kg | Liefertermin 14.06.
+Pos. 2 | KZ-1004 | Backhefe frisch | 3.600 kg | 1,862 EUR je kg | Liefertermin 8. Juni 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

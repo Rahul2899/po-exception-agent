@@ -1,0 +1,40 @@
+{
+  "note": "A Dutch supplier mixes both languages. The delivery is three working days late: buyer review with a warning.",
+  "po_number": "4500000081",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "2.050",
+        "unit_price": "3,10",
+        "delivery_date": "25.03.2027"
+      },
+      "quantity": "2050",
+      "unit_price": "3.1000",
+      "delivery_date": "2027-03-25",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S07",
+  "received_on": "2027-03-08",
+  "title": "German and English in one mail",
+  "tags": [
+    "mixed",
+    "email",
+    "date_shift",
+    "demo"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

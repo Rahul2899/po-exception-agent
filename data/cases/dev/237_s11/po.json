@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000237",
+  "supplier_id": "S11",
+  "po_date": "2027-04-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "2550",
+      "unit": "PCE",
+      "unit_price": "0.0672",
+      "currency": "GBP",
+      "requested_date": "2027-05-27",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "3250",
+      "unit": "PCE",
+      "unit_price": "0.0945",
+      "currency": "GBP",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "3300",
+      "unit": "PCE",
+      "unit_price": "0.0606",
+      "currency": "GBP",
+      "requested_date": "2027-05-25",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "50",
+      "unit": "PCE",
+      "unit_price": "1.9380",
+      "currency": "GBP",
+      "requested_date": "2027-06-07",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4700000394
+Date: Thu, 6 May 2027 11:26:00 +0100
+Hi all,
+
+the confirmation from Baltica Foods Sp. z o.o. for PO 4700000394 just arrived, please check.
+
+Regards
+Mehmet
+
+---------- Forwarded message ----------
+From: Marta Nowak <orders@s10-supplier.example>
+Sent: Thursday, May 6, 2027 11:26 AM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000394
+
+Hello,
+
+Thank you for your order no. 4700000394. We are pleased to confirm the following:
+1) BF-1006 Skimmed milk powder: 2,700 kg, EUR 3.366 per kg, delivery 25.06.2027
+2) BF-1004 Baker's yeast fresh: 1,650 kg, EUR 1.805 per kg, delivery 7 June 2027
+The detailed confirmation is attached.
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Friday, April 30, 2027 02:00 PM
+To: Baltica Foods Sp. z o.o. <orders@s10-supplier.example>
+Subject: Purchase order 4700000394
+
+Dear Sir or Madam,
+
+please find our order 4700000394 below, kindly send your order confirmation.
+1) BF-1006 Skimmed milk powder: 2,700 kg, EUR 3.366 per kg, delivery 23.06.2027
+2) BF-1004 Baker's yeast fresh: 1,650 kg, EUR 1.805 per kg, delivery 7 June 2027

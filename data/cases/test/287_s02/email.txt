@@ -1,0 +1,34 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000287
+Date: Tue, 20 Apr 2027 12:46:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000287. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 250 St. | 191,90 EUR je 100 St. | Liefertermin KW 21
+Pos. 2 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERIZNKT | 50 St. | 28,84 EUR je 100 St. | Liefertermin 12. Mai 2027
+Pos. 3 | HV-1007 | SENKSCHRAUUBE M5X16 A2 | 2300 St. | 12,48 EUR je 100 St. | Liefertermin 28.05.2027
+Pos. 4 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 3300 St. | 31,68 EUR je 100 St. | Liefertermin 7. Mai 2027
+Pos. 5 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 2200 St. | 6,30 EUR je 100 St. | Liefertermin 9. Juni 2027
+Pos. 6 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 2600 St. | 20,58 EUR je 100 St.
+Pos. 7 | HV-1002 | SECHSKANTSCHRRAUBE M10X50 A2 | 800 St. | 52,25 EUR je 100 St. | Liefertermin 24.05.2027
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 17.04.2027 um 09:14 schrieb Jens Hartwig <orders@s02-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 250 St. | 201,50 EUR je 100 St. | Liefertermin 3. Juni 2027
+> Pos. 2 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERIZNKT | 50 St. | 30,28 EUR je 100 St. | Liefertermin 24.05.2027
+> Pos. 3 | HV-1007 | SENKSCHRAUUBE M5X16 A2 | 2300 St. | 13,10 EUR je 100 St. | Liefertermin 9. Juni 2027
+> Pos. 4 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 3300 St. | 33,26 EUR je 100 St. | Liefertermin 19.05.2027
+> Pos. 5 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 2200 St. | 6,62 EUR je 100 St. | Liefertermin 21.06.2027
+> Pos. 6 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 2600 St. | 21,61 EUR je 100 St. | Liefertermin 3. Juni 2027
+> Pos. 7 | HV-1002 | SECHSKANTSCHRRAUBE M10X50 A2 | 800 St. | 54,86 EUR je 100 St. | Liefertermin 3. Juni 2027

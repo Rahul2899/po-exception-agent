@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000089",
+  "supplier_id": "S12",
+  "po_date": "2027-02-24",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "39",
+      "unit": "TNE",
+      "unit_price": "819.0000",
+      "currency": "GBP",
+      "requested_date": "2027-03-17",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M003",
+      "description": "Stahlblech DC04 2,0 mm",
+      "quantity": "2050",
+      "unit": "KG",
+      "unit_price": "1.2600",
+      "currency": "GBP",
+      "requested_date": "2027-05-20",
+      "criticality": "B"
+    }
+  ]
+}

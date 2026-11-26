@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000229",
+  "supplier_id": "S04",
+  "po_date": "2027-04-19",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "5",
+      "unit": "TNE",
+      "unit_price": "619.5000",
+      "currency": "EUR",
+      "requested_date": "2027-06-11",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "150",
+      "unit": "KG",
+      "unit_price": "1.9000",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "3950",
+      "unit": "KG",
+      "unit_price": "3.4340",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    }
+  ]
+}

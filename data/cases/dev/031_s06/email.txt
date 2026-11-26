@@ -1,0 +1,27 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000031
+Date: Mon, 8 Mar 2027 09:56:00 +0100
+Guten Tag,
+
+Thank you for your order no. 4600000031. We are pleased to confirm the following:
+Please see attachment.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Thursday, March 4, 2027 02:00 PM
+To: Donauwerk Handels GmbH <orders@s06-supplier.example>
+Subject: Purchase order 4600000031
+
+Dear Sir or Madam,
+
+please find our order 4600000031 below, kindly send your order confirmation.
+Pos. 1 | DW-1002 | VERZINKTES BLECH DX51 0,8 MM | 2.850 kg | EUR 1,261 per kg | delivery 21.04.2027
+Pos. 2 | DW-1001 | STAHLBLECH DC01 1,5 MM | 800 kg | EUR 1,0752 per kg | delivery 19.04.2027
+Pos. 3 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 3.750 kg | EUR 1,28 per kg | delivery 23.04.2027

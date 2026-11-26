@@ -1,0 +1,15 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4600000016 - confirmation
+Date: Wed, 3 Mar 2027 10:38:00 +0100
+Dear Sir or Madam,
+
+vielen Dank für Ihre Bestellung 4600000016. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | ZP-1002 | EUR pallet EPAL | 1,600 Stk | 11.04 EUR je Stk | Liefertermin 29.03.2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,73 @@
+{
+  "po_number": "4700000075",
+  "supplier_id": "S08",
+  "po_date": "2027-03-09",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "4900",
+      "unit": "PCE",
+      "unit_price": "11.2700",
+      "currency": "EUR",
+      "requested_date": "2027-04-09",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "2400",
+      "unit": "PCE",
+      "unit_price": "0.4200",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "700",
+      "unit": "PCE",
+      "unit_price": "14.3550",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "6.0760",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "150",
+      "unit": "PCE",
+      "unit_price": "1.3095",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "10.2900",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000094",
+  "supplier_id": "S08",
+  "po_date": "2027-03-15",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "4900",
+      "unit": "PCE",
+      "unit_price": "10.2900",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "0.0936",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "2700",
+      "unit": "PCE",
+      "unit_price": "0.3990",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "C"
+    }
+  ]
+}

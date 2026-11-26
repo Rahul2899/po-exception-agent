@@ -1,0 +1,18 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4609000200 - confirmation
+Date: Thu, 15 Apr 2027 15:25:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4609000200. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+Unit 5, Ashford Trade Park, Ashford TN24 8QX
+Tel. +44 1233 555 019
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: Ashford TN24 8QX, company no. 11709

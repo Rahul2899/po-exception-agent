@@ -1,0 +1,96 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000163",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "500",
+        "unit_price": "3.332",
+        "delivery_date": "3 May 2027"
+      },
+      "quantity": "500",
+      "unit_price": "3.3320",
+      "delivery_date": "2027-05-03",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3,450",
+        "unit_price": "3.224",
+        "delivery_date": "14.05.2027",
+        "delivery_date_attachment": "21.05.2027"
+      },
+      "quantity": "3450",
+      "unit_price": "3.2240",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3,000",
+        "unit_price": "1.212",
+        "delivery_date": "13.05.2027"
+      },
+      "quantity": "3000",
+      "unit_price": "1.2120",
+      "delivery_date": "2027-05-13",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "t",
+        "quantity": "28",
+        "unit_price": "795.60",
+        "delivery_date": "17.05.2027"
+      },
+      "quantity": "28",
+      "unit_price": "795.6000",
+      "delivery_date": "2027-05-17",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S09",
+  "received_on": "2027-03-29",
+  "title": null,
+  "tags": [
+    "en",
+    "email_pdf",
+    "contradiction",
+    "match",
+    "typo"
+  ],
+  "layout": "table",
+  "scan_of": null,
+  "follow_up_of": null
+}

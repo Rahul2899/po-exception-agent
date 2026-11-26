@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000370",
+  "supplier_id": "S11",
+  "po_date": "2027-04-29",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "4400",
+      "unit": "PCE",
+      "unit_price": "1.9760",
+      "currency": "GBP",
+      "requested_date": "2027-05-26",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "3550",
+      "unit": "PCE",
+      "unit_price": "0.1056",
+      "currency": "GBP",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "250",
+      "unit": "PCE",
+      "unit_price": "0.0700",
+      "currency": "GBP",
+      "requested_date": "2027-06-11",
+      "criticality": "C"
+    }
+  ]
+}

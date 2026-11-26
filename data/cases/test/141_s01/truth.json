@@ -1,0 +1,93 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000141",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1500",
+        "unit_price": "1,235",
+        "delivery_date": "19.04.2027"
+      },
+      "quantity": "1500",
+      "unit_price": "1.2350",
+      "delivery_date": "2027-04-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "250",
+        "unit_price": "3,2495",
+        "delivery_date": "10. Mai 2027"
+      },
+      "quantity": "250",
+      "unit_price": "3.2495",
+      "delivery_date": "2027-05-10",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3800",
+        "unit_price": "1,1615",
+        "delivery_date": "5. Mai 2027"
+      },
+      "quantity": "3800",
+      "unit_price": "1.1615",
+      "delivery_date": "2027-05-05",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "t",
+        "quantity": "25",
+        "unit_price": "803,40",
+        "delivery_date": "29.04.2027"
+      },
+      "quantity": "25",
+      "unit_price": "803.4000",
+      "delivery_date": "2027-04-29",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S01",
+  "received_on": "2027-03-24",
+  "title": null,
+  "tags": [
+    "de",
+    "email",
+    "match"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

@@ -1,0 +1,97 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000089",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "St.",
+        "quantity": "750",
+        "unit_price": "1,881",
+        "delivery_date": "7. April 2027"
+      },
+      "quantity": "750",
+      "unit_price": "1.8810",
+      "delivery_date": "2027-04-07",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "St.",
+        "quantity": "2.350",
+        "unit_price": "0,1224",
+        "delivery_date": "20. April 2027"
+      },
+      "quantity": "2350",
+      "unit_price": "0.1224",
+      "delivery_date": "2027-04-20",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "St.",
+        "quantity": "300",
+        "unit_price": "0,057",
+        "delivery_date": "26.04.2027"
+      },
+      "quantity": "300",
+      "unit_price": "0.0570",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "St.",
+        "quantity": "1.950",
+        "unit_price": "0,539",
+        "delivery_date": "14. April 2027",
+        "unit_price_attachment": "0,52",
+        "delivery_date_attachment": "14.04.2027"
+      },
+      "quantity": "1950",
+      "unit_price": null,
+      "delivery_date": "2027-04-14",
+      "parts": [],
+      "exceptions": [
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S02",
+  "received_on": "2027-03-19",
+  "title": null,
+  "tags": [
+    "de",
+    "email_pdf",
+    "contradiction",
+    "match",
+    "typo"
+  ],
+  "layout": "list",
+  "scan_of": null,
+  "follow_up_of": null
+}

@@ -1,0 +1,17 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000293
+Date: Tue, 20 Apr 2027 14:34:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000293. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1008 | Weizenmehl Type 550 lose | 22 t | 574,0468 EUR je t | Liefertermin 28.05.2027
+Pos. 2 | KZ-1003 | Rapsöl raffiniert | 550 kg | 1,45 EUR je kg | Liefertermin 13.05.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 22027

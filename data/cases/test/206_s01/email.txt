@@ -1,0 +1,15 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000206 - Auftragsbestätigung
+Date: Mon, 5 Apr 2027 17:38:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000206. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4.200 kg | 3,2495 EUR je kg
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

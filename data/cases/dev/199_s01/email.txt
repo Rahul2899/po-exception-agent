@@ -1,0 +1,16 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000199
+Date: Wed, 14 Apr 2027 13:22:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000199. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 3850 kg | 1,30 EUR je kg | Liefertermin 25.06.2027
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 28217 Bremen, Amtsgericht 28217 Bremen, HRB 20189

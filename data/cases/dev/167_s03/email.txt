@@ -1,0 +1,21 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000167
+Date: Thu, 8 Apr 2027 15:10:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000167. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1001 - Karton 400x300x200 mm
+  Menge: 1.450 Stück
+  Preis: 0,867 EUR je Stück
+  Liefertermin: 11. Mai 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,32 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Auftragsbestätigung zu Ihrer Bestellung 4700000259
+Date: Wed, 14 Apr 2027 13:27:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Donauwerk Handels GmbH zu Bestellung 4700000259 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Mehmet
+
+-------- Weitergeleitete Nachricht --------
+Von: Franz Hofer <orders@s06-supplier.example>
+Gesendet: Mittwoch, 14. April 2027 13:27
+An: purchasing@buyer.example
+Betreff: Auftragsbestätigung zu Ihrer Bestellung 4700000259
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000259. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | DW-1001 | STAHLBLECH DC01 1,5 MM | Teillieferung 1: 350 kg am 6. Mai 2027; Teillieferung 2: 850 kg am 12. Mai 2027; Teillieferung 3: 700 kg am 14.05.2027 | 1,0976 EUR je kg
+Pos. 2 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 4.250 kg | 1,28 EUR je kg | Liefertermin 20.05.
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+Donaulände 12, 4020 Linz
+Tel. +43 732 5550 91
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

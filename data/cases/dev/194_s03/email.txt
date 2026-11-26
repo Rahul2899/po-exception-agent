@@ -1,0 +1,33 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000194 - Auftragsbestätigung
+Date: Tue, 13 Apr 2027 10:10:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000194. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1003 - Euroaplette EPAL
+  Menge: 750 Stück
+  Preis: 11,96 EUR je Stück
+  Liefertermin: 6. Mai 2027
+Pos. 2: SV-1002 - Karton 600x400x300 mm
+  Menge: 1.050 Stück
+  Preis: 1,3365 EUR je Stück
+  Liefertermin: 31.05.
+Pos. 3: SV-1007 - Versandbeutel 250x350
+  Menge: 3.650 Stück
+  Preis: 0,0936 EUR je Stück
+  Liefertermin: 5. Mai 2027
+Pos. 4: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 3.600 Stück
+  Preis: 0,612 EUR je Stück
+  Liefertermin: 25.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

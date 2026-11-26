@@ -1,0 +1,99 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000058",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "300",
+        "unit_price": "7.21",
+        "delivery_date": "03/26"
+      },
+      "quantity": "300",
+      "unit_price": "0.0721",
+      "delivery_date": "2027-03-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "4,100",
+        "unit_price": "2.10",
+        "delivery_date": "04/21/2027"
+      },
+      "quantity": "4100",
+      "unit_price": "0.0210",
+      "delivery_date": "2027-04-21",
+      "parts": [],
+      "exceptions": [
+        "qty_change",
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,900",
+        "unit_price": "188.10",
+        "delivery_date": "March 23, 2027"
+      },
+      "quantity": "2900",
+      "unit_price": "1.8810",
+      "delivery_date": "2027-03-23",
+      "parts": [],
+      "exceptions": [
+        "date_shift",
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "pc",
+        "quantity": "3,850",
+        "unit_price": "19.95",
+        "delivery_date": "04/13/2027"
+      },
+      "quantity": "3850",
+      "unit_price": "0.1995",
+      "delivery_date": "2027-04-13",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S11",
+  "received_on": "2027-03-15",
+  "title": null,
+  "tags": [
+    "en",
+    "email_pdf",
+    "contradiction",
+    "date_shift",
+    "match",
+    "qty_change",
+    "follow_up"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": "058_s11"
+}

@@ -1,0 +1,33 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4600000046 - confirmation
+Date: Wed, 10 Mar 2027 11:41:00 +0100
+Dear Sir or Madam,
+
+vielen Dank für Ihre Bestellung 4600000046. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Menge: 14 t
+  Preis: 772.20 GBP je t
+  Liefertermin: 1. April 2027
+Pos. 2: TW-1001 - Steel sheet DC04 2.0 mm
+  Menge: 1,150 kg
+  Preis: 1.26 GBP je kg
+  Liefertermin: 1. April 2027
+Pos. 3: TW-1004 - Cold-rolled strip DC01 0.5 mm
+  Menge: 14 t
+  Preis: 929.20 GBP je t
+  Liefertermin: 5. April 2027
+Pos. 4: TW-1002 - Stainless sheet 1.4301 2.0 mm
+  Menge: 1,000 kg
+  Preis: 3.3165 GBP je kg
+  Liefertermin: 04/14/2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

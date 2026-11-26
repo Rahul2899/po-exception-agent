@@ -1,0 +1,18 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung (erneut gesendet) - 4600000217
+Date: Wed, 21 Apr 2027 12:03:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000217. Wir bestätigen Ihnen folgende Positionen:
+Zur Sicherheit senden wir Ihnen die Bestätigung noch einmal.
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+Donaulände 12, 4020 Linz
+Tel. +43 732 5550 91
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

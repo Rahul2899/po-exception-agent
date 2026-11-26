@@ -1,0 +1,17 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000263
+Date: Thu, 15 Apr 2027 17:25:00 +0100
+Sehr geehrte Damen und Herren,
+
+Thank you for your order no. 4700000263. We are pleased to confirm the following:
+Please see attachment.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+This message and any attachments are confidential and intended only for the addressee.

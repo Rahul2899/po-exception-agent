@@ -1,0 +1,20 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000160
+Date: Tue, 6 Apr 2027 15:31:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000160. We are pleased to confirm the following:
+Pos. 1 | AP-1002 | HEX BOLT M10X50 A2 | 150 pc | GBP 0.5445 per pc | delivery 05/03/2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+On 3 Apr 2027 at 09:14, Oliver Pell <orders@s11-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1 | AP-1002 | HEX BOLT M10X50 A2 | 150 pc | GBP 0.5717 per pc | delivery 05/13/2027

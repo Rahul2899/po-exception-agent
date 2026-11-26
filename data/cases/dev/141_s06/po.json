@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000141",
+  "supplier_id": "S06",
+  "po_date": "2027-03-31",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M002",
+      "description": "Stahlblech DC01 1,5 mm",
+      "quantity": "1350",
+      "unit": "KG",
+      "unit_price": "1.1536",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M007",
+      "description": "Verzinktes Blech DX51 1,5 mm",
+      "quantity": "4850",
+      "unit": "KG",
+      "unit_price": "1.2160",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M006",
+      "description": "Verzinktes Blech DX51 0,8 mm",
+      "quantity": "500",
+      "unit": "KG",
+      "unit_price": "1.3000",
+      "currency": "EUR",
+      "requested_date": "2027-05-04",
+      "criticality": "B"
+    }
+  ]
+}

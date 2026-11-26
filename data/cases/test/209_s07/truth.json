@@ -1,0 +1,94 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000209",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.100",
+        "unit_price": "2,945",
+        "delivery_date": "5. Mai 2027"
+      },
+      "quantity": "1100",
+      "unit_price": "2.9450",
+      "delivery_date": "2027-05-05",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.300",
+        "unit_price": "1,261",
+        "delivery_date": "12. Mai 2027"
+      },
+      "quantity": "1300",
+      "unit_price": "1.2610",
+      "delivery_date": "2027-05-12",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.150",
+        "unit_price": "1,0864",
+        "delivery_date": "13.05.2027"
+      },
+      "quantity": "1150",
+      "unit_price": "1.0864",
+      "delivery_date": "2027-05-13",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4.050",
+        "unit_price": "1,164",
+        "delivery_date": "20. Mai 2027"
+      },
+      "quantity": "4050",
+      "unit_price": "1.1640",
+      "delivery_date": "2027-05-20",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S07",
+  "received_on": "2027-04-05",
+  "title": null,
+  "tags": [
+    "de",
+    "cover_pdf",
+    "match",
+    "typo"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": null
+}

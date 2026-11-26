@@ -1,0 +1,62 @@
+{
+  "po_number": "4700000285",
+  "supplier_id": "S03",
+  "po_date": "2027-04-14",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "3400",
+      "unit": "PCE",
+      "unit_price": "0.4284",
+      "currency": "EUR",
+      "requested_date": "2027-05-20",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "1400",
+      "unit": "PCE",
+      "unit_price": "0.8330",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "1450",
+      "unit": "PCE",
+      "unit_price": "0.0882",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "2800",
+      "unit": "PCE",
+      "unit_price": "0.6180",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "1900",
+      "unit": "PCE",
+      "unit_price": "14.3550",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "C"
+    }
+  ]
+}

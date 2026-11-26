@@ -1,0 +1,20 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000065
+Date: Mon, 15 Mar 2027 16:19:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000065. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 1.650 St. | 21,00 EUR je 100 St. | Liefertermin KW 13
+Pos. 2 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 3.550 St. | 52,25 EUR je 100 St. | Liefertermin 2. April 2027
+Pos. 3 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 1.700 St. | 195,70 EUR je 100 St. | Liefertermin 29.04.2027
+Pos. 4 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 400 St. | 11,52 EUR je 100 St. | Liefertermin 8. April 2027
+Pos. 5 | HV-1005 | UNTERLEGSCHEIBE M8 A2 | 2.050 St. | 2,85 EUR je 100 St. | Liefertermin 12. April 2027
+Pos. 6 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 4.350 St. | 31,68 EUR je 100 St. | Liefertermin 27. April 2027
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,155 @@
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-500.css";
+@import "@fontsource/ibm-plex-sans/latin-600.css";
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+@import "@fontsource/ibm-plex-mono/latin-500.css";
+@import "tailwindcss";
+
+/* Tokens. Neutral greys for structure, one brand blue, and one hue per status.
+   Light is the default; [data-theme="dark"] swaps every value. Text pairs meet WCAG AA on bg and canvas. */
+:root {
+  --bg: #ffffff;
+  --canvas: #f6f7f9;
+  --surface-2: #f0f1f4;
+  --ink: #15171c;
+  --ink-2: #444a55;
+  --muted: #646b78;
+  --line: #e5e7eb;
+  --line-strong: #d0d4db;
+  --brand: #3446d4;
+  --ok: #13703f;
+  --review: #9a5500;
+  --ask: #7537bd;
+  --warn: #c0261a;
+  --shadow: 0 1px 2px rgb(16 18 24 / 0.06), 0 8px 24px -4px rgb(16 18 24 / 0.14);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #121316;
+  --canvas: #0c0d0f;
+  --surface-2: #1b1d22;
+  --ink: #ecedf0;
+  --ink-2: #b7bbc4;
+  --muted: #8e939e;
+  --line: #24272d;
+  --line-strong: #353941;
+  --brand: #8d9cff;
+  --ok: #4fc58b;
+  --review: #e6a645;
+  --ask: #b99bf7;
+  --warn: #ff8a80;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -6px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+@theme {
+  --color-*: initial;
+  --color-bg: var(--bg);
+  --color-canvas: var(--canvas);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-soft: color-mix(in srgb, var(--brand) 10%, transparent);
+  --color-ok: var(--ok);
+  --color-ok-soft: color-mix(in srgb, var(--ok) 11%, transparent);
+  --color-review: var(--review);
+  --color-review-soft: color-mix(in srgb, var(--review) 12%, transparent);
+  --color-ask: var(--ask);
+  --color-ask-soft: color-mix(in srgb, var(--ask) 11%, transparent);
+  --color-warn: var(--warn);
+  --color-warn-soft: color-mix(in srgb, var(--warn) 10%, transparent);
+  --color-white: #fff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --radius-*: initial;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-full: 999px;
+  --shadow-*: initial;
+  --shadow-pop: var(--shadow);
+  /* type scale: 11 / 12 / 13 / 14 / 16 / 20 / 30 */
+  --text-*: initial;
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1.35;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.5;
+  --text-md: 1rem;
+  --text-md--line-height: 1.45;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.3;
+  --text-xl: 1.875rem;
+  --text-xl--line-height: 1.15;
+}
+@layer base {
+  html { background: var(--canvas); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--ink); background: var(--canvas); font-family: var(--font-sans); font-size: 0.8125rem; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+  p { margin: 0; text-wrap: pretty; }
+  a { color: inherit; text-decoration: none; }
+  code, kbd, pre { font-family: var(--font-mono); }
+  ::selection { background: color-mix(in srgb, var(--brand) 22%, transparent); }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; border-radius: 4px; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; background: none; border: 0; padding: 0; }
+  button:disabled { cursor: default; }
+  table { border-collapse: collapse; }
+  th, td { font-variant-numeric: tabular-nums; }
+  input::placeholder, textarea::placeholder { color: var(--muted); }
+}
+@layer components {
+  .input { height: 2rem; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--bg); padding: 0 0.625rem; transition: border-color 0.12s; }
+  .input:hover { border-color: color-mix(in srgb, var(--ink) 30%, var(--line-strong)); }
+  .input:focus-visible { outline: 2px solid color-mix(in srgb, var(--brand) 35%, transparent); outline-offset: 0; border-color: var(--brand); }
+}
+@layer utilities {
+  .num { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 0.92em; }
+  .link { color: var(--brand); }
+  .link:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .thin-scroll { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+}
+
+/* quotes in the email text */
+mark.ev { background: var(--color-brand-soft); color: inherit; border-bottom: 1px solid var(--brand); border-radius: 2px; }
+mark.ev.changed { background: var(--color-review-soft); border-bottom-color: var(--review); }
+mark.ev.inj { background: var(--color-warn-soft); border-bottom: 1px solid var(--warn); }
+mark.ev[data-verified="false"] { background: none; border-bottom: 1px dashed var(--warn); }
+
+/* boxes drawn on a rendered page: a rounded highlight a little larger than the words it marks */
+.box { position: absolute; border: 1px solid rgb(60 66 80 / 0.5); background: rgb(60 66 80 / 0.05); border-radius: 5px; transition: background 0.12s, box-shadow 0.12s; }
+.box:hover, .box:focus-visible { background: rgb(52 70 212 / 0.14); border-color: #3446d4; z-index: 2; outline: none; }
+.box.changed { border: 1.5px solid #c27a00; background: rgb(245 165 36 / 0.22); }
+.box.inj { border: 1.5px solid #d4342a; background: rgb(212 52 42 / 0.12); }
+.box[data-verified="false"] { border: 1.5px dashed #d4342a; background: rgb(212 52 42 / 0.05); }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgb(245 165 36 / 0.75); } 100% { box-shadow: 0 0 0 16px rgb(245 165 36 / 0); } }
+.pulse { animation: pulse-ring 0.9s ease-out 2; z-index: 3; }
+@keyframes fade-in { from { opacity: 0; } }
+.fade-in { animation: fade-in 0.18s ease-out both; }
+@keyframes slide-in { from { opacity: 0; transform: translateX(12px); } }
+.slide-in { animation: slide-in 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes pop-in { from { opacity: 0; transform: translateY(-4px) scale(0.985); } }
+.pop-in { animation: pop-in 0.14s ease-out both; }
+@keyframes rise-in { from { opacity: 0; transform: translateY(8px); } }
+.rise-in { animation: rise-in 0.2s ease-out both; }
+@keyframes tick { from { transform: scale(0.4); opacity: 0; } }
+.tick { animation: tick 0.22s cubic-bezier(0.3, 1.5, 0.5, 1) both; }
+
+/* the agent is running: a slow, soft ring around the green dot */
+@keyframes live-ring { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 45%, transparent); } 70%, 100% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--ok) 0%, transparent); } }
+.live-dot { animation: live-ring 2.4s ease-out infinite; }
+/* a new feed line or list row arriving live */
+@keyframes arrive { from { opacity: 0; transform: translateY(-6px); background: var(--color-brand-soft); } 60% { background: var(--color-brand-soft); } }
+.arrive { animation: arrive 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

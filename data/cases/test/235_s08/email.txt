@@ -1,0 +1,26 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000235
+Date: Fri, 9 Apr 2027 13:20:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000235. We are pleased to confirm the following:
+Pos. 10 | ZP-1004 | PP strapping 12 mm | 1,100 pc | EUR 10.5894 per pc | delivery 30 April 2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 1013 Amsterdam, company no. 7608
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Wednesday, April 7, 2027 02:00 PM
+To: Zuiderzee Packaging B.V. <orders@s08-supplier.example>
+Subject: Purchase order 4700000235
+
+Dear Sir or Madam,
+
+please find our order 4700000235 below, kindly send your order confirmation.
+Pos. 1 | ZP-1004 | PP strapping 12 mm | 1,100 pc | EUR 9.80 per pc | delivery 30.04.2027

@@ -1,0 +1,18 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000069
+Date: Tue, 16 Mar 2027 08:44:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000069. We are pleased to confirm the following:
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 3,800 kg | EUR 3.366 per kg | delivery 14.04.2027
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 40-001 Katowice, company no. 12920

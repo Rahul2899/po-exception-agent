@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000365
+Date: Mon, 3 May 2027 16:30:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000365. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1002 | Sechskantschraube M10 x 50 A2 | 2600 Stk | 53,90 EUR je 100 Stk | Liefertermin 7. Juni 2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000377",
+  "supplier_id": "S07",
+  "po_date": "2027-05-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M006",
+      "description": "Verzinktes Blech DX51 0,8 mm",
+      "quantity": "4000",
+      "unit": "KG",
+      "unit_price": "1.2480",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M008",
+      "description": "Aluminiumblech EN AW-5754 2,0 mm",
+      "quantity": "2900",
+      "unit": "KG",
+      "unit_price": "3.1000",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "B"
+    }
+  ]
+}

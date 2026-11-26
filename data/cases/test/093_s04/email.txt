@@ -1,0 +1,29 @@
+From: tobias.wendt@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Auftragsbestätigung zu Ihrer Bestellung 4700000093
+Date: Tue, 16 Mar 2027 16:38:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Kellerbauer Zutaten GmbH zu Bestellung 4700000093 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Tobias
+
+-------- Weitergeleitete Nachricht --------
+Von: Klaus Kellerbauer <orders@s04-supplier.example>
+Gesendet: Dienstag, 16. März 2027 16:38
+An: purchasing@buyer.example
+Betreff: Auftragsbestätigung zu Ihrer Bestellung 4700000093
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000093. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1001 | Weizenmehl Type 550 | 3.100 kg | 0,595 EUR je kg | Liefertermin 20.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

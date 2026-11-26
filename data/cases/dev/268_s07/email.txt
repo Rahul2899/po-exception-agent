@@ -1,0 +1,34 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000268
+Date: Fri, 30 Apr 2027 16:53:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000268. Wir bestätigen Ihnen folgende Positionen:
+1) VK-1001 Stahlblech DC01 1,5 mm: 4650 kg, 1,0864 EUR je kg, Liefertermin 22.06.2027
+2) VK-1002 Stahlblech DC04 2,0 mm: 2800 kg, 1,26 EUR je kg, Liefertermin 1. Juni 2027
+3) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 1600 kg, 3,038 EUR je kg, Liefertermin 3. Juni 2027
+4) VK-1003 Verzinktes Blech DX51 0,8 mm: 1500 kg, 1,30 EUR je kg, Liefertermin 20. Mai 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+Havenstraat 40, 3011 Rotterdam
+Tel. +31 10 5550 123
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Mittwoch, 28. April 2027 14:00
+An: Van der Kolk Staalhandel B.V. <orders@s07-supplier.example>
+Betreff: Bestellung 4600000268
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4600000268 mit der Bitte um Auftragsbestätigung.
+1) VK-1001 Stahlblech DC01 1,5 mm: 4650 kg, 1,0864 EUR je kg, Liefertermin 22.06.2027
+2) VK-1002 Stahlblech DC04 2,0 mm: 2800 kg, 1,26 EUR je kg, Liefertermin 1. Juni 2027
+3) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 1600 kg, 3,038 EUR je kg, Liefertermin 3. Juni 2027
+4) VK-1003 Verzinktes Blech DX51 0,8 mm: 1500 kg, 1,30 EUR je kg, Liefertermin 20. Mai 2027

@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000014",
+  "supplier_id": "S10",
+  "po_date": "2027-02-25",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "550",
+      "unit": "KG",
+      "unit_price": "1.9000",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "19",
+      "unit": "TNE",
+      "unit_price": "560.5000",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "750",
+      "unit": "KG",
+      "unit_price": "5.3200",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "B"
+    }
+  ]
+}

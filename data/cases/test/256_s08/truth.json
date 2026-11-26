@@ -1,0 +1,113 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000256",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,450",
+        "unit_price": "11.845",
+        "delivery_date": "13.05.2027"
+      },
+      "quantity": "1450",
+      "unit_price": "11.8450",
+      "delivery_date": "2027-05-13",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,950",
+        "unit_price": "0.4368",
+        "delivery_date": "3 June 2027"
+      },
+      "quantity": "1950",
+      "unit_price": "0.4368",
+      "delivery_date": "2027-06-03",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,050",
+        "unit_price": "6.448",
+        "delivery_date": "7 June 2027"
+      },
+      "quantity": "2050",
+      "unit_price": "6.4480",
+      "delivery_date": "2027-06-07",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,250",
+        "unit_price": "9.604",
+        "delivery_date": "28.05.2027"
+      },
+      "quantity": "2250",
+      "unit_price": "9.6040",
+      "delivery_date": "2027-05-28",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "850",
+        "unit_price": "1.3905",
+        "delivery_date": "1 June 2027"
+      },
+      "quantity": "850",
+      "unit_price": "1.3905",
+      "delivery_date": "2027-06-01",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-04-14",
+  "title": null,
+  "tags": [
+    "en",
+    "email",
+    "date_shift",
+    "match",
+    "reorder"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

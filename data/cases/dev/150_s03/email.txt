@@ -1,0 +1,22 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000150
+Date: Fri, 2 Apr 2027 13:44:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000150. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1002 - Karton 600x400x300 mm
+  Menge: 1.600 Stück
+  Preis: 1,3095 EUR je Stück
+  Liefertermin: 3. Mai 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 19554

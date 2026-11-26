@@ -1,0 +1,20 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000251
+Date: Tue, 27 Apr 2027 09:44:00 +0100
+Hello,
+
+Thank you for your order no. 4600000251. We are pleased to confirm the following:
+Pos. 1 | ZP-1001 | Carton 600x400x300 mm | 3,200 pc | EUR 1.404 per pc | delivery 14.05.2027
+Pos. 2 | ZP-1005 | Bubble wrap 1.2 m | 2,600 pc | EUR 14.065 per pc | delivery 14.06.
+Pos. 3 | ZP-1007 | Edge protector 50x50x1000 | 4,950 pc | EUR 0.4284 per pc | delivery 24.05.2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+Industrieweg 3, 1013 Amsterdam
+Tel. +31 20 5550 456
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 1013 Amsterdam, company no. 59081

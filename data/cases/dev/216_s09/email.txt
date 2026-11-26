@@ -1,0 +1,16 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4609000215
+Date: Tue, 20 Apr 2027 15:21:00 +0100
+Hello,
+
+Thank you for your order no. 4609000215. We are pleased to confirm the following:
+Pos. 1 | KM-1001 | STEEL SHEET DC04 2.0 MM | 3,750 kg | EUR 1.14 per kg | delivery 19.05.2027
+Pos. 2 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 17 t | EUR 764.40 per t | delivery 11 May 2027
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.

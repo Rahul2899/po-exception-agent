@@ -1,0 +1,17 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000221
+Date: Tue, 20 Apr 2027 15:19:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000221. We are pleased to confirm the following:
+Pos. 1 | ZP-1005 | Bubble wrap 1.2 m | 2450 pc | EUR 14.50 per pc | delivery 18.05.2027
+Pos. 2 | ZP-1006 | Mailing bag 250x350 | 3050 pc | EUR 0.0864 per pc | delivery 11 May 2027
+Pos. 3 | ZP-1001 | Carton 600x400x300 mm | 200 pc | EUR 1.3095 per pc | delivery 11 June 2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

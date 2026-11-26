@@ -1,0 +1,28 @@
+From: tobias.wendt@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Your PO 4700000277 - confirmation
+Date: Fri, 16 Apr 2027 12:13:00 +0100
+Hi all,
+
+the confirmation from Ashford & Pell Fixings Ltd for PO 4700000277 just arrived, please check.
+
+Regards
+Tobias
+
+---------- Forwarded message ----------
+From: Oliver Pell <orders@s11-supplier.example>
+Sent: Friday, April 16, 2027 12:13 PM
+To: purchasing@buyer.example
+Subject: Your PO 4700000277 - confirmation
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000277. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.

@@ -1,0 +1,38 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000043 - Auftragsbestätigung
+Date: Tue, 9 Mar 2027 15:14:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000043. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1001 - Karton 400x300x200 mm
+  Menge: 4.550 Stück
+  Preis: 0,8075 EUR je Stück
+  Liefertermin: 3. Mai 2027
+Pos. 2: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 3.650 Stück
+  Preis: 9,604 EUR je Stück
+  Liefertermin: 5. April 2027
+Pos. 3: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 3.700 Stück
+  Preis: 14,355 EUR je Stück
+  Liefertermin: 8. April 2027
+Pos. 4: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 2.800 Stück
+  Preis: 0,399 EUR je Stück
+  Liefertermin: 3. Mai 2027
+Pos. 5: SV-1003 - Europalette EPAL
+  Menge: 1.300 Stück
+  Preis: 11,385 EUR je Stück
+  Liefertermin: 1. April 2027
+Pos. 6: SV-1002 - Karton 600x400x300 mm
+  Menge: 50 Stück
+  Preis: 1,35 EUR je Stück
+  Liefertermin: 29.04.2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

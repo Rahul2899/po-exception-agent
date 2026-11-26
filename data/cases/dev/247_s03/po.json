@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000247",
+  "supplier_id": "S03",
+  "po_date": "2027-04-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "3300",
+      "unit": "PCE",
+      "unit_price": "11.8450",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "A"
+    }
+  ]
+}

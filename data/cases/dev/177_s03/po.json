@@ -1,0 +1,95 @@
+{
+  "po_number": "4600000177",
+  "supplier_id": "S03",
+  "po_date": "2027-04-06",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "3600",
+      "unit": "PCE",
+      "unit_price": "11.1550",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "150",
+      "unit": "PCE",
+      "unit_price": "10.2900",
+      "currency": "EUR",
+      "requested_date": "2027-05-04",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "3650",
+      "unit": "PCE",
+      "unit_price": "14.5000",
+      "currency": "EUR",
+      "requested_date": "2027-04-30",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "0.5880",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "150",
+      "unit": "PCE",
+      "unit_price": "0.8755",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "3300",
+      "unit": "PCE",
+      "unit_price": "0.4284",
+      "currency": "EUR",
+      "requested_date": "2027-05-06",
+      "criticality": "C"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "3600",
+      "unit": "PCE",
+      "unit_price": "0.0882",
+      "currency": "EUR",
+      "requested_date": "2027-05-06",
+      "criticality": "C"
+    },
+    {
+      "line_no": 8,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "1000",
+      "unit": "PCE",
+      "unit_price": "1.4175",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "B"
+    }
+  ]
+}

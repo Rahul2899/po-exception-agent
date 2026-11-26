@@ -1,0 +1,18 @@
+{
+  "po_number": "4500090026",
+  "supplier_id": "S04",
+  "po_date": "2027-12-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "4000",
+      "unit": "KG",
+      "unit_price": "5.6000",
+      "currency": "EUR",
+      "requested_date": "2028-01-14",
+      "criticality": "B"
+    }
+  ]
+}

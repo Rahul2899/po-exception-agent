@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000296",
+  "supplier_id": "S08",
+  "po_date": "2027-04-19",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "4200",
+      "unit": "PCE",
+      "unit_price": "9.9960",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "4400",
+      "unit": "PCE",
+      "unit_price": "0.0936",
+      "currency": "EUR",
+      "requested_date": "2027-05-27",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "4800",
+      "unit": "PCE",
+      "unit_price": "6.2620",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "C"
+    }
+  ]
+}

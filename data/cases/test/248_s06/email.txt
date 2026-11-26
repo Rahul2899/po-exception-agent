@@ -1,0 +1,18 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: Aktualisierte Auftragsbestätigung - 4700000204
+Date: Mon, 12 Apr 2027 13:39:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000204. Wir bestätigen Ihnen folgende Positionen:
+Bitte beachten Sie die aktualisierte Bestätigung.
+Pos. 1 | DW-1002 | VERZINKTES BLECH DX51 0,8 MM | 300 kg | 1,3716 EUR je kg | Liefertermin 17. Mai 2027
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+Donaulände 12, 4020 Linz
+Tel. +43 732 5550 91
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

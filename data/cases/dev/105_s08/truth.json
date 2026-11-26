@@ -1,0 +1,93 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000105",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,650",
+        "unit_price": "6.324",
+        "delivery_date": "13.04.2027"
+      },
+      "quantity": "1650",
+      "unit_price": "6.3240",
+      "delivery_date": "2027-04-13",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "200",
+        "unit_price": "9.80",
+        "delivery_date": "3 May 2027"
+      },
+      "quantity": "200",
+      "unit_price": "9.8000",
+      "delivery_date": "2027-05-03",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "400",
+        "unit_price": "14.645",
+        "delivery_date": "4 May 2027"
+      },
+      "quantity": "400",
+      "unit_price": "14.6450",
+      "delivery_date": "2027-05-04",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,050",
+        "unit_price": "0.0864",
+        "delivery_date": "14.04."
+      },
+      "quantity": "1050",
+      "unit_price": "0.0864",
+      "delivery_date": "2027-04-14",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-03-24",
+  "title": null,
+  "tags": [
+    "en",
+    "email",
+    "match"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

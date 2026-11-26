@@ -1,0 +1,19 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500000018
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000018. Wir bestätigen Ihnen folgende Positionen:
+
+Pos. 10 | KZ-1008 | Weizenmehl Type 550 lose | 31 t | 584,10 EUR je t | Liefertermin 16.04.2027
+Pos. 20 | KZ-1007 | Magermilchpulver | 1.450 kg | 3,434 EUR je kg | Liefertermin 2. März 2027
+Pos. 30 | KZ-1004 | Backhefe frisch | 2.500 kg | 1,805 EUR je kg | Liefertermin 14.04.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,21 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000300
+Date: Wed, 21 Apr 2027 08:39:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000300. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10 | KZ-1003 | Rapsöl rafffiniert | 1,95 t | 1.377,50 EUR je t | Liefertermin 8. Juni 2027
+Pos. 20 | KZ-1005 | Kakaopulver 20-22 % | 4.800 kg | 5,432 EUR je kg | Liefertermin 8. Juni 2027
+Pos. 30 | KZ-1008 | Weizenmehl Type 550 lose | 15 t | 584,10 EUR je t | Liefertermin 14.05.2027
+Pos. 40 | KZ-1007 | Magermilchpulver | 3.350 kg | 3,298 EUR je kg | Liefertermin 11. Mai 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+Mühlenstraße 19, 86150 Augsburg
+Tel. +49 821 5550 210
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000130",
+  "supplier_id": "S06",
+  "po_date": "2027-03-29",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M006",
+      "description": "Verzinktes Blech DX51 0,8 mm",
+      "quantity": "4900",
+      "unit": "KG",
+      "unit_price": "1.2740",
+      "currency": "EUR",
+      "requested_date": "2027-05-04",
+      "criticality": "B"
+    }
+  ]
+}

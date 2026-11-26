@@ -1,0 +1,15 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000247
+Date: Tue, 27 Apr 2027 08:55:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000247. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

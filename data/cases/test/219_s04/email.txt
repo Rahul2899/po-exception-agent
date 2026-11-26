@@ -1,0 +1,21 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000219 - Auftragsbestätigung
+Date: Wed, 7 Apr 2027 13:40:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000219. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1008 | Weizenmehl Type 550 lose | 21 t | 566,40 EUR je t | Liefertermin 30.04.2027
+Pos. 2 | KZ-1003 | Rapsöl raffiniert | 450 kg | 1,4935 EUR je kg | Liefertermin 11. Mai 2027
+Pos. 3 | KZ-1005 | Kakaopulver 20-22 % | 2.150 kg | 5,488 EUR je kg | Liefertermin 24.05.2027
+Pos. 4 | KZ-1001 | Weizenmehl Type 550 | 4.150 kg | 0,589 EUR je kg | Liefertermin 11. Mai 2027
+Pos. 5 | KZ-1002 | Zucker fein | 3.200 kg | 0,8585 EUR je kg | Liefertermin 19.05.2027
+Pos. 6 | KZ-1007 | Magermilchpulver | 1.500 kg | 3,23 EUR je kg | Liefertermin 18.05.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 90308

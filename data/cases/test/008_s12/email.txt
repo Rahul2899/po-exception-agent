@@ -1,0 +1,29 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000008 - confirmation
+Date: Mon, 1 Mar 2027 09:59:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000008. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+On 26 Feb 2027 at 09:14, Helen Thornbury <orders@s12-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1: TW-1002 - Stainless sheet 1.4301 2.0 mm
+>   Quantity: 1,850 kg
+>   Price: GBP 3.4472 per kg
+>   delivery: April 8, 2027
+> Pos. 2: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+>   Quantity: 17 t
+>   Price: GBP 843.57 per t
+>   delivery: April 8, 2027

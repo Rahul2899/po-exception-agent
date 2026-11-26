@@ -1,0 +1,19 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000089
+Date: Fri, 19 Mar 2027 13:51:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000089. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1008 | GEWINDESTNGE M8X1000 8.8 | 750 St. | 1,881 EUR je St. | Liefertermin 7. April 2027
+Pos. 2 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 2.350 St. | 0,1224 EUR je St. | Liefertermin 20. April 2027
+Pos. 3 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 300 St. | 0,057 EUR je St. | Liefertermin 26.04.2027
+Pos. 4 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 1.950 St. | 0,539 EUR je St. | Liefertermin 14. April 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

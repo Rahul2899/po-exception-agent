@@ -1,0 +1,30 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4700000170
+Date: Tue, 30 Mar 2027 14:08:00 +0100
+Hi all,
+
+the confirmation from Kowalczyk Metal Sp. z o.o. for PO 4700000170 just arrived, please check.
+
+Regards
+Lena
+
+---------- Forwarded message ----------
+From: Anna Wojcik <orders@s09-supplier.example>
+Sent: Tuesday, March 30, 2027 02:08 PM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000170
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000170. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+This message and any attachments are confidential and intended only for the addressee.

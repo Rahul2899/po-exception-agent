@@ -1,0 +1,17 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000375
+Date: Tue, 4 May 2027 16:46:00 +0100
+Hello,
+
+Thank you for your order no. 4700000375. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+ul. Portowa 7, 80-001 Gdansk
+Tel. +48 58 555 03 41
+--
+This message and any attachments are confidential and intended only for the addressee.

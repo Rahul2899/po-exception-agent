@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000167",
+  "supplier_id": "S03",
+  "po_date": "2027-04-05",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "1450",
+      "unit": "PCE",
+      "unit_price": "0.8670",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "B"
+    }
+  ]
+}

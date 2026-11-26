@@ -1,0 +1,40 @@
+{
+  "po_number": "4500000047",
+  "supplier_id": "S12",
+  "po_date": "2027-03-12",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M010",
+      "description": "Kaltband DC01 0,5 mm",
+      "quantity": "21",
+      "unit": "TNE",
+      "unit_price": "929.2000",
+      "currency": "GBP",
+      "requested_date": "2027-04-02",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M003",
+      "description": "Stahlblech DC04 2,0 mm",
+      "quantity": "3550",
+      "unit": "KG",
+      "unit_price": "1.2240",
+      "currency": "GBP",
+      "requested_date": "2027-04-19",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M005",
+      "description": "Edelstahlblech 1.4301 2,0 mm",
+      "quantity": "3900",
+      "unit": "KG",
+      "unit_price": "3.1825",
+      "currency": "GBP",
+      "requested_date": "2027-04-14",
+      "criticality": "B"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Updated order confirmation - 4700000261
+Date: Mon, 19 Apr 2027 15:50:00 +0100
+Dear Sir or Madam,
+
+vielen Dank für Ihre Bestellung 4700000261. Wir bestätigen Ihnen folgende Positionen:
+Bitte beachten Sie die aktualisierte Bestätigung.
+Siehe Anhang.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

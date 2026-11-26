@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000194",
+  "supplier_id": "S03",
+  "po_date": "2027-04-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "11.9600",
+      "currency": "EUR",
+      "requested_date": "2027-05-06",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "1050",
+      "unit": "PCE",
+      "unit_price": "1.3365",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "3650",
+      "unit": "PCE",
+      "unit_price": "0.0936",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "3600",
+      "unit": "PCE",
+      "unit_price": "0.6120",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "B"
+    }
+  ]
+}

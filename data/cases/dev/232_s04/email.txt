@@ -1,0 +1,19 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000232
+Date: Fri, 23 Apr 2027 14:46:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000232. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1006 | Haselnuskerne ganz | 1.650 kg | 9,996 EUR je kg | Liefertermin 14.06.2027
+Pos. 2 | KZ-1005 | Kakaopulver 20-22 % | 2,55 t | 5.600,00 EUR je t | Liefertermin 21.05.2027
+Pos. 3 | KZ-1007 | Magermilchpulver | 2.950 kg | 3,298 EUR je kg | Liefertermin 31. Mai 2027
+Pos. 4 | KZ-1002 | Zucker fein | 2.450 kg | 0,8075 EUR je kg | Liefertermin 14. Juni 2027
+Pos. 5 | KZ-1001 | Weizenmehl Type 550 | 1.800 kg | 0,6324 EUR je kg | Liefertermin 17.05.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,35 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000131 - confirmation
+Date: Tue, 23 Mar 2027 09:19:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000131. We are pleased to confirm the following:
+Pos. 1 | AP-1007 | SELF-TAPPING SCREW 4.8X25 A2 | 1500 pc | GBP 0.0714 per pc | delivery April 12, 2027
+Pos. 2 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 5000 pc | GBP 0.1045 per pc | delivery 04/26/2027
+Pos. 3 | AP-1004 | HEX NUT M10 ZINC-PLATED | 2650 pc | GBP 0.0594 per pc | delivery May 11, 2027
+Pos. 4 | AP-1002 | HEX BOLT M10X50 A2 | 1900 pc | GBP 0.5555 per pc | delivery May 11, 2027
+Pos. 5 | AP-1006 | SOCKET HEAD SCREW M6X20 A2 | 1900 pc | GBP 0.21 per pc | delivery April 8, 2027
+Pos. 6 | AP-1003 | HEX NUT M8 A2 | 2950 pc | GBP 0.0945 per pc | delivery CW 14
+Pos. 7 | AP-1005 | WASHER M10 ZINC-PLATED | 2150 pc | GBP 0.0208 per pc | delivery May 10, 2027
+Pos. 8 | AP-1008 | THREADED ROD M8X1000 8.8 | 2450 pc | GBP 1.824 per pc | delivery 04/26/2027
+The detailed confirmation is attached.
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+On 20 Mar 2027 at 09:14, Oliver Pell <orders@s11-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1 | AP-1007 | SELF-TAPPING SCREW 4.8X25 A2 | 1500 pc | GBP 0.075 per pc | delivery 04/22/2027
+> Pos. 2 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 5000 pc | GBP 0.1097 per pc | delivery May 6, 2027
+> Pos. 3 | AP-1004 | HEX NUT M10 ZINC-PLATED | 2650 pc | GBP 0.0624 per pc | delivery 05/21/2027
+> Pos. 4 | AP-1002 | HEX BOLT M10X50 A2 | 1900 pc | GBP 0.5833 per pc | delivery 05/21/2027
+> Pos. 5 | AP-1006 | SOCKET HEAD SCREW M6X20 A2 | 1900 pc | GBP 0.2205 per pc | delivery 04/20/2027
+> Pos. 6 | AP-1003 | HEX NUT M8 A2 | 2950 pc | GBP 0.0992 per pc | delivery 04/21/2027
+> Pos. 7 | AP-1005 | WASHER M10 ZINC-PLATED | 2150 pc | GBP 0.0218 per pc | delivery May 20, 2027
+> Pos. 8 | AP-1008 | THREADED ROD M8X1000 8.8 | 2450 pc | GBP 1.9152 per pc | delivery May 6, 2027

@@ -1,0 +1,18 @@
+{
+  "po_number": "4700000379",
+  "supplier_id": "S09",
+  "po_date": "2027-05-04",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "27",
+      "unit": "TNE",
+      "unit_price": "787.8000",
+      "currency": "EUR",
+      "requested_date": "2027-06-24",
+      "criticality": "B"
+    }
+  ]
+}

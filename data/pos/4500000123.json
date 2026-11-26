@@ -1,0 +1,40 @@
+{
+  "po_number": "4500000123",
+  "supplier_id": "S02",
+  "po_date": "2027-02-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "2650",
+      "unit": "PCE",
+      "unit_price": "0.3360",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M017",
+      "description": "Unterlegscheibe M8 A2",
+      "quantity": "4200",
+      "unit": "PCE",
+      "unit_price": "0.0294",
+      "currency": "EUR",
+      "requested_date": "2027-03-31",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "1850",
+      "unit": "PCE",
+      "unit_price": "0.5775",
+      "currency": "EUR",
+      "requested_date": "2027-03-01",
+      "criticality": "B"
+    }
+  ]
+}

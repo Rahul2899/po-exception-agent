@@ -1,0 +1,25 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000024
+Date: Thu, 4 Mar 2027 08:31:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000024. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 01.03.2027 um 09:14 schrieb Sabine Gruber <orders@s05-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | AM-1003 | Sechskantmutter M8 A2 | 3.650 Stk | 0,0907 EUR je Stk | Liefertermin 2. April 2027
+> Pos. 2 | AM-1002 | Sechskantschraube M10 x 50 A2 | 650 Stk | 0,5948 EUR je Stk | Liefertermin 8. April 2027
+> Pos. 3 | AM-1006 | Zylinderschraube M6 x 20 A2 | 800 Stk | 0,2271 EUR je Stk | Liefertermin 29.04.2027
+> Pos. 4 | AM-1004 | Sechskantmutter M10 verzinkt | 50 Stk | 0,0624 EUR je Stk | Liefertermin 15.04.2027

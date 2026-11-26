@@ -1,0 +1,33 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Bestellung 4700000181 - Auftragsbestätigung
+Date: Wed, 31 Mar 2027 14:28:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Hartwig Verbindungstechnik GmbH zu Bestellung 4700000181 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Mehmet
+
+-------- Weitergeleitete Nachricht --------
+Von: Jens Hartwig <orders@s02-supplier.example>
+Gesendet: Mittwoch, 31. März 2027 14:28
+An: purchasing@buyer.example
+Betreff: Bestellung 4700000181 - Auftragsbestätigung
+
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000181. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1005 | UNTERLEGSCHEIBE M8 A2 | 2.300 St. | 0,0315 EUR je St. | Liefertermin 23.04.
+Pos. 2 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 850 St. | 0,1164 EUR je St. | Liefertermin 21.04.2027
+Pos. 3 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERZINKT | 4.350 St. | 0,294 EUR je St. | Liefertermin 10. Mai 2027
+Pos. 4 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 4.900 St. | 0,2163 EUR je St. | Liefertermin 19.05.2027
+Pos. 5 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 3.150 St. | 0,32 EUR je St. | Liefertermin 10. Mai 2027
+Pos. 6 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 2.100 St. | 0,5225 EUR je St. | Liefertermin 30.04.2027
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

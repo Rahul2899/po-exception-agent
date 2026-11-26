@@ -1,0 +1,84 @@
+{
+  "po_number": "4500000033",
+  "supplier_id": "S04",
+  "po_date": "2027-03-11",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "3550",
+      "unit": "KG",
+      "unit_price": "1.4790",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "1400",
+      "unit": "KG",
+      "unit_price": "9.8980",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "4550",
+      "unit": "KG",
+      "unit_price": "0.8075",
+      "currency": "EUR",
+      "requested_date": "2027-05-06",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "3150",
+      "unit": "KG",
+      "unit_price": "0.5890",
+      "currency": "EUR",
+      "requested_date": "2027-04-07",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "4900",
+      "unit": "KG",
+      "unit_price": "1.9190",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4850",
+      "unit": "KG",
+      "unit_price": "3.5020",
+      "currency": "EUR",
+      "requested_date": "2027-05-04",
+      "criticality": "B"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "33",
+      "unit": "TNE",
+      "unit_price": "578.2000",
+      "currency": "EUR",
+      "requested_date": "2027-04-01",
+      "criticality": "A"
+    }
+  ]
+}

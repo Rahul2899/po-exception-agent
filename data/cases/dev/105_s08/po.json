@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000105",
+  "supplier_id": "S08",
+  "po_date": "2027-03-23",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "6.3240",
+      "currency": "EUR",
+      "requested_date": "2027-04-13",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "200",
+      "unit": "PCE",
+      "unit_price": "9.8000",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "14.6450",
+      "currency": "EUR",
+      "requested_date": "2027-05-04",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "1050",
+      "unit": "PCE",
+      "unit_price": "0.0864",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "C"
+    }
+  ]
+}

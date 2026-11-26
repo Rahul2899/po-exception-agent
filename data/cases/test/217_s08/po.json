@@ -1,0 +1,18 @@
+{
+  "po_number": "4700000217",
+  "supplier_id": "S08",
+  "po_date": "2027-04-02",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "300",
+      "unit": "PCE",
+      "unit_price": "13.9200",
+      "currency": "EUR",
+      "requested_date": "2027-05-26",
+      "criticality": "C"
+    }
+  ]
+}

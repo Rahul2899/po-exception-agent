@@ -1,0 +1,17 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000398
+Date: Fri, 7 May 2027 10:56:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000398. Wir bestätigen Ihnen folgende Positionen:
+1) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 950 kg, 3,224 EUR je kg, Liefertermin 14.06.2027
+2) VK-1001 Stahlblech DC01 1,5 mm: 1.550 kg, 1,12 EUR je kg, Liefertermin 4. Juni 2027
+3) VK-1002 Stahlblech DC04 2,0 mm: 2.900 kg, 1,164 EUR je kg, Liefertermin 2. Juni 2027
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000082",
+  "supplier_id": "S03",
+  "po_date": "2027-02-23",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "3300",
+      "unit": "PCE",
+      "unit_price": "1.3230",
+      "currency": "EUR",
+      "requested_date": "2027-04-07",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "4700",
+      "unit": "PCE",
+      "unit_price": "15.2250",
+      "currency": "EUR",
+      "requested_date": "2027-03-16",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "po_number": "4700000177",
+  "supplier_id": "S04",
+  "po_date": "2027-03-26",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "3000",
+      "unit": "KG",
+      "unit_price": "9.5060",
+      "currency": "EUR",
+      "requested_date": "2027-04-23",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "4250",
+      "unit": "KG",
+      "unit_price": "0.6386",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "21",
+      "unit": "TNE",
+      "unit_price": "566.4000",
+      "currency": "EUR",
+      "requested_date": "2027-05-04",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4750",
+      "unit": "KG",
+      "unit_price": "3.2640",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "800",
+      "unit": "KG",
+      "unit_price": "0.8245",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "1200",
+      "unit": "KG",
+      "unit_price": "1.8050",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "A"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "4150",
+      "unit": "KG",
+      "unit_price": "1.3920",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    }
+  ]
+}

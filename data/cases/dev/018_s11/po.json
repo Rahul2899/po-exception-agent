@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000018",
+  "supplier_id": "S11",
+  "po_date": "2027-03-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "3650",
+      "unit": "PCE",
+      "unit_price": "0.1045",
+      "currency": "GBP",
+      "requested_date": "2027-04-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "850",
+      "unit": "PCE",
+      "unit_price": "1.9950",
+      "currency": "GBP",
+      "requested_date": "2027-04-09",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "3400",
+      "unit": "PCE",
+      "unit_price": "0.5775",
+      "currency": "GBP",
+      "requested_date": "2027-04-20",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "4500",
+      "unit": "PCE",
+      "unit_price": "0.2016",
+      "currency": "GBP",
+      "requested_date": "2027-03-30",
+      "criticality": "A"
+    }
+  ]
+}

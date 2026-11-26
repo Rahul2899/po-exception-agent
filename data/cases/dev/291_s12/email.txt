@@ -1,0 +1,24 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000291
+Date: Thu, 6 May 2027 17:44:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000291. We are pleased to confirm the following:
+Pos. 1: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 3,050 kg
+  Price: GBP 1.152 per kg
+  delivery: CW 25
+Pos. 2: TW-1002 - Stainless sheet 1.4301 2.0 mm
+  Quantity: 2,550 kg
+  Price: GBP 3.3165 per kg
+  delivery: 07/01/2027
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.

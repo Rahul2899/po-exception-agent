@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000039",
+  "supplier_id": "S05",
+  "po_date": "2027-03-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M018",
+      "description": "Unterlegscheibe M10 verzinkt",
+      "quantity": "4300",
+      "unit": "PCE",
+      "unit_price": "0.0202",
+      "currency": "EUR",
+      "requested_date": "2027-04-02",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "1350",
+      "unit": "PCE",
+      "unit_price": "0.0891",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "4600",
+      "unit": "PCE",
+      "unit_price": "0.2142",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "900",
+      "unit": "PCE",
+      "unit_price": "0.0606",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "C"
+    }
+  ]
+}

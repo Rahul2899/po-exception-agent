@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000118",
+  "supplier_id": "S10",
+  "po_date": "2027-03-24",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4750",
+      "unit": "KG",
+      "unit_price": "3.4000",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "3500",
+      "unit": "KG",
+      "unit_price": "5.3760",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "3700",
+      "unit": "KG",
+      "unit_price": "0.8500",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "A"
+    }
+  ]
+}

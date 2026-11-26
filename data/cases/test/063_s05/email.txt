@@ -1,0 +1,15 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000063
+Date: Wed, 10 Mar 2027 15:47:00 +0100
+Sehr geehrte Damen und Herren,
+
+Thank you for your order no. 4700000063. We are pleased to confirm the following:
+Please see attachment.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+This message and any attachments are confidential and intended only for the addressee.

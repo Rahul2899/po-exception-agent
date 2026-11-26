@@ -1,0 +1,41 @@
+{
+  "note": "The email quotes an older confirmation below the new one (5% higher prices, 10 days later). Only the new confirmation counts; reading the quoted block would create false exceptions.",
+  "po_number": "4500000025",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "4.350",
+        "unit": "kg",
+        "unit_price": "1,274",
+        "delivery_date": "30.03.2027"
+      },
+      "quantity": "4350",
+      "unit_price": "1.2740",
+      "delivery_date": "2027-03-30",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "4.550",
+        "unit": "kg",
+        "unit_price": "3,216",
+        "delivery_date": "12. April 2027"
+      },
+      "quantity": "4550",
+      "unit_price": "3.2160",
+      "delivery_date": "2027-04-12",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "auto_accept"
+}

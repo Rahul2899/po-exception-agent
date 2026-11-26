@@ -1,0 +1,19 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000082 - Auftragsbestätigung
+Date: Thu, 18 Mar 2027 10:09:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000082. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 500 kg | 1,274 EUR je kg | Liefertermin 26.04.2027
+Pos. 2 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4.400 kg | 3,484 EUR je kg
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+Hafenallee 31, 28217 Bremen
+Tel. +49 421 5550 120
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

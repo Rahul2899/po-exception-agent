@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000112",
+  "supplier_id": "S08",
+  "po_date": "2027-02-10",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "2300",
+      "unit": "PCE",
+      "unit_price": "10.9250",
+      "currency": "EUR",
+      "requested_date": "2027-03-03",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "3200",
+      "unit": "PCE",
+      "unit_price": "15.0800",
+      "currency": "EUR",
+      "requested_date": "2027-05-13",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000128",
+  "supplier_id": "S12",
+  "po_date": "2027-03-26",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M010",
+      "description": "Kaltband DC01 0,5 mm",
+      "quantity": "28",
+      "unit": "TNE",
+      "unit_price": "874.0000",
+      "currency": "GBP",
+      "requested_date": "2027-04-21",
+      "criticality": "C"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000075 - confirmation
+Date: Thu, 11 Mar 2027 08:32:00 +0100
+Hello,
+
+Thank you for your order no. 4700000075. We are pleased to confirm the following:
+Pos. 1 | ZP-1002 | EUR pallet EPAL | 4,900 pc | EUR 11.27 per pc | delivery 9 April 2027
+Pos. 2 | ZP-1007 | Edge protector 50x50x1000 | 2,400 pc | EUR 0.42 per pc | delivery 22.04.2027
+Pos. 3 | ZP-1005 | Bubble wrap 1.2 m | 700 pc | EUR 14.355 per pc | delivery 15.04.2027
+Pos. 4 | ZP-1003 | Strretch film 500 mm 23 micron | 750 pc | EUR 6.076 per pc | delivery 21.04.2027
+Pos. 5 | ZP-1001 | Carton 600x400x300 mm | 150 pc | EUR 1.3095 per pc | delivery 3 May 2027
+Pos. 6 | ZP-1004 | PP strapping 12 mm | 1,650 pc | EUR 10.29 per pc | delivery 19 April 2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 1013 Amsterdam, company no. 70465

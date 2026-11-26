@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000176
+Date: Fri, 9 Apr 2027 12:25:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000176. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1007 | Blechschraube 4,8 x 25 A2 | 850 Stk | 7,07 EUR je 100 Stk | Liefertermin 4. Mai 2027
+Pos. 2 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 1200 Stk | 11,33 EUR je 100 Stk | Liefertermin KW 20
+Pos. 3 | AM-1006 | Zylinderschraube M6 x 20 A2 | 3300 Stk | 21,00 EUR je 100 Stk | Liefertermin 5. Mai 2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

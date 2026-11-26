@@ -1,0 +1,17 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000250
+Date: Mon, 12 Apr 2027 12:07:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000250. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1001 | Weizenmehl Type 550 | 1.200 kg | 0,6448 EUR je kg | Liefertermin 13.05.2027
+Pos. 2 | KZ-1006 | Haselnusskerne ganz | 600 kg | 9,996 EUR je kg | Liefertermin 17. Mai 2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 62033

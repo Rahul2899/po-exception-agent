@@ -1,0 +1,31 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000266
+Date: Thu, 15 Apr 2027 15:26:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000266. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1004 | Sechskantmutter M10 verzinkt | 3.550 Stk | 0,0618 EUR je Stk | Liefertermin 6. Mai 2027
+Pos. 2 | AM-1006 | Zylinderschraube M6 x 20 A2 | 400 Stk | 0,1995 EUR je Stk | Liefertermin 4. Juni 2027
+Pos. 3 | AM-1002 | Sechskantschraube M10 x 50 A2 | 3.250 Stk | 0,561 EUR je Stk | Liefertermin 31.05.2027
+Pos. 4 | AM-1005 | Unterlegscheibe M10 verzinkt | 4.050 Stk | 0,0204 EUR je Stk | Liefertermin 31.05.2027
+Pos. 5 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 2.800 Stk | 0,1067 EUR je Stk | Liefertermin 4. Juni 2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 6020 Innsbruck, Amtsgericht 6020 Innsbruck, HRB 19369
+
+Am 12.04.2027 um 09:14 schrieb Sabine Gruber <orders@s05-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | AM-1004 | Sechskantmutter M10 verzinkt | 3.550 Stk | 0,0649 EUR je Stk | Liefertermin 18.05.2027
+> Pos. 2 | AM-1006 | Zylinderschraube M6 x 20 A2 | 400 Stk | 0,2095 EUR je Stk | Liefertermin 16. Juni 2027
+> Pos. 3 | AM-1002 | Sechskantschraube M10 x 50 A2 | 3.250 Stk | 0,589 EUR je Stk | Liefertermin 10. Juni 2027
+> Pos. 4 | AM-1005 | Unterlegscheibe M10 verzinkt | 4.050 Stk | 0,0214 EUR je Stk | Liefertermin 10. Juni 2027
+> Pos. 5 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 2.800 Stk | 0,112 EUR je Stk | Liefertermin 16. Juni 2027

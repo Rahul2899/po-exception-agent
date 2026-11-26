@@ -1,0 +1,35 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4600000163
+Date: Wed, 7 Apr 2027 10:44:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000163. We are pleased to confirm the following:
+1) BF-1006 Skimmed milk powder: 5,000 kg, EUR 3.366 per kg, delivery 12 May 2027
+2) BF-1005 Cocoa powder 20-22 %: 1,100 kg, EUR 5.376 per kg, delivery 25 May 2027
+3) BF-1002 Rapeseed oil refined: 4,350 kg, EUR 1.508 per kg, delivery 28.04.2027
+4) BF-1003 Table salt: 1,350 kg, EUR 0.285 per kg, delivery 31.05.2027
+The detailed confirmation is attached.
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+ul. Portowa 7, 80-001 Gdansk
+Tel. +48 58 555 03 41
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 80-001 Gdansk, company no. 21350
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Monday, April 5, 2027 02:00 PM
+To: Baltica Foods Sp. z o.o. <orders@s10-supplier.example>
+Subject: Purchase order 4600000163
+
+Dear Sir or Madam,
+
+please find our order 4600000163 below, kindly send your order confirmation.
+1) BF-1006 Skimmed milk powder: 5,000 kg, EUR 3.366 per kg, delivery 12 May 2027
+2) BF-1005 Cocoa powder 20-22 %: 1,100 kg, EUR 5.376 per kg, delivery 25.05.2027
+3) BF-1002 Rapeseed oil refined: 4,350 kg, EUR 1.508 per kg, delivery 28 April 2027
+4) BF-1003 Table salt: 1,350 kg, EUR 0.285 per kg, delivery 31.05.2027

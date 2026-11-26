@@ -1,0 +1,129 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000072",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "800",
+        "unit_price": "9.996",
+        "delivery_date": "19.04.2027"
+      },
+      "quantity": "800",
+      "unit_price": "9.9960",
+      "delivery_date": "2027-04-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "4,750",
+        "unit_price": "0.0864",
+        "delivery_date": "6 April 2027"
+      },
+      "quantity": "4750",
+      "unit_price": "0.0864",
+      "delivery_date": "2027-04-06",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,300",
+        "unit_price": "12.075",
+        "delivery_date": "6 April 2027"
+      },
+      "quantity": "2300",
+      "unit_price": "12.0750",
+      "delivery_date": "2027-04-06",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "pc",
+        "quantity": "4,500",
+        "unit_price": "0.4032",
+        "delivery_date": "26.04.2027"
+      },
+      "quantity": "4500",
+      "unit_price": "0.4032",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,000",
+        "unit_price": "15.225",
+        "delivery_date": "6 April 2027"
+      },
+      "quantity": "2000",
+      "unit_price": "15.2250",
+      "delivery_date": "2027-04-06",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 6,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,400",
+        "unit_price": "5.952",
+        "delivery_date": "26 April 2027"
+      },
+      "quantity": "1400",
+      "unit_price": "5.9520",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": true,
+  "supplier_id": "S08",
+  "received_on": "2027-03-11",
+  "title": null,
+  "tags": [
+    "en",
+    "email",
+    "match"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

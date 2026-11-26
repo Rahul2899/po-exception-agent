@@ -1,0 +1,18 @@
+{
+  "po_number": "4500000081",
+  "supplier_id": "S07",
+  "po_date": "2027-03-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M008",
+      "description": "Aluminiumblech EN AW-5754 2,0 mm",
+      "quantity": "2050",
+      "unit": "KG",
+      "unit_price": "3.1000",
+      "currency": "EUR",
+      "requested_date": "2027-03-24",
+      "criticality": "B"
+    }
+  ]
+}

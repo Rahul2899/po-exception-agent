@@ -1,0 +1,24 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4600000152 - confirmation
+Date: Mon, 5 Apr 2027 09:19:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000152. We are pleased to confirm the following:
+Pos. 1 | AP-1008 | THREADED ROD M8X1000 8.8 | 700 pc | GBP 186.20 per 100 pc | delivery 05/17/2027
+Pos. 2 | AP-1003 | HEX NUT M8 A2 | 4,300 pc | GBP 9.00 per 100 pc | delivery May 10, 2027
+Pos. 3 | AP-1007 | SELF-TAPPING SCREW 4.8X25 A2 | 4,000 pc | GBP 6.65 per 100 pc | delivery May 5, 2027
+Pos. 4 | AP-1002 | HEX BOLT M10X50 A2 | 500 pc | GBP 52.80 per 100 pc | delivery May 3, 2027
+Pos. 5 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 4,250 pc | GBP 11.55 per 100 pc | delivery May 12, 2027
+Pos. 6 | AP-1005 | WASHER M10 ZINC-PLATED | 4,250 pc | GBP 1.98 per 100 pc | delivery May 4, 2027
+Pos. 7 | AP-1004 | HEX NUT M10 ZINC-PLATED | 300 pc | GBP 5.82 per 100 pc | delivery 05/24/2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+Unit 5, Ashford Trade Park, Ashford TN24 8QX
+Tel. +44 1233 555 019
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: Ashford TN24 8QX, company no. 64331

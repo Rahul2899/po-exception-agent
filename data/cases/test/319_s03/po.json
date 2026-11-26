@@ -1,0 +1,95 @@
+{
+  "po_number": "4700000307",
+  "supplier_id": "S03",
+  "po_date": "2027-04-21",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "3150",
+      "unit": "PCE",
+      "unit_price": "0.5760",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "3150",
+      "unit": "PCE",
+      "unit_price": "1.2825",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "3950",
+      "unit": "PCE",
+      "unit_price": "0.4410",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "3150",
+      "unit": "PCE",
+      "unit_price": "9.7020",
+      "currency": "EUR",
+      "requested_date": "2027-05-27",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "3350",
+      "unit": "PCE",
+      "unit_price": "14.2100",
+      "currency": "EUR",
+      "requested_date": "2027-06-03",
+      "criticality": "C"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "4800",
+      "unit": "PCE",
+      "unit_price": "11.9600",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "A"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "4950",
+      "unit": "PCE",
+      "unit_price": "0.8330",
+      "currency": "EUR",
+      "requested_date": "2027-05-27",
+      "criticality": "B"
+    },
+    {
+      "line_no": 8,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "2900",
+      "unit": "PCE",
+      "unit_price": "0.0873",
+      "currency": "EUR",
+      "requested_date": "2027-05-19",
+      "criticality": "C"
+    }
+  ]
+}

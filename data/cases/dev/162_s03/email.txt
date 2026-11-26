@@ -1,0 +1,47 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000162
+Date: Wed, 7 Apr 2027 12:06:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000162. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10: SV-1001 - Karton 400x300x200 mm
+  Menge: 3950 Stück
+  Preis: 0,8585 EUR je Stück
+  Liefertermin: KW 17
+Pos. 20: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 850 Stück
+  Preis: 14,21 EUR je Stück
+  Liefertermin: 10. Mai 2027
+Pos. 30: SV-1007 - Versandbeutel 250x350
+  Menge: 2150 Stück
+  Preis: 0,0936 EUR je Stück
+  Liefertermin: 31.05.2027
+Pos. 40: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 1750 Stück
+  Preis: 9,408 EUR je Stück
+  Liefertermin: 28.04.2027
+Pos. 50: SV-1003 - Europalette EPAL
+  Menge: 3050 Stück
+  Preis: 11,96 EUR je Stück
+  Liefertermin: 25.05.2027
+Pos. 60: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 3300 Stück
+  Preis: 0,582 EUR je Stück
+  Liefertermin: 21. Mai 2027
+Pos. 70: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 4250 Stück
+  Preis: 0,4284 EUR je Stück
+  Liefertermin: 19.05.2027
+Pos. 80: SV-1002 - Karton 600x400x300 mm
+  Menge: 4750 Stück
+  Preis: 1,35 EUR je Stück
+  Liefertermin: 20.05.2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 33698

@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000118",
+  "supplier_id": "S09",
+  "po_date": "2027-03-24",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M008",
+      "description": "Aluminiumblech EN AW-5754 2,0 mm",
+      "quantity": "3150",
+      "unit": "KG",
+      "unit_price": "3.1930",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "13",
+      "unit": "TNE",
+      "unit_price": "795.6000",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "B"
+    }
+  ]
+}

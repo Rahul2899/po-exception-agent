@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000286",
+  "supplier_id": "S10",
+  "po_date": "2027-04-15",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1850",
+      "unit": "KG",
+      "unit_price": "1.4210",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "1350",
+      "unit": "KG",
+      "unit_price": "0.8755",
+      "currency": "EUR",
+      "requested_date": "2027-05-11",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "3650",
+      "unit": "KG",
+      "unit_price": "5.3760",
+      "currency": "EUR",
+      "requested_date": "2027-06-09",
+      "criticality": "B"
+    }
+  ]
+}

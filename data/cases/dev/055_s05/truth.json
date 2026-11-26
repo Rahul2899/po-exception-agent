@@ -1,0 +1,166 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4609000054",
+  "po_found": false,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.800",
+        "unit_price": "199,50",
+        "delivery_date": "KW 14"
+      },
+      "quantity": "3800",
+      "unit_price": "1.9950",
+      "delivery_date": "2027-04-05",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "300",
+        "unit_price": "7,07",
+        "delivery_date": "26.04.2027"
+      },
+      "quantity": "300",
+      "unit_price": "0.0707",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.500",
+        "unit_price": "11,44",
+        "delivery_date": "2. April 2027"
+      },
+      "quantity": "3500",
+      "unit_price": "0.1144",
+      "delivery_date": "2027-04-02",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "2.600",
+        "unit_price": "8,91",
+        "delivery_date": "5. April 2027"
+      },
+      "quantity": "2600",
+      "unit_price": "0.0891",
+      "delivery_date": "2027-04-05",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "50",
+        "unit_price": "52,25",
+        "delivery_date": "12. April 2027"
+      },
+      "quantity": "50",
+      "unit_price": "0.5225",
+      "delivery_date": "2027-04-12",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 6,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.050",
+        "unit_price": "5,95",
+        "delivery_date": "2. April 2027"
+      },
+      "quantity": "3050",
+      "unit_price": "0.0595",
+      "delivery_date": "2027-04-02",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 7,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.250",
+        "unit_price": "2,06",
+        "delivery_date": "23.04.2027"
+      },
+      "quantity": "3250",
+      "unit_price": "0.0206",
+      "delivery_date": "2027-04-23",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 8,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.950",
+        "unit_price": "20,37",
+        "delivery_date": "5. April 2027",
+        "description": "Sechskantschraube M8x40 A2"
+      },
+      "quantity": "3950",
+      "unit_price": "0.2037",
+      "delivery_date": "2027-04-05",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S05",
+  "received_on": "2027-03-12",
+  "title": null,
+  "tags": [
+    "de",
+    "email",
+    "unmatched_line"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

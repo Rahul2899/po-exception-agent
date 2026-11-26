@@ -1,0 +1,31 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4700000383
+Date: Wed, 5 May 2027 17:01:00 +0100
+Hi all,
+
+the confirmation from Ashford & Pell Fixings Ltd for PO 4700000383 just arrived, please check.
+
+Regards
+Lena
+
+---------- Forwarded message ----------
+From: Oliver Pell <orders@s11-supplier.example>
+Sent: Wednesday, May 5, 2027 05:01 PM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000383
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000383. We are pleased to confirm the following:
+Pos. 1 | AP-1007 | SELF-TAPPING SCREW 4.8X25 A2 | 850 pc | GBP 6.79 per 100 pc | delivery June 9, 2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+Unit 5, Ashford Trade Park, Ashford TN24 8QX
+Tel. +44 1233 555 019
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: Ashford TN24 8QX, company no. 68707

@@ -1,0 +1,30 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000227
+Date: Wed, 21 Apr 2027 15:02:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000227. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10 | KZ-1005 | Kakaopulver 20-22 % | 1.400 kg | 5,432 EUR je kg | Liefertermin 19.05.2027
+Pos. 20 | KZ-1007 | Magermilchpulver | 800 kg | 3,6082 EUR je kg | Liefertermin 14.05.2027
+Pos. 30 | KZ-1008 | Weizenmehl Type 550 lose | 22 t | 566,40 EUR je t | Liefertermin 17.05.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 16461
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Donnerstag, 15. April 2027 14:00
+An: Kellerbauer Zutaten GmbH <orders@s04-supplier.example>
+Betreff: Bestellung 4600000227
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4600000227 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | KZ-1008 | Weizenmehl Type 550 lose | 22 t | 566,40 EUR je t | Liefertermin 17.05.2027
+Pos. 2 | KZ-1007 | Magermilchpulver | 800 kg | 3,332 EUR je kg | Liefertermin 14.05.2027
+Pos. 3 | KZ-1005 | Kakaopulver 20-22 % | 1.400 kg | 5,432 EUR je kg | Liefertermin 19.05.2027

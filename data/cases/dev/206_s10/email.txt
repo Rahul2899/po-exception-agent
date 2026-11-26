@@ -1,0 +1,18 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4600000206 - confirmation
+Date: Fri, 16 Apr 2027 15:18:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000206. We are pleased to confirm the following:
+1) BF-1005 Cocoa powder 20-22 %: 4950 kg, EUR 5.376 per kg, delivery 27.05.2027
+2) BF-1007 Wheat flour type 550 bulk: 9 t, EUR 590.00 per t, delivery 7 June 2027
+3) BF-1003 Table salt: 4200 kg, EUR 0.30 per kg, delivery 12 May 2027
+4) BF-1006 Skimmed milk powder: 2200 kg, EUR 3.57 per kg, delivery 11 May 2027
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.

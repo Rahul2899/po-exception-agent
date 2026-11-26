@@ -1,0 +1,20 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000208 - Auftragsbestätigung
+Date: Fri, 16 Apr 2027 09:25:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000208. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10 | AM-1003 | Sechskantmutter M8 A2 | 4.300 Stk | 9,18 EUR je 100 Stk | Liefertermin 25.05.2027
+Pos. 20 | AM-1006 | Zylinderschraube M6 x 20 A2 | 3.650 Stk | 20,37 EUR je 100 Stk | Liefertermin 28.05.2027
+Pos. 30 | AM-1005 | Unterlegscheibe M10 verzinkt | 3.200 Stk | 2,04 EUR je 100 Stk | Liefertermin 17.05.2027
+Pos. 40 | AM-1002 | Sechskantschraube M10 x 50 A2 | 4.350 Stk | 53,67 EUR je 100 Stk | Liefertermin 8. Juni 2027
+Pos. 50 | AM-1008 | Gewindestange M8 x 1000 8.8 | 3.950 Stk | 197,60 EUR je 100 Stk | Liefertermin 19.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

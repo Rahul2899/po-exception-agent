@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000227",
+  "supplier_id": "S04",
+  "po_date": "2027-04-15",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "22",
+      "unit": "TNE",
+      "unit_price": "566.4000",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "800",
+      "unit": "KG",
+      "unit_price": "3.3320",
+      "currency": "EUR",
+      "requested_date": "2027-05-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "1400",
+      "unit": "KG",
+      "unit_price": "5.4320",
+      "currency": "EUR",
+      "requested_date": "2027-05-19",
+      "criticality": "B"
+    }
+  ]
+}

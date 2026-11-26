@@ -1,0 +1,19 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000140
+Date: Thu, 1 Apr 2027 09:02:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000140. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 2.400 Stk | 0,1133 EUR je Stk | Liefertermin 7. Mai 2027
+Pos. 2 | AM-1007 | Blechschraube 4,8 x 25 A2 | 4.250 Stk | 0,0693 EUR je Stk | Liefertermin 20.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

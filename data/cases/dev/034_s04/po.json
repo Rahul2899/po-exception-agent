@@ -1,0 +1,51 @@
+{
+  "po_number": "4600000034",
+  "supplier_id": "S04",
+  "po_date": "2027-03-04",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "1350",
+      "unit": "KG",
+      "unit_price": "1.8430",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1100",
+      "unit": "KG",
+      "unit_price": "1.5225",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4400",
+      "unit": "KG",
+      "unit_price": "3.4000",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "1150",
+      "unit": "KG",
+      "unit_price": "0.6138",
+      "currency": "EUR",
+      "requested_date": "2027-04-01",
+      "criticality": "A"
+    }
+  ]
+}

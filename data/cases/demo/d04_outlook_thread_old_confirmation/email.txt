@@ -1,0 +1,36 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4500000025 - Auftragsbestätigung
+Date: Wed, 10 Mar 2027 16:39:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000025. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 4350 kg | 1,274 EUR je kg | Liefertermin 1. April 2027
+Pos. 2 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4550 kg | 3,216 EUR je kg | Liefertermin 12. April 2027
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+Hafenallee 31, 28217 Bremen
+Tel. +49 421 5550 120
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 28217 Bremen, Amtsgericht 28217 Bremen, HRB 95390
+
+Am 07.03.2027 um 09:14 schrieb Petra Lindner <orders@s01-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 4350 kg | 1,3377 EUR je kg | Liefertermin 13.04.2027
+> Pos. 2 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4550 kg | 3,3768 EUR je kg | Liefertermin 22.04.2027
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Dienstag, 9. März 2027 14:00
+An: Veltmann Stahlhandel GmbH <orders@s01-supplier.example>
+Betreff: Bestellung 4500000025
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4500000025 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 4350 kg | 1,274 EUR je kg | Liefertermin 30.03.2027
+Pos. 2 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4550 kg | 3,216 EUR je kg | Liefertermin 12. April 2027

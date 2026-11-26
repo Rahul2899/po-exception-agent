@@ -1,0 +1,73 @@
+{
+  "po_number": "4600000065",
+  "supplier_id": "S02",
+  "po_date": "2027-03-09",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "0.2100",
+      "currency": "EUR",
+      "requested_date": "2027-04-02",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "3550",
+      "unit": "PCE",
+      "unit_price": "0.5225",
+      "currency": "EUR",
+      "requested_date": "2027-04-02",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "1700",
+      "unit": "PCE",
+      "unit_price": "1.9570",
+      "currency": "EUR",
+      "requested_date": "2027-04-29",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M020",
+      "description": "Senkschraube M5x16 A2",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "0.1152",
+      "currency": "EUR",
+      "requested_date": "2027-04-08",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M017",
+      "description": "Unterlegscheibe M8 A2",
+      "quantity": "2050",
+      "unit": "PCE",
+      "unit_price": "0.0285",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "C"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "4350",
+      "unit": "PCE",
+      "unit_price": "0.3168",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "A"
+    }
+  ]
+}

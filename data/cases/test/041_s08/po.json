@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000041",
+  "supplier_id": "S08",
+  "po_date": "2027-03-04",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "1550",
+      "unit": "PCE",
+      "unit_price": "6.5100",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "600",
+      "unit": "PCE",
+      "unit_price": "0.0909",
+      "currency": "EUR",
+      "requested_date": "2027-04-01",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "2550",
+      "unit": "PCE",
+      "unit_price": "1.3770",
+      "currency": "EUR",
+      "requested_date": "2027-03-29",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "3150",
+      "unit": "PCE",
+      "unit_price": "0.4242",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "C"
+    }
+  ]
+}

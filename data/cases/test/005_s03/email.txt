@@ -1,0 +1,29 @@
+From: tobias.wendt@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Auftragsbestätigung zu Ihrer Bestellung 4700000005
+Date: Mon, 1 Mar 2027 15:49:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Sonnreuther Verpackungen KG zu Bestellung 4700000005 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Tobias
+
+-------- Weitergeleitete Nachricht --------
+Von: Monika Sonnreuther <orders@s03-supplier.example>
+Gesendet: Montag, 1. März 2027 15:49
+An: purchasing@buyer.example
+Betreff: Auftragsbestätigung zu Ihrer Bestellung 4700000005
+
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000005. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 52992

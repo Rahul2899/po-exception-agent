@@ -1,0 +1,20 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000259
+Date: Wed, 28 Apr 2027 08:27:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000259. We are pleased to confirm the following:
+Pos. 1: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 35 t
+  Price: GBP 748.80 per t
+  delivery: 06/14/2027
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.

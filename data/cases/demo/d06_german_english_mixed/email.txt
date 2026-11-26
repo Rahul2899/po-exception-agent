@@ -1,0 +1,15 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4500000081
+Date: Mon, 8 Mar 2027 08:54:00 +0100
+Sehr geehrte Damen und Herren,
+
+Thank you for your order no. 4500000081. We are pleased to confirm the following:
+1) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 2.050 kg, EUR 3,10 per kg, delivery 25.03.2027
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

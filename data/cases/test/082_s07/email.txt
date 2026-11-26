@@ -1,0 +1,20 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000082
+Date: Mon, 15 Mar 2027 12:58:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000082. Wir bestätigen Ihnen folgende Positionen:
+1) VK-1004 Aluminiumblech EN AW-5754 2,0 mm: 1.400 kg, 3,131 EUR je kg, Liefertermin 19.04.2027
+2) VK-1003 Verzinktes Blech DX51 0,8 mm: 3.650 kg, 1,352 EUR je kg, Liefertermin 5. April 2027
+3) VK-1001 Stahlblech DC01 1,5 mm: 3.100 kg, 1,064 EUR je kg, Liefertermin 2. April 2027
+4) VK-1002 Stahlblech DC04 2,0 mm: 3.250 kg, 1,14 EUR je kg
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+Havenstraat 40, 3011 Rotterdam
+Tel. +31 10 5550 123
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

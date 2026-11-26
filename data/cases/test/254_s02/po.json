@@ -1,0 +1,73 @@
+{
+  "po_number": "4700000254",
+  "supplier_id": "S02",
+  "po_date": "2027-04-12",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "4800",
+      "unit": "PCE",
+      "unit_price": "0.5665",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "2850",
+      "unit": "PCE",
+      "unit_price": "0.3072",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "850",
+      "unit": "PCE",
+      "unit_price": "1.9760",
+      "currency": "EUR",
+      "requested_date": "2027-05-26",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M014",
+      "description": "Sechskantschraube M12x60 8.8 verzinkt",
+      "quantity": "1050",
+      "unit": "PCE",
+      "unit_price": "0.2884",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "1100",
+      "unit": "PCE",
+      "unit_price": "0.2205",
+      "currency": "EUR",
+      "requested_date": "2027-05-28",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M017",
+      "description": "Unterlegscheibe M8 A2",
+      "quantity": "550",
+      "unit": "PCE",
+      "unit_price": "0.0300",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "C"
+    }
+  ]
+}

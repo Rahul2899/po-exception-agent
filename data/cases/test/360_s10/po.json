@@ -1,0 +1,84 @@
+{
+  "po_number": "4700000360",
+  "supplier_id": "S10",
+  "po_date": "2027-04-27",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "4900",
+      "unit": "KG",
+      "unit_price": "0.8160",
+      "currency": "EUR",
+      "requested_date": "2027-05-21",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "31",
+      "unit": "TNE",
+      "unit_price": "566.4000",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "3150",
+      "unit": "KG",
+      "unit_price": "1.9760",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "4200",
+      "unit": "KG",
+      "unit_price": "1.4065",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "450",
+      "unit": "KG",
+      "unit_price": "3.4000",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "1700",
+      "unit": "KG",
+      "unit_price": "0.2880",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "C"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "500",
+      "unit": "KG",
+      "unit_price": "5.4320",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    }
+  ]
+}

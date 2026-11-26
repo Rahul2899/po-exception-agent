@@ -1,0 +1,27 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000101 - Auftragsbestätigung
+Date: Tue, 16 Mar 2027 10:31:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000101. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 3.550 kg | 1,3842 EUR je kg | Liefertermin 26. April 2027
+Pos. 20 | DW-1001 | STAHLBLECH DC01 1,5 MM | 4.300 kg | 1,1312 EUR je kg | Liefertermin 12. April 2027
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Donnerstag, 11. März 2027 14:00
+An: Donauwerk Handels GmbH <orders@s06-supplier.example>
+Betreff: Bestellung 4700000101
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4700000101 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 3.550 kg | 1,28 EUR je kg | Liefertermin 26. April 2027
+Pos. 2 | DW-1001 | STAHLBLECH DC01 1,5 MM | 4.300 kg | 1,1312 EUR je kg | Liefertermin 12. April 2027

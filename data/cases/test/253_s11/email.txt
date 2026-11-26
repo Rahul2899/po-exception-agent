@@ -1,0 +1,22 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000253
+Date: Tue, 13 Apr 2027 15:32:00 +0100
+Hello,
+
+Thank you for your order no. 4700000253. We are pleased to confirm the following:
+Pos. 1 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 3,200 pc | GBP 0.1089 per pc | delivery 05/18
+Pos. 2 | AP-1006 | SOCKET HEAD SCREW M6X20 A2 | 3,150 pc | GBP 0.2121 per pc | delivery 05/17/2027
+Pos. 3 | AP-1007 | SELF-TAPPING SCREW 4.8X25 A2 | 2,000 pc | GBP 0.0714 per pc | delivery May 3, 2027
+Pos. 4 | AP-1004 | HEX NUT M10 ZINC-PLATED | 4,200 pc | GBP 0.0588 per pc | delivery May 31, 2027
+Pos. 5 | AP-1003 | HEX NUT M8 A2 | 900 pc | GBP 0.0864 per pc | delivery 05/31/2027
+Pos. 6 | AP-1008 | THREADED ROD M8X1000 8.8 | 1,600 pc | GBP 1.881 per pc | delivery May 10, 2027
+Pos. 7 | AP-1002 | HEX BOLT M10X50 A2 | 2,300 pc | GBP 0.5225 per pc | delivery June 1, 2027
+The detailed confirmation is attached.
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.

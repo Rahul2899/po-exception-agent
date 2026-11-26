@@ -1,0 +1,16 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation (resent) - 4600000288
+Date: Fri, 7 May 2027 15:00:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000288. We are pleased to confirm the following:
+We are sending the confirmation once more to be safe.
+Please see attachment.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

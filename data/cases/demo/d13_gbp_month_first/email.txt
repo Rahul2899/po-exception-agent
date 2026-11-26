@@ -1,0 +1,19 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4500000138
+Date: Wed, 28 Apr 2027 14:09:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4500000138. We are pleased to confirm the following:
+Pos. 1: TW-1004 - Cold-rolled strip DC01 0.5 mm
+  Quantity: 17 t
+  Price: GBP 956.80 per t
+  delivery: 06/01/2027
+The detailed confirmation is attached.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.

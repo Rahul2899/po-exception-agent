@@ -1,0 +1,29 @@
+{
+  "po_number": "4600000256",
+  "supplier_id": "S04",
+  "po_date": "2027-04-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "1550",
+      "unit": "KG",
+      "unit_price": "0.8670",
+      "currency": "EUR",
+      "requested_date": "2027-06-03",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "1450",
+      "unit": "KG",
+      "unit_price": "5.8240",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "B"
+    }
+  ]
+}

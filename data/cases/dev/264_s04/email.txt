@@ -1,0 +1,19 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000264 - Auftragsbestätigung
+Date: Thu, 29 Apr 2027 15:03:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000264. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1002 | Zucker fein | 1.750 kg | 0,85 EUR je kg | Liefertermin 24.05.2027
+Pos. 2 | KZ-1008 | Weizenmehl Type 550 lose | 11 t | 584,10 EUR je t | Liefertermin 26. Mai 2027
+Pos. 3 | KZ-1006 | Haselnusskerne ganz | 2.450 kg | 9,80 EUR je kg | Liefertermin 9. Juni 2027
+Pos. 4 | KZ-1004 | Backhefe frisch | 4.250 kg | 1,843 EUR je kg | Liefertermin 17.06.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

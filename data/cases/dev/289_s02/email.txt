@@ -1,0 +1,23 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000289
+Date: Thu, 6 May 2027 11:01:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000289. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1005 | UNTERLEGSCHEIBE M8 A2 | 1.300 St. | 2,97 EUR je 100 St. | Liefertermin KW 26
+Pos. 2 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERZINKT | 1.500 St. | 27,44 EUR je 100 St. | Liefertermin KW 26
+Pos. 3 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 1.750 St. | 5,82 EUR je 100 St. | Liefertermin 28.06.2027
+Pos. 4 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 4.800 St. | 21,63 EUR je 100 St. | Liefertermin 2. Juni 2027
+Pos. 5 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 1.350 St. | 12,24 EUR je 100 St. | Liefertermin KW 22
+Pos. 6 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 2.700 St. | 56,65 EUR je 100 St. | Liefertermin 11. Juni 2027
+Pos. 7 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 500 St. | 182,40 EUR je 100 St. | Liefertermin 1. Juni 2027
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

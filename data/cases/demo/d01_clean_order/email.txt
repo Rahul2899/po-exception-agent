@@ -1,0 +1,16 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500000014
+Date: Thu, 11 Feb 2027 14:01:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4500000014. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1001 | Stahlblech DC01 1,0 mm | 1.550 kg | 1,104 EUR je kg | Liefertermin 3. März 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

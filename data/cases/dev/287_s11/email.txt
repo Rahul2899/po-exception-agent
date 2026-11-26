@@ -1,0 +1,33 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4600000287
+Date: Wed, 5 May 2027 16:00:00 +0100
+Hi all,
+
+the confirmation from Ashford & Pell Fixings Ltd for PO 4600000287 just arrived, please check.
+
+Regards
+Lena
+
+---------- Forwarded message ----------
+From: Oliver Pell <orders@s11-supplier.example>
+Sent: Wednesday, May 5, 2027 04:00 PM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000287
+
+Hello,
+
+Thank you for your order no. 4600000287. We are pleased to confirm the following:
+Pos. 1 | AP-1006 | SOCKET HEAD SCREW M6X20 A2 | 4,200 pc | GBP 21.42 per 100 pc | delivery June 4, 2027
+Pos. 2 | AP-1005 | WASHER M10 ZINC-PLATED | 1,550 pc | GBP 1.98 per 100 pc | delivery 06/14/2027
+Pos. 3 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 700 pc | GBP 11.22 per 100 pc | delivery 06/24/2027
+The detailed confirmation is attached.
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+Unit 5, Ashford Trade Park, Ashford TN24 8QX
+Tel. +44 1233 555 019
+--
+This message and any attachments are confidential and intended only for the addressee.

@@ -1,0 +1,32 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Auftragsbestätigung zu Ihrer Bestellung 4600000254
+Date: Wed, 28 Apr 2027 10:58:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Hartwig Verbindungstechnik GmbH zu Bestellung 4600000254 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Mehmet
+
+-------- Weitergeleitete Nachricht --------
+Von: Jens Hartwig <orders@s02-supplier.example>
+Gesendet: Mittwoch, 28. April 2027 10:58
+An: purchasing@buyer.example
+Betreff: Auftragsbestätigung zu Ihrer Bestellung 4600000254
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000254. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1005 | UNTERLEGSCHEIBE M8 A2 | 600 St. | 3,06 EUR je 100 St. | Liefertermin 14.05.2027
+Pos. 2 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 2.100 St. | 182,40 EUR je 100 St. | Liefertermin KW 23
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

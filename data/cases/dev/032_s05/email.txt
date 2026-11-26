@@ -1,0 +1,24 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000032
+Date: Mon, 8 Mar 2027 12:09:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000032. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1002 | Sechskantschraube M10 x 50 A2 | 3.100 Stk | 0,55 EUR je Stk | Liefertermin 29. März 2027
+Pos. 2 | AM-1004 | Sechskantmutter M10 verzinkt | 3.900 Stk | 0,063 EUR je Stk | Liefertermin 19. April 2027
+Pos. 3 | AM-1007 | Blechschraube 4,8 x 25 A2 | 600 Stk | 0,0756 EUR je Stk | Liefertermin 5. April 2027
+Pos. 4 | AM-1008 | Gewindestange M8 x 1000 8.8 | 4.100 Stk | 1,862 EUR je Stk | Liefertermin 19.04.2027
+Pos. 5 | AM-1003 | Sechskantmutter M8 A2 | 3.950 Stk | 0,0882 EUR je Stk | Liefertermin 26.04.2027
+Pos. 6 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 1.200 Stk | 0,1144 EUR je Stk | Liefertermin 7. April 2027
+Pos. 7 | AM-1006 | Zylinderschraube M6 x 20 A2 | 300 Stk | 0,2121 EUR je Stk | Liefertermin 27.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+Technikerstraße 22, 6020 Innsbruck
+Tel. +43 512 5550 66
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

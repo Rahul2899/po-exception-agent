@@ -1,0 +1,95 @@
+{
+  "po_number": "4700000110",
+  "supplier_id": "S03",
+  "po_date": "2027-03-17",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "3800",
+      "unit": "PCE",
+      "unit_price": "0.0909",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "3400",
+      "unit": "PCE",
+      "unit_price": "0.5940",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "10.9250",
+      "currency": "EUR",
+      "requested_date": "2027-04-30",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "3900",
+      "unit": "PCE",
+      "unit_price": "9.8000",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "2500",
+      "unit": "PCE",
+      "unit_price": "0.8245",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "1350",
+      "unit": "PCE",
+      "unit_price": "14.9350",
+      "currency": "EUR",
+      "requested_date": "2027-04-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "3200",
+      "unit": "PCE",
+      "unit_price": "1.4175",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "B"
+    },
+    {
+      "line_no": 8,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "2900",
+      "unit": "PCE",
+      "unit_price": "0.4116",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "C"
+    }
+  ]
+}

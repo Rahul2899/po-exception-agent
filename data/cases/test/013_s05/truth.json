@@ -1,0 +1,152 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000013",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "2.600",
+        "unit_price": "1,805",
+        "delivery_date": "30.03.2027"
+      },
+      "quantity": "2600",
+      "unit_price": "1.8050",
+      "delivery_date": "2027-03-30",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "900",
+        "unit_price": "0,0606",
+        "delivery_date": "19.04.2027"
+      },
+      "quantity": "900",
+      "unit_price": "0.0606",
+      "delivery_date": "2027-04-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.350",
+        "unit_price": "0,0891",
+        "delivery_date": "22.03.2027"
+      },
+      "quantity": "3350",
+      "unit_price": "0.0891",
+      "delivery_date": "2027-03-22",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "4.250",
+        "unit_price": "0,0196",
+        "delivery_date": "17.03.2027"
+      },
+      "quantity": "4250",
+      "unit_price": "0.0196",
+      "delivery_date": "2027-03-17",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "3.050",
+        "unit_price": "0,11",
+        "delivery_date": "14.04.2027",
+        "description": "Senkschraube M5x16 A2"
+      },
+      "quantity": "3050",
+      "unit_price": "0.1100",
+      "delivery_date": "2027-04-14",
+      "parts": [],
+      "exceptions": [
+        "item_substitution"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 6,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "1.600",
+        "unit_price": "0,5555",
+        "delivery_date": "29. März 2027"
+      },
+      "quantity": "1600",
+      "unit_price": "0.5555",
+      "delivery_date": "2027-03-29",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 7,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "2.700",
+        "unit_price": "0,076",
+        "delivery_date": "6. April 2027"
+      },
+      "quantity": "2700",
+      "unit_price": "0.0760",
+      "delivery_date": "2027-04-06",
+      "parts": [],
+      "exceptions": [
+        "price_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S05",
+  "received_on": "2027-03-02",
+  "title": null,
+  "tags": [
+    "de",
+    "email_pdf",
+    "item_substitution",
+    "match",
+    "price_change",
+    "quoted",
+    "long"
+  ],
+  "layout": "table",
+  "scan_of": null,
+  "follow_up_of": null
+}

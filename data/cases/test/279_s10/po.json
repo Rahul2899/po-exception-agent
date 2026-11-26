@@ -1,0 +1,62 @@
+{
+  "po_number": "4700000279",
+  "supplier_id": "S10",
+  "po_date": "2027-04-13",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "900",
+      "unit": "KG",
+      "unit_price": "0.3000",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "2900",
+      "unit": "KG",
+      "unit_price": "5.8800",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "2050",
+      "unit": "KG",
+      "unit_price": "1.9760",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "5",
+      "unit": "TNE",
+      "unit_price": "578.2000",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "750",
+      "unit": "KG",
+      "unit_price": "0.8415",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    }
+  ]
+}

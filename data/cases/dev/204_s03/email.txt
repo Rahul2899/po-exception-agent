@@ -1,0 +1,29 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000204
+Date: Thu, 15 Apr 2027 16:53:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000204. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1001 - Karton 400x300x200 mm
+  Menge: 1.950 Stück
+  Preis: 0,8415 EUR je Stück
+  Liefertermin: 3. Juni 2027
+Pos. 2: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 5.000 Stück
+  Preis: 14,79 EUR je Stück
+  Liefertermin: 2. Juni 2027
+Pos. 3: SV-1007 - Versandbeutel 250x350
+  Menge: 100 Stück
+  Preis: 0,0855 EUR je Stück
+  Liefertermin: 28.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,28 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Bestellung 4500000039 - Auftragsbestätigung
+Date: Wed, 17 Mar 2027 16:37:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Kellerbauer Zutaten GmbH zu Bestellung 4500000039 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Lena
+
+-------- Weitergeleitete Nachricht --------
+Von: Klaus Kellerbauer <orders@s04-supplier.example>
+Gesendet: Mittwoch, 17. März 2027 16:37
+An: purchasing@buyer.example
+Betreff: Bestellung 4500000039 - Auftragsbestätigung
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000039. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

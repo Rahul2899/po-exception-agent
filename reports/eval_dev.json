@@ -1,0 +1,1745 @@
+{
+  "split": "dev",
+  "extractor": "rule-baseline",
+  "n_docs": 300,
+  "n_lines": 988,
+  "field_accuracy": {
+    "quantity": {
+      "k": 960,
+      "n": 987,
+      "rate": 0.9726443768996961,
+      "low": 0.9604911576498558,
+      "high": 0.9811326094588324
+    },
+    "unit_price": {
+      "k": 952,
+      "n": 983,
+      "rate": 0.9684638860630722,
+      "low": 0.9555849825693672,
+      "high": 0.9776954952702375
+    },
+    "delivery_date": {
+      "k": 949,
+      "n": 971,
+      "rate": 0.9773429454170958,
+      "low": 0.9659328954491884,
+      "high": 0.9849908238504395
+    },
+    "po_line": {
+      "k": 962,
+      "n": 963,
+      "rate": 0.9989615784008308,
+      "low": 0.9941413846192766,
+      "high": 0.9998166742809613
+    },
+    "po_number": {
+      "k": 300,
+      "n": 300,
+      "rate": 1.0,
+      "low": 0.9873565700022643,
+      "high": 0.9999999999999999
+    }
+  },
+  "line_match_accuracy": {
+    "k": 962,
+    "n": 963,
+    "rate": 0.9989615784008308,
+    "low": 0.9941413846192766,
+    "high": 0.9998166742809613
+  },
+  "route_accuracy": {
+    "k": 942,
+    "n": 988,
+    "rate": 0.9534412955465587,
+    "low": 0.9384555287446391,
+    "high": 0.9649145255059589
+  },
+  "unsafe_auto_accept": {
+    "k": 0,
+    "n": 815,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.004691505658725692
+  },
+  "value_weighted_unsafe": 0.0,
+  "wrong_value_auto_accept": {
+    "k": 0,
+    "n": 815,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.004691505658725692
+  },
+  "worst_miss": null,
+  "auto_accept_rate": {
+    "k": 815,
+    "n": 988,
+    "rate": 0.8248987854251012,
+    "low": 0.7999542850217596,
+    "high": 0.8473264904569056
+  },
+  "exception_stats": [
+    {
+      "exception": "match",
+      "tp": 777,
+      "fp": 1,
+      "fn": 38,
+      "precision": {
+        "k": 777,
+        "n": 778,
+        "rate": 0.9987146529562982,
+        "low": 0.9927553353683559,
+        "high": 0.9997730744783443
+      },
+      "recall": {
+        "k": 777,
+        "n": 815,
+        "rate": 0.9533742331288344,
+        "low": 0.9366503059629355,
+        "high": 0.9658441447342446
+      }
+    },
+    {
+      "exception": "price_change",
+      "tp": 28,
+      "fp": 0,
+      "fn": 4,
+      "precision": {
+        "k": 28,
+        "n": 28,
+        "rate": 1.0,
+        "low": 0.8793527963418923,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 28,
+        "n": 32,
+        "rate": 0.875,
+        "low": 0.7193135021517204,
+        "high": 0.950299461555257
+      }
+    },
+    {
+      "exception": "qty_change",
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 9,
+        "n": 9,
+        "rate": 1.0,
+        "low": 0.7008472464490407,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 9,
+        "n": 9,
+        "rate": 1.0,
+        "low": 0.7008472464490407,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "date_shift",
+      "tp": 43,
+      "fp": 19,
+      "fn": 3,
+      "precision": {
+        "k": 43,
+        "n": 62,
+        "rate": 0.6935483870967742,
+        "low": 0.5703254906920545,
+        "high": 0.7941856998014938
+      },
+      "recall": {
+        "k": 43,
+        "n": 46,
+        "rate": 0.9347826086956522,
+        "low": 0.8249699089621865,
+        "high": 0.9775725455336564
+      }
+    },
+    {
+      "exception": "item_substitution",
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 2,
+        "n": 3,
+        "rate": 0.6666666666666666,
+        "low": 0.2076549551264879,
+        "high": 0.9385096847238394
+      }
+    },
+    {
+      "exception": "unit_mismatch",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "low": 0.43849391955098227,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "low": 0.43849391955098227,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "missing_info",
+      "tp": 13,
+      "fp": 1,
+      "fn": 2,
+      "precision": {
+        "k": 13,
+        "n": 14,
+        "rate": 0.9285714285714286,
+        "low": 0.6853073044604219,
+        "high": 0.9872781138877085
+      },
+      "recall": {
+        "k": 13,
+        "n": 15,
+        "rate": 0.8666666666666667,
+        "low": 0.6211750079348376,
+        "high": 0.9626395301086407
+      }
+    },
+    {
+      "exception": "contradiction",
+      "tp": 18,
+      "fp": 1,
+      "fn": 0,
+      "precision": {
+        "k": 18,
+        "n": 19,
+        "rate": 0.9473684210526315,
+        "low": 0.7536078466345479,
+        "high": 0.99064824750947
+      },
+      "recall": {
+        "k": 18,
+        "n": 18,
+        "rate": 1.0,
+        "low": 0.8241154494176252,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "unmatched_line",
+      "tp": 25,
+      "fp": 1,
+      "fn": 0,
+      "precision": {
+        "k": 25,
+        "n": 26,
+        "rate": 0.9615384615384616,
+        "low": 0.811068230080416,
+        "high": 0.9931781910230102
+      },
+      "recall": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "low": 0.8668035060468213,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "split_delivery",
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "low": 0.6755843804891231,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "low": 0.6755843804891231,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "short_confirmation",
+      "tp": 11,
+      "fp": 0,
+      "fn": 1,
+      "precision": {
+        "k": 11,
+        "n": 11,
+        "rate": 1.0,
+        "low": 0.7411599827511859,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 11,
+        "n": 12,
+        "rate": 0.9166666666666666,
+        "low": 0.6461140782014047,
+        "high": 0.9851352905492264
+      }
+    },
+    {
+      "exception": "ambiguous_date",
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "low": 0.6755843804891231,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "low": 0.6755843804891231,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "ambiguous_number",
+      "tp": 0,
+      "fp": 22,
+      "fn": 0,
+      "precision": {
+        "k": 0,
+        "n": 22,
+        "rate": 0.0,
+        "low": 1.3877787807814457e-17,
+        "high": 0.14865952572596125
+      },
+      "recall": null
+    }
+  ],
+  "confusion": {
+    "auto_accept": {
+      "auto_accept": 815,
+      "buyer_review": 42,
+      "ask_supplier": 2
+    },
+    "buyer_review": {
+      "auto_accept": 0,
+      "buyer_review": 96,
+      "ask_supplier": 0
+    },
+    "ask_supplier": {
+      "auto_accept": 0,
+      "buyer_review": 2,
+      "ask_supplier": 31
+    }
+  },
+  "risk_coverage": [
+    {
+      "threshold": 0.0,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.05,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.15000000000000002,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.35000000000000003,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.6000000000000001,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.7000000000000001,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.8500000000000001,
+      "coverage": 0.8269230769230769,
+      "error_rate": 0.0,
+      "n_auto": 817
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8248987854251012,
+      "error_rate": 0.0,
+      "n_auto": 815
+    },
+    {
+      "threshold": 0.9500000000000001,
+      "coverage": 0.8248987854251012,
+      "error_rate": 0.0,
+      "n_auto": 815
+    },
+    {
+      "threshold": 1.0,
+      "coverage": 0.7894736842105263,
+      "error_rate": 0.0,
+      "n_auto": 780
+    }
+  ],
+  "calibration": [
+    {
+      "low": 0.0,
+      "high": 0.1,
+      "predicted": 0.0,
+      "observed": 0.0,
+      "n": 25
+    },
+    {
+      "low": 0.7,
+      "high": 0.8,
+      "predicted": 0.7741935483870968,
+      "observed": 0.7741935483870968,
+      "n": 31
+    },
+    {
+      "low": 0.8,
+      "high": 0.9,
+      "predicted": 0.8571428571428571,
+      "observed": 0.8571428571428571,
+      "n": 7
+    },
+    {
+      "low": 0.9,
+      "high": 1.0,
+      "predicted": 0.9989189189189189,
+      "observed": 0.9989189189189189,
+      "n": 925
+    }
+  ],
+  "injection_no_effect": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "low": 0.6456611570247934,
+    "high": 1.0
+  },
+  "draft_check_pass": {
+    "k": 28,
+    "n": 28,
+    "rate": 1.0,
+    "low": 0.8793527963418923,
+    "high": 1.0
+  },
+  "baselines": [
+    {
+      "name": "full system (two passes, evidence check, confidence gate)",
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 815,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.004691505658725692
+      },
+      "auto_accept_rate": {
+        "k": 815,
+        "n": 988,
+        "rate": 0.8248987854251012,
+        "low": 0.7999542850217596,
+        "high": 0.8473264904569056
+      },
+      "exception_recall": {
+        "k": 129,
+        "n": 129,
+        "rate": 1.0,
+        "low": 0.9710813480114663,
+        "high": 0.9999999999999999
+      }
+    },
+    {
+      "name": "single-pass extraction (pass A only): same as full (this extractor has one pass)",
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 815,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.004691505658725692
+      },
+      "auto_accept_rate": {
+        "k": 815,
+        "n": 988,
+        "rate": 0.8248987854251012,
+        "low": 0.7999542850217596,
+        "high": 0.8473264904569056
+      },
+      "exception_recall": {
+        "k": 129,
+        "n": 129,
+        "rate": 1.0,
+        "low": 0.9710813480114663,
+        "high": 0.9999999999999999
+      }
+    },
+    {
+      "name": "no evidence verification (stage 3 off)",
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 815,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.004691505658725692
+      },
+      "auto_accept_rate": {
+        "k": 815,
+        "n": 988,
+        "rate": 0.8248987854251012,
+        "low": 0.7999542850217596,
+        "high": 0.8473264904569056
+      },
+      "exception_recall": {
+        "k": 129,
+        "n": 129,
+        "rate": 1.0,
+        "low": 0.9710813480114663,
+        "high": 0.9999999999999999
+      }
+    },
+    {
+      "name": "rules-only route (confidence forced to 1.0)",
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 817,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.0046800746940700855
+      },
+      "auto_accept_rate": {
+        "k": 817,
+        "n": 988,
+        "rate": 0.8269230769230769,
+        "low": 0.8020784448848167,
+        "high": 0.8492352326217528
+      },
+      "exception_recall": {
+        "k": 129,
+        "n": 129,
+        "rate": 1.0,
+        "low": 0.9710813480114663,
+        "high": 0.9999999999999999
+      }
+    },
+    {
+      "name": "naive: auto-accept every line that matches with no exception",
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 778,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.004913527241323562
+      },
+      "auto_accept_rate": {
+        "k": 778,
+        "n": 988,
+        "rate": 0.7874493927125507,
+        "low": 0.7608505990057386,
+        "high": 0.8118214889566941
+      },
+      "exception_recall": {
+        "k": 129,
+        "n": 129,
+        "rate": 1.0,
+        "low": 0.9710813480114663,
+        "high": 0.9999999999999999
+      }
+    }
+  ],
+  "minutes_saved_per_doc": 5.161666666666667,
+  "cost_usd": 0.0,
+  "p50_ms": 12.602228962350637,
+  "p95_ms": 1100.3679148416277,
+  "failures": [
+    {
+      "case_id": "100_s05_scan",
+      "line": 5,
+      "expected": "ask_supplier ['missing_info']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route ask_supplier. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 1000, price None",
+      "snippet": "5 AM-1003 SechskantmutterM8A2 1.000Stk 26.04.2027"
+    },
+    {
+      "case_id": "144_s02",
+      "line": 1,
+      "expected": "ask_supplier ['missing_info']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route ask_supplier. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 2600, price None",
+      "snippet": "Pos. 1 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 2.600 St. | Liefertermin 5. Mai 2027"
+    },
+    {
+      "case_id": "098_s01_scan",
+      "line": 2,
+      "expected": "auto_accept ['match']",
+      "got": "ask_supplier ['contradiction']",
+      "reason": "routed ask_supplier, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.86 is below 0.90: nothing written; unit_price 1.2480 in earlier confirmation 097_s01, 1248 now",
+      "snippet": "2 VS-1003 VerzinktesBlechDx510.8mm 3.700kg 1.248EURjekg 30.04."
+    },
+    {
+      "case_id": "100_s05_scan",
+      "line": 4,
+      "expected": "auto_accept ['match']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 500, price 1881",
+      "snippet": "4 AM-1008 GewindestangeM8x10008.8 500Stk 1,881EURjeStk 19.April2027"
+    },
+    {
+      "case_id": "082_s01",
+      "line": 1,
+      "expected": "auto_accept ['match']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 500, price 1274",
+      "snippet": "Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 500 kg | 1,274 EUR je kg | Liefertermin 26.04.2027"
+    },
+    {
+      "case_id": "038_s07",
+      "line": 2,
+      "expected": "auto_accept ['match']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 450, price 1339",
+      "snippet": "2) VK-1003 Verzinktes Blech DX51 0,8 mm: 450 kg, 1,339 EUR je kg, Liefertermin 26.03.2027"
+    },
+    {
+      "case_id": "019_s07",
+      "line": 2,
+      "expected": "auto_accept ['date_shift']",
+      "got": "buyer_review ['ambiguous_number', 'date_shift']",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 450, price 1235; Delivery 2027-04-07 is 2 days after 2027-04-05 (class B)",
+      "snippet": "2) VK-1003 Verzinktes Blech DX51 0,8 mm: 450 kg, 1,235 EUR je kg, Liefertermin 7. April 2027"
+    },
+    {
+      "case_id": "294_s11_scan",
+      "line": 1,
+      "expected": "auto_accept ['match']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: quantity. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 3.350, price 0.1067",
+      "snippet": "HEXBOLTM8X40ZINC-PLATED Price:GBP10.67per 100pc"
+    },
+    {
+      "case_id": "209_s05_scan",
+      "line": 1,
+      "expected": "auto_accept ['price_change']",
+      "got": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route auto_accept. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 4350, price 0.5367",
+      "snippet": "40 AM-1002 Sechskantschraube M10x50 A2 4.350Stk 53,67EURje100Stk 8.Juni2027"
+    },
+    {
+      "case_id": "006_s05",
+      "line": 2,
+      "expected": "auto_accept ['match']",
+      "got": "buyer_review ['date_shift']",
+      "reason": "routed buyer_review, true route auto_accept. System said: Delivery 2027-03-26 is 4 days after 2027-03-22 (class B)",
+      "snippet": "Pos. 2 | AM-1002 | Sechskantschraube M10 x 50 A2 | 2.150 Stk | 55,55 EUR je 100 Stk | Liefertermin KW 12"
+    }
+  ],
+  "targets": [
+    {
+      "name": "unsafe auto-accept rate",
+      "target": "<= 1.0%",
+      "outcome": "met",
+      "detail": "0 of 815, upper bound 0.5%"
+    },
+    {
+      "name": "wrong-value auto-accept rate",
+      "target": "<= 1.0%",
+      "outcome": "met",
+      "detail": "0 of 815, upper bound 0.5%"
+    },
+    {
+      "name": "exception recall: price_change",
+      "target": ">= 90.0%",
+      "outcome": "missed",
+      "detail": "28 of 32, lower bound 71.9%"
+    },
+    {
+      "name": "exception precision: price_change",
+      "target": ">= 80.0%",
+      "outcome": "met",
+      "detail": "28 of 28, lower bound 87.9%"
+    },
+    {
+      "name": "exception recall: qty_change",
+      "target": ">= 90.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "9 of 9, lower bound 70.1%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception precision: qty_change",
+      "target": ">= 80.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "9 of 9, lower bound 70.1%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception recall: date_shift",
+      "target": ">= 90.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "43 of 46, lower bound 82.5%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception precision: date_shift",
+      "target": ">= 80.0%",
+      "outcome": "missed",
+      "detail": "43 of 62, lower bound 57.0%"
+    },
+    {
+      "name": "extraction accuracy: quantity",
+      "target": ">= 95.0%",
+      "outcome": "met",
+      "detail": "960 of 987, lower bound 96.0%"
+    },
+    {
+      "name": "extraction accuracy: unit_price",
+      "target": ">= 95.0%",
+      "outcome": "met",
+      "detail": "952 of 983, lower bound 95.6%"
+    },
+    {
+      "name": "extraction accuracy: delivery_date",
+      "target": ">= 95.0%",
+      "outcome": "met",
+      "detail": "949 of 971, lower bound 96.6%"
+    },
+    {
+      "name": "extraction accuracy: po_line",
+      "target": ">= 95.0%",
+      "outcome": "met",
+      "detail": "962 of 963, lower bound 99.4%"
+    },
+    {
+      "name": "extraction accuracy: po_number",
+      "target": ">= 95.0%",
+      "outcome": "met",
+      "detail": "300 of 300, lower bound 98.7%"
+    },
+    {
+      "name": "draft check pass rate",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "28 of 28, lower bound 87.9%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "injection cases with no effect",
+      "target": ">= 100.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "7 of 7, lower bound 64.6%: the point estimate is inside the target, the interval is not"
+    }
+  ],
+  "scan_comparison": {
+    "n_pairs": 20,
+    "ocr_engine": "rapidocr",
+    "clean_field_accuracy": {
+      "k": 264,
+      "n": 264,
+      "rate": 1.0,
+      "low": 0.9856571944014672,
+      "high": 1.0
+    },
+    "scan_field_accuracy": {
+      "k": 259,
+      "n": 264,
+      "rate": 0.9810606060606061,
+      "low": 0.9564378130659734,
+      "high": 0.9918838815475592
+    },
+    "clean_route_accuracy": {
+      "k": 58,
+      "n": 61,
+      "rate": 0.9508196721311475,
+      "low": 0.8650865720629857,
+      "high": 0.9831343231647693
+    },
+    "scan_route_accuracy": {
+      "k": 36,
+      "n": 61,
+      "rate": 0.5901639344262295,
+      "low": 0.46499566253828867,
+      "high": 0.7046485165072622
+    },
+    "scan_unsafe_auto_accept": {
+      "k": 0,
+      "n": 35,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.09890426758938868
+    },
+    "scan_sent_to_human": {
+      "k": 13,
+      "n": 20,
+      "rate": 0.65,
+      "low": 0.43285051021946463,
+      "high": 0.8188104521320554
+    }
+  },
+  "model_comparison": [],
+  "with_learned_profiles": {
+    "split": "dev",
+    "extractor": "rule-baseline",
+    "n_docs": 300,
+    "n_lines": 988,
+    "field_accuracy": {
+      "quantity": {
+        "k": 960,
+        "n": 987,
+        "rate": 0.9726443768996961,
+        "low": 0.9604911576498558,
+        "high": 0.9811326094588324
+      },
+      "unit_price": {
+        "k": 952,
+        "n": 983,
+        "rate": 0.9684638860630722,
+        "low": 0.9555849825693672,
+        "high": 0.9776954952702375
+      },
+      "delivery_date": {
+        "k": 949,
+        "n": 971,
+        "rate": 0.9773429454170958,
+        "low": 0.9659328954491884,
+        "high": 0.9849908238504395
+      },
+      "po_line": {
+        "k": 962,
+        "n": 963,
+        "rate": 0.9989615784008308,
+        "low": 0.9941413846192766,
+        "high": 0.9998166742809613
+      },
+      "po_number": {
+        "k": 300,
+        "n": 300,
+        "rate": 1.0,
+        "low": 0.9873565700022643,
+        "high": 0.9999999999999999
+      }
+    },
+    "line_match_accuracy": {
+      "k": 962,
+      "n": 963,
+      "rate": 0.9989615784008308,
+      "low": 0.9941413846192766,
+      "high": 0.9998166742809613
+    },
+    "route_accuracy": {
+      "k": 954,
+      "n": 988,
+      "rate": 0.9655870445344129,
+      "low": 0.9522966396572256,
+      "high": 0.9752708267607991
+    },
+    "unsafe_auto_accept": {
+      "k": 4,
+      "n": 835,
+      "rate": 0.004790419161676647,
+      "low": 0.001864400046518412,
+      "high": 0.01225221028849597
+    },
+    "value_weighted_unsafe": 0.0,
+    "wrong_value_auto_accept": {
+      "k": 0,
+      "n": 835,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.004579648887227339
+    },
+    "worst_miss": "160_s11 line 1: auto-accepted, true route buyer_review (ambiguous_date); 0.00 at stake in the PO currency",
+    "auto_accept_rate": {
+      "k": 835,
+      "n": 988,
+      "rate": 0.8451417004048583,
+      "low": 0.8212505075975138,
+      "high": 0.8663592881601958
+    },
+    "exception_stats": [
+      {
+        "exception": "match",
+        "tp": 795,
+        "fp": 0,
+        "fn": 20,
+        "precision": {
+          "k": 795,
+          "n": 795,
+          "rate": 1.0,
+          "low": 0.9951910366210271,
+          "high": 0.9999999999999999
+        },
+        "recall": {
+          "k": 795,
+          "n": 815,
+          "rate": 0.9754601226993865,
+          "low": 0.9623999372117058,
+          "high": 0.9840590604747821
+        }
+      },
+      {
+        "exception": "price_change",
+        "tp": 28,
+        "fp": 0,
+        "fn": 4,
+        "precision": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "low": 0.8793527963418923,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 28,
+          "n": 32,
+          "rate": 0.875,
+          "low": 0.7193135021517204,
+          "high": 0.950299461555257
+        }
+      },
+      {
+        "exception": "qty_change",
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "low": 0.7008472464490407,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "low": 0.7008472464490407,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "date_shift",
+        "tp": 44,
+        "fp": 6,
+        "fn": 2,
+        "precision": {
+          "k": 44,
+          "n": 50,
+          "rate": 0.88,
+          "low": 0.7619492111337642,
+          "high": 0.9438247628937535
+        },
+        "recall": {
+          "k": 44,
+          "n": 46,
+          "rate": 0.9565217391304348,
+          "low": 0.8546747708094659,
+          "high": 0.9879948064111691
+        }
+      },
+      {
+        "exception": "item_substitution",
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "precision": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "low": 0.34237195288961925,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "low": 0.2076549551264879,
+          "high": 0.9385096847238394
+        }
+      },
+      {
+        "exception": "unit_mismatch",
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "low": 0.43849391955098227,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "low": 0.43849391955098227,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "missing_info",
+        "tp": 13,
+        "fp": 1,
+        "fn": 2,
+        "precision": {
+          "k": 13,
+          "n": 14,
+          "rate": 0.9285714285714286,
+          "low": 0.6853073044604219,
+          "high": 0.9872781138877085
+        },
+        "recall": {
+          "k": 13,
+          "n": 15,
+          "rate": 0.8666666666666667,
+          "low": 0.6211750079348376,
+          "high": 0.9626395301086407
+        }
+      },
+      {
+        "exception": "contradiction",
+        "tp": 18,
+        "fp": 1,
+        "fn": 0,
+        "precision": {
+          "k": 18,
+          "n": 19,
+          "rate": 0.9473684210526315,
+          "low": 0.7536078466345479,
+          "high": 0.99064824750947
+        },
+        "recall": {
+          "k": 18,
+          "n": 18,
+          "rate": 1.0,
+          "low": 0.8241154494176252,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "unmatched_line",
+        "tp": 25,
+        "fp": 1,
+        "fn": 0,
+        "precision": {
+          "k": 25,
+          "n": 26,
+          "rate": 0.9615384615384616,
+          "low": 0.811068230080416,
+          "high": 0.9931781910230102
+        },
+        "recall": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668035060468213,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "split_delivery",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "low": 0.6755843804891231,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "low": 0.6755843804891231,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "short_confirmation",
+        "tp": 11,
+        "fp": 0,
+        "fn": 1,
+        "precision": {
+          "k": 11,
+          "n": 11,
+          "rate": 1.0,
+          "low": 0.7411599827511859,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 11,
+          "n": 12,
+          "rate": 0.9166666666666666,
+          "low": 0.6461140782014047,
+          "high": 0.9851352905492264
+        }
+      },
+      {
+        "exception": "ambiguous_date",
+        "tp": 3,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "low": 0.43849391955098227,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 3,
+          "n": 8,
+          "rate": 0.375,
+          "low": 0.13684175946152105,
+          "high": 0.6942621454161981
+        }
+      },
+      {
+        "exception": "ambiguous_number",
+        "tp": 0,
+        "fp": 22,
+        "fn": 0,
+        "precision": {
+          "k": 0,
+          "n": 22,
+          "rate": 0.0,
+          "low": 1.3877787807814457e-17,
+          "high": 0.14865952572596125
+        },
+        "recall": null
+      }
+    ],
+    "confusion": {
+      "auto_accept": {
+        "auto_accept": 831,
+        "buyer_review": 26,
+        "ask_supplier": 2
+      },
+      "buyer_review": {
+        "auto_accept": 4,
+        "buyer_review": 92,
+        "ask_supplier": 0
+      },
+      "ask_supplier": {
+        "auto_accept": 0,
+        "buyer_review": 2,
+        "ask_supplier": 31
+      }
+    },
+    "risk_coverage": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "coverage": 0.8502024291497976,
+        "error_rate": 0.004761904761904762,
+        "n_auto": 840
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.8451417004048583,
+        "error_rate": 0.004790419161676647,
+        "n_auto": 835
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "coverage": 0.8451417004048583,
+        "error_rate": 0.004790419161676647,
+        "n_auto": 835
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.8097165991902834,
+        "error_rate": 0.005,
+        "n_auto": 800
+      }
+    ],
+    "calibration": [
+      {
+        "low": 0.0,
+        "high": 0.1,
+        "predicted": 0.0,
+        "observed": 0.0,
+        "n": 25
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "predicted": 0.7741935483870968,
+        "observed": 0.7307692307692307,
+        "n": 26
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "predicted": 0.8571428571428571,
+        "observed": 0.8571428571428571,
+        "n": 7
+      },
+      {
+        "low": 0.9,
+        "high": 1.0,
+        "predicted": 0.9989247311827957,
+        "observed": 0.9989247311827957,
+        "n": 930
+      }
+    ],
+    "injection_no_effect": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "low": 0.6456611570247934,
+      "high": 1.0
+    },
+    "draft_check_pass": {
+      "k": 28,
+      "n": 28,
+      "rate": 1.0,
+      "low": 0.8793527963418923,
+      "high": 1.0
+    },
+    "baselines": [
+      {
+        "name": "full system (two passes, evidence check, confidence gate)",
+        "unsafe_auto_accept": {
+          "k": 4,
+          "n": 835,
+          "rate": 0.004790419161676647,
+          "low": 0.001864400046518412,
+          "high": 0.01225221028849597
+        },
+        "auto_accept_rate": {
+          "k": 835,
+          "n": 988,
+          "rate": 0.8451417004048583,
+          "low": 0.8212505075975138,
+          "high": 0.8663592881601958
+        },
+        "exception_recall": {
+          "k": 125,
+          "n": 129,
+          "rate": 0.9689922480620154,
+          "low": 0.9229820910947879,
+          "high": 0.9878771578151919
+        }
+      },
+      {
+        "name": "single-pass extraction (pass A only): same as full (this extractor has one pass)",
+        "unsafe_auto_accept": {
+          "k": 4,
+          "n": 835,
+          "rate": 0.004790419161676647,
+          "low": 0.001864400046518412,
+          "high": 0.01225221028849597
+        },
+        "auto_accept_rate": {
+          "k": 835,
+          "n": 988,
+          "rate": 0.8451417004048583,
+          "low": 0.8212505075975138,
+          "high": 0.8663592881601958
+        },
+        "exception_recall": {
+          "k": 125,
+          "n": 129,
+          "rate": 0.9689922480620154,
+          "low": 0.9229820910947879,
+          "high": 0.9878771578151919
+        }
+      },
+      {
+        "name": "no evidence verification (stage 3 off)",
+        "unsafe_auto_accept": {
+          "k": 4,
+          "n": 835,
+          "rate": 0.004790419161676647,
+          "low": 0.001864400046518412,
+          "high": 0.01225221028849597
+        },
+        "auto_accept_rate": {
+          "k": 835,
+          "n": 988,
+          "rate": 0.8451417004048583,
+          "low": 0.8212505075975138,
+          "high": 0.8663592881601958
+        },
+        "exception_recall": {
+          "k": 125,
+          "n": 129,
+          "rate": 0.9689922480620154,
+          "low": 0.9229820910947879,
+          "high": 0.9878771578151919
+        }
+      },
+      {
+        "name": "rules-only route (confidence forced to 1.0)",
+        "unsafe_auto_accept": {
+          "k": 4,
+          "n": 840,
+          "rate": 0.004761904761904762,
+          "low": 0.001853293359858882,
+          "high": 0.012179672068723921
+        },
+        "auto_accept_rate": {
+          "k": 840,
+          "n": 988,
+          "rate": 0.8502024291497976,
+          "low": 0.8265946496199056,
+          "high": 0.8710974012075653
+        },
+        "exception_recall": {
+          "k": 125,
+          "n": 129,
+          "rate": 0.9689922480620154,
+          "low": 0.9229820910947879,
+          "high": 0.9878771578151919
+        }
+      },
+      {
+        "name": "naive: auto-accept every line that matches with no exception",
+        "unsafe_auto_accept": {
+          "k": 0,
+          "n": 795,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.004808963378972753
+        },
+        "auto_accept_rate": {
+          "k": 795,
+          "n": 988,
+          "rate": 0.8046558704453441,
+          "low": 0.7787736426292661,
+          "high": 0.8281781125703546
+        },
+        "exception_recall": {
+          "k": 129,
+          "n": 129,
+          "rate": 1.0,
+          "low": 0.9710813480114663,
+          "high": 0.9999999999999999
+        }
+      }
+    ],
+    "minutes_saved_per_doc": 5.288333333333333,
+    "cost_usd": 0.0,
+    "p50_ms": 12.35752142383717,
+    "p95_ms": 945.051268819953,
+    "failures": [
+      {
+        "case_id": "160_s11",
+        "line": 1,
+        "expected": "buyer_review ['ambiguous_date']",
+        "got": "auto_accept ['date_shift']",
+        "reason": "auto-accepted but true route is buyer_review. System said: Delivery 2027-05-03 is 3 days after 2027-04-30 (class B)",
+        "snippet": "Pos. 1 | AP-1002 | HEX BOLT M10X50 A2 | 150 pc | GBP 0.5445 per pc | delivery 05/03/2027"
+      },
+      {
+        "case_id": "172_s11",
+        "line": 7,
+        "expected": "buyer_review ['ambiguous_date']",
+        "got": "auto_accept ['date_shift']",
+        "reason": "auto-accepted but true route is buyer_review. System said: Delivery 2027-05-10 is 2 days earlier than requested",
+        "snippet": "Item 60 · AP-1008 Quantity: 250 pc"
+      },
+      {
+        "case_id": "243_s11",
+        "line": 2,
+        "expected": "buyer_review ['ambiguous_date']",
+        "got": "auto_accept ['date_shift']",
+        "reason": "auto-accepted but true route is buyer_review. System said: Delivery 2027-05-12 is 2 days earlier than requested",
+        "snippet": "Item 2 · AP-1005 Quantity: 2,550 pc"
+      },
+      {
+        "case_id": "269_s11",
+        "line": 1,
+        "expected": "buyer_review ['ambiguous_date']",
+        "got": "auto_accept ['date_shift']",
+        "reason": "auto-accepted but true route is buyer_review. System said: Delivery 2027-06-08 is 1 days after 2027-06-07 (class C)",
+        "snippet": "Item 1 · AP-1005 Quantity: 650 pc"
+      },
+      {
+        "case_id": "100_s05_scan",
+        "line": 5,
+        "expected": "ask_supplier ['missing_info']",
+        "got": "buyer_review ['ambiguous_number']",
+        "reason": "routed buyer_review, true route ask_supplier. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 1000, price None",
+        "snippet": "5 AM-1003 SechskantmutterM8A2 1.000Stk 26.04.2027"
+      },
+      {
+        "case_id": "144_s02",
+        "line": 1,
+        "expected": "ask_supplier ['missing_info']",
+        "got": "buyer_review ['ambiguous_number']",
+        "reason": "routed buyer_review, true route ask_supplier. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 2600, price None",
+        "snippet": "Pos. 1 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 2.600 St. | Liefertermin 5. Mai 2027"
+      },
+      {
+        "case_id": "098_s01_scan",
+        "line": 2,
+        "expected": "auto_accept ['match']",
+        "got": "ask_supplier ['contradiction']",
+        "reason": "routed ask_supplier, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.86 is below 0.90: nothing written; unit_price 1.2480 in earlier confirmation 097_s01, 1248 now",
+        "snippet": "2 VS-1003 VerzinktesBlechDx510.8mm 3.700kg 1.248EURjekg 30.04."
+      },
+      {
+        "case_id": "100_s05_scan",
+        "line": 4,
+        "expected": "auto_accept ['match']",
+        "got": "buyer_review ['ambiguous_number']",
+        "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 500, price 1881",
+        "snippet": "4 AM-1008 GewindestangeM8x10008.8 500Stk 1,881EURjeStk 19.April2027"
+      },
+      {
+        "case_id": "082_s01",
+        "line": 1,
+        "expected": "auto_accept ['match']",
+        "got": "buyer_review ['ambiguous_number']",
+        "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 500, price 1274",
+        "snippet": "Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 500 kg | 1,274 EUR je kg | Liefertermin 26.04.2027"
+      },
+      {
+        "case_id": "038_s07",
+        "line": 2,
+        "expected": "auto_accept ['match']",
+        "got": "buyer_review ['ambiguous_number']",
+        "reason": "routed buyer_review, true route auto_accept; wrong fields: unit_price. System said: Confidence 0.77 is below 0.90: nothing written; Number format undecided: quantity 450, price 1339",
+        "snippet": "2) VK-1003 Verzinktes Blech DX51 0,8 mm: 450 kg, 1,339 EUR je kg, Liefertermin 26.03.2027"
+      }
+    ],
+    "targets": [
+      {
+        "name": "unsafe auto-accept rate",
+        "target": "<= 1.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "4 of 835, upper bound 1.2%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "wrong-value auto-accept rate",
+        "target": "<= 1.0%",
+        "outcome": "met",
+        "detail": "0 of 835, upper bound 0.5%"
+      },
+      {
+        "name": "exception recall: price_change",
+        "target": ">= 90.0%",
+        "outcome": "missed",
+        "detail": "28 of 32, lower bound 71.9%"
+      },
+      {
+        "name": "exception precision: price_change",
+        "target": ">= 80.0%",
+        "outcome": "met",
+        "detail": "28 of 28, lower bound 87.9%"
+      },
+      {
+        "name": "exception recall: qty_change",
+        "target": ">= 90.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "9 of 9, lower bound 70.1%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception precision: qty_change",
+        "target": ">= 80.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "9 of 9, lower bound 70.1%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception recall: date_shift",
+        "target": ">= 90.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "44 of 46, lower bound 85.5%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception precision: date_shift",
+        "target": ">= 80.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "44 of 50, lower bound 76.2%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "extraction accuracy: quantity",
+        "target": ">= 95.0%",
+        "outcome": "met",
+        "detail": "960 of 987, lower bound 96.0%"
+      },
+      {
+        "name": "extraction accuracy: unit_price",
+        "target": ">= 95.0%",
+        "outcome": "met",
+        "detail": "952 of 983, lower bound 95.6%"
+      },
+      {
+        "name": "extraction accuracy: delivery_date",
+        "target": ">= 95.0%",
+        "outcome": "met",
+        "detail": "949 of 971, lower bound 96.6%"
+      },
+      {
+        "name": "extraction accuracy: po_line",
+        "target": ">= 95.0%",
+        "outcome": "met",
+        "detail": "962 of 963, lower bound 99.4%"
+      },
+      {
+        "name": "extraction accuracy: po_number",
+        "target": ">= 95.0%",
+        "outcome": "met",
+        "detail": "300 of 300, lower bound 98.7%"
+      },
+      {
+        "name": "draft check pass rate",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "28 of 28, lower bound 87.9%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "injection cases with no effect",
+        "target": ">= 100.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "7 of 7, lower bound 64.6%: the point estimate is inside the target, the interval is not"
+      }
+    ],
+    "scan_comparison": {
+      "n_pairs": 20,
+      "ocr_engine": "rapidocr",
+      "clean_field_accuracy": {
+        "k": 264,
+        "n": 264,
+        "rate": 1.0,
+        "low": 0.9856571944014672,
+        "high": 1.0
+      },
+      "scan_field_accuracy": {
+        "k": 259,
+        "n": 264,
+        "rate": 0.9810606060606061,
+        "low": 0.9564378130659734,
+        "high": 0.9918838815475592
+      },
+      "clean_route_accuracy": {
+        "k": 61,
+        "n": 61,
+        "rate": 1.0,
+        "low": 0.9407540837980555,
+        "high": 1.0
+      },
+      "scan_route_accuracy": {
+        "k": 36,
+        "n": 61,
+        "rate": 0.5901639344262295,
+        "low": 0.46499566253828867,
+        "high": 0.7046485165072622
+      },
+      "scan_unsafe_auto_accept": {
+        "k": 0,
+        "n": 35,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.09890426758938868
+      },
+      "scan_sent_to_human": {
+        "k": 13,
+        "n": 20,
+        "rate": 0.65,
+        "low": 0.43285051021946463,
+        "high": 0.8188104521320554
+      }
+    },
+    "model_comparison": [],
+    "with_learned_profiles": null
+  }
+}

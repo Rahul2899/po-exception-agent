@@ -1,0 +1,18 @@
+{
+  "po_number": "4700000117",
+  "supplier_id": "S03",
+  "po_date": "2027-03-17",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "800",
+      "unit": "PCE",
+      "unit_price": "0.6000",
+      "currency": "EUR",
+      "requested_date": "2027-04-30",
+      "criticality": "B"
+    }
+  ]
+}

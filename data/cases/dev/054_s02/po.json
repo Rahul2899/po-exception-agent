@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000054",
+  "supplier_id": "S02",
+  "po_date": "2027-03-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M014",
+      "description": "Sechskantschraube M12x60 8.8 verzinkt",
+      "quantity": "4600",
+      "unit": "PCE",
+      "unit_price": "0.2828",
+      "currency": "EUR",
+      "requested_date": "2027-04-06",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "2200",
+      "unit": "PCE",
+      "unit_price": "0.3072",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "2200",
+      "unit": "PCE",
+      "unit_price": "0.5610",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000150",
+  "supplier_id": "S11",
+  "po_date": "2027-03-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "4050",
+      "unit": "PCE",
+      "unit_price": "0.1067",
+      "currency": "GBP",
+      "requested_date": "2027-04-27",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "0.0686",
+      "currency": "GBP",
+      "requested_date": "2027-05-03",
+      "criticality": "C"
+    }
+  ]
+}

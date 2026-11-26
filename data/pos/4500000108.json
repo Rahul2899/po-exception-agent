@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000108",
+  "supplier_id": "S12",
+  "po_date": "2027-02-24",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "20",
+      "unit": "TNE",
+      "unit_price": "748.8000",
+      "currency": "GBP",
+      "requested_date": "2027-03-30",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M010",
+      "description": "Kaltband DC01 0,5 mm",
+      "quantity": "37",
+      "unit": "TNE",
+      "unit_price": "910.8000",
+      "currency": "GBP",
+      "requested_date": "2027-03-17",
+      "criticality": "C"
+    }
+  ]
+}

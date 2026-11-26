@@ -1,0 +1,70 @@
+{
+  "note": "One line is delivered in parts that add up to the order; another line says 'KW nn' instead of a date.",
+  "po_number": "4500000090",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "Stück",
+        "unit_price": "15,225",
+        "quantity_1": "150",
+        "delivery_date_1": "5. April 2027",
+        "quantity_2": "2.300",
+        "delivery_date_2": "15. April 2027"
+      },
+      "quantity": "2450",
+      "unit_price": "15.2250",
+      "delivery_date": null,
+      "parts": [
+        {
+          "quantity": "150",
+          "delivery_date": "2027-04-05"
+        },
+        {
+          "quantity": "2300",
+          "delivery_date": "2027-04-15"
+        }
+      ],
+      "exceptions": [
+        "split_delivery"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "Stück",
+        "quantity": "4.300",
+        "unit_price": "0,441",
+        "delivery_date": "KW 17"
+      },
+      "quantity": "4300",
+      "unit_price": "0.4410",
+      "delivery_date": "2027-04-30",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S03",
+  "received_on": "2027-03-17",
+  "title": "Split delivery plus a calendar week",
+  "tags": [
+    "de",
+    "email_pdf",
+    "date_shift",
+    "split_delivery",
+    "demo"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": null
+}

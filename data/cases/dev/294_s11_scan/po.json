@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000293",
+  "supplier_id": "S11",
+  "po_date": "2027-05-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "3350",
+      "unit": "PCE",
+      "unit_price": "0.1067",
+      "currency": "GBP",
+      "requested_date": "2027-06-28",
+      "criticality": "B"
+    }
+  ]
+}

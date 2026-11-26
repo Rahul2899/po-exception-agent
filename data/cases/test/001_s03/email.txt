@@ -1,0 +1,31 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000001 - Auftragsbestätigung
+Date: Mon, 1 Mar 2027 17:59:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000001. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1001 - Karton 400x300x200 mm
+  Menge: 2.650 Stück
+  Preis: 0,867 EUR je Stück
+  Liefertermin: 12. April 2027
+Pos. 2: SV-1007 - Versandbeutel 250x350
+  Menge: 4.750 Stück
+  Preis: 0,09 EUR je Stück
+  Liefertermin: 13.04.2027
+Pos. 3: SV-1002 - Karton 600x400x300 mm
+  Menge: 1.250 Stück
+  Preis: 1,404 EUR je Stück
+  Liefertermin: 29.03.2027
+Pos. 4: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 650 Stück
+  Preis: 0,618 EUR je Stück
+  Liefertermin: KW 11
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 16399

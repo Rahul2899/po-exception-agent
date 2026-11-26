@@ -1,0 +1,16 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung (erneut gesendet) - 4700000195
+Date: Mon, 5 Apr 2027 14:48:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000195. Wir bestätigen Ihnen folgende Positionen:
+Zur Sicherheit senden wir Ihnen die Bestätigung noch einmal.
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

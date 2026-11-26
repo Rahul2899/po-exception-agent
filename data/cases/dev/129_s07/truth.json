@@ -1,0 +1,93 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000129",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "2.700",
+        "unit_price": "1,0752",
+        "delivery_date": "7. Mai 2027"
+      },
+      "quantity": "2700",
+      "unit_price": "1.0752",
+      "delivery_date": "2027-05-07",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3.800",
+        "unit_price": "3,007",
+        "delivery_date": "17.05.2027"
+      },
+      "quantity": "3800",
+      "unit_price": "3.0070",
+      "delivery_date": "2027-05-17",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4.400",
+        "unit_price": "1,326",
+        "delivery_date": "23.04.2027"
+      },
+      "quantity": "4400",
+      "unit_price": "1.3260",
+      "delivery_date": "2027-04-23",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.750",
+        "unit_price": "1,188",
+        "delivery_date": "19.04.2027"
+      },
+      "quantity": "1750",
+      "unit_price": "1.1880",
+      "delivery_date": "2027-04-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": true,
+  "supplier_id": "S07",
+  "received_on": "2027-03-30",
+  "title": null,
+  "tags": [
+    "de",
+    "cover_pdf",
+    "match"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": null
+}

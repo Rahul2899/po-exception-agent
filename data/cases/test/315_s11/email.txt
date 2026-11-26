@@ -1,0 +1,28 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4700000315
+Date: Thu, 22 Apr 2027 17:37:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000315. We are pleased to confirm the following:
+Pos. 1 | AP-1004 | HEX NUT M10 ZINC-PLATED | 4,250 pc | GBP 0.0606 per pc | delivery 05/14/2027
+Pos. 2 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 4,300 pc | GBP 0.1067 per pc | delivery May 10, 2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: Ashford TN24 8QX, company no. 94256
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Friday, April 16, 2027 02:00 PM
+To: Ashford & Pell Fixings Ltd <orders@s11-supplier.example>
+Subject: Purchase order 4700000315
+
+Dear Sir or Madam,
+
+please find our order 4700000315 below, kindly send your order confirmation.
+Pos. 1 | AP-1004 | HEX NUT M10 ZINC-PLATED | 4,250 pc | GBP 0.0606 per pc | delivery 05/14/2027
+Pos. 2 | AP-1001 | HEX BOLT M8X40 ZINC-PLATED | 4,300 pc | GBP 0.1067 per pc | delivery May 10, 2027

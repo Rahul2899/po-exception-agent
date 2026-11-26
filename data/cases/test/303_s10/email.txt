@@ -1,0 +1,17 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000303
+Date: Wed, 21 Apr 2027 13:49:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000303. We are pleased to confirm the following:
+1) BF-1002 Rapeseed oil refined: 3,650 kg, EUR 1.4645 per kg, delivery 14.06.2027
+The detailed confirmation is attached.
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 80-001 Gdansk, company no. 32676

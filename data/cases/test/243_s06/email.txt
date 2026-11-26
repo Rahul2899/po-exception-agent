@@ -1,0 +1,28 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000243
+Date: Mon, 12 Apr 2027 10:34:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000243. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+Donaulände 12, 4020 Linz
+Tel. +43 732 5550 91
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 4020 Linz, Amtsgericht 4020 Linz, HRB 37567
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Donnerstag, 8. April 2027 14:00
+An: Donauwerk Handels GmbH <orders@s06-supplier.example>
+Betreff: Bestellung 4700000243
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4700000243 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | DW-1001 | STAHLBLECH DC01 1,5 MM | 4.000 kg | 1,12 EUR je kg | Liefertermin 17.05.2027

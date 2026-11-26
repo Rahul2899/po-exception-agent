@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000339",
+  "supplier_id": "S09",
+  "po_date": "2027-04-27",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M004",
+      "description": "Edelstahlblech 1.4301 1,0 mm",
+      "quantity": "3350",
+      "unit": "KG",
+      "unit_price": "3.2980",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "24",
+      "unit": "TNE",
+      "unit_price": "756.6000",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M003",
+      "description": "Stahlblech DC04 2,0 mm",
+      "quantity": "2800",
+      "unit": "KG",
+      "unit_price": "1.1880",
+      "currency": "EUR",
+      "requested_date": "2027-05-19",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M008",
+      "description": "Aluminiumblech EN AW-5754 2,0 mm",
+      "quantity": "2000",
+      "unit": "KG",
+      "unit_price": "3.2240",
+      "currency": "EUR",
+      "requested_date": "2027-05-27",
+      "criticality": "B"
+    }
+  ]
+}

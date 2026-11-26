@@ -1,0 +1,24 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000191
+Date: Thu, 1 Apr 2027 14:41:00 +0100
+Hello,
+
+Thank you for your order no. 4700000191. We are pleased to confirm the following:
+Pos. 10: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 600 kg
+  Price: GBP 1.26 per kg
+  delivery: 04/28/2027
+Pos. 20: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 36 t
+  Price: GBP 764.40 per t
+  delivery: 05/18/2027
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.

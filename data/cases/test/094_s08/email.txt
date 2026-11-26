@@ -1,0 +1,17 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000094
+Date: Tue, 16 Mar 2027 15:05:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000094. We are pleased to confirm the following:
+Pos. 1 | ZP-1004 | PP strapping 12 mm | 4,900 pc | EUR 10.29 per pc | delivery 7 May 2027
+Pos. 2 | ZP-1006 | Mailing bag 250x350 | 1,650 pc | EUR 0.0936 per pc | delivery 10 May 2027
+Pos. 3 | ZP-1007 | Edge protector 50x50x1000 | 2,700 pc | EUR 0.399 per pc | delivery 10 May 2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

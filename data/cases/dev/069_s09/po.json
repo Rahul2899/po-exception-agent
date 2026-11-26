@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000069",
+  "supplier_id": "S09",
+  "po_date": "2027-03-12",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M004",
+      "description": "Edelstahlblech 1.4301 1,0 mm",
+      "quantity": "3800",
+      "unit": "KG",
+      "unit_price": "3.3660",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "A"
+    }
+  ]
+}

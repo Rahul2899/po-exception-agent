@@ -1,0 +1,16 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000128 - confirmation
+Date: Mon, 22 Mar 2027 11:26:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000128. We are pleased to confirm the following:
+Pos. 1 | ZP-1003 | Stretch film 500 mm 23 micron | 2,000 pc | EUR 6.014 per pc | delivery 12 April 2027
+Pos. 2 | ZP-1001 | Carton 600x400x300 mm | 3,800 pc | EUR 1.4175 per pc | delivery 3 May 2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

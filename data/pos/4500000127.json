@@ -1,0 +1,62 @@
+{
+  "po_number": "4500000127",
+  "supplier_id": "S11",
+  "po_date": "2027-03-05",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "1450",
+      "unit": "PCE",
+      "unit_price": "0.5335",
+      "currency": "GBP",
+      "requested_date": "2027-04-20",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "2950",
+      "unit": "PCE",
+      "unit_price": "0.2184",
+      "currency": "GBP",
+      "requested_date": "2027-04-08",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "4500",
+      "unit": "PCE",
+      "unit_price": "0.0927",
+      "currency": "GBP",
+      "requested_date": "2027-04-23",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "4300",
+      "unit": "PCE",
+      "unit_price": "0.0686",
+      "currency": "GBP",
+      "requested_date": "2027-03-26",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "550",
+      "unit": "PCE",
+      "unit_price": "1.9570",
+      "currency": "GBP",
+      "requested_date": "2027-04-23",
+      "criticality": "C"
+    }
+  ]
+}

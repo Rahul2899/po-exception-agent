@@ -1,0 +1,77 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000138
+Date: Tue, 23 Mar 2027 14:52:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000138. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10: SV-1007 - Versandbeutel 250x350
+  Menge: 4.800 Stück
+  Preis: 0,0864 EUR je Stück
+  Liefertermin: 11. Mai 2027
+Pos. 20: SV-1003 - Europalette EPAL
+  Menge: 1.850 Stück
+  Preis: 11,96 EUR je Stück
+  Liefertermin: 5. Mai 2027
+Pos. 30: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 2.250 Stück
+  Preis: 0,4074 EUR je Stück
+  Liefertermin: 22.04.2027
+Pos. 40: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 450 Stück
+  Preis: 14,645 EUR je Stück
+  Liefertermin: 29. April 2027
+Pos. 50: SV-1002 - Karton 600x400x300 mm
+  Menge: 3.650 Stück
+  Preis: 1,296 EUR je Stück
+  Liefertermin: 5. Mai 2027
+Pos. 60: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 2.000 Stück
+  Preis: 9,898 EUR je Stück
+  Liefertermin: 12. April 2027
+Pos. 70: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 5.000 Stück
+  Preis: 0,624 EUR je Stück
+  Liefertermin: 19.04.2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 55353
+
+Am 20.03.2027 um 09:14 schrieb Monika Sonnreuther <orders@s03-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1: SV-1005 - Luftpolsterfolie 1,2 m
+>   Menge: 450 Stück
+>   Preis: 15,3772 EUR je Stück
+>   Liefertermin: 11. Mai 2027
+> Pos. 2: SV-1003 - Europalette EPAL
+>   Menge: 1.850 Stück
+>   Preis: 12,558 EUR je Stück
+>   Liefertermin: 17.05.2027
+> Pos. 3: SV-1004 - Umreifungsband PP 12 mm
+>   Menge: 2.000 Stück
+>   Preis: 10,3929 EUR je Stück
+>   Liefertermin: 22.04.2027
+> Pos. 4: SV-1008 - Kantenschutz 50x50x1000
+>   Menge: 2.250 Stück
+>   Preis: 0,4278 EUR je Stück
+>   Liefertermin: 4. Mai 2027
+> Pos. 5: SV-1007 - Versandbeutel 250x350
+>   Menge: 4.800 Stück
+>   Preis: 0,0907 EUR je Stück
+>   Liefertermin: 21.05.2027
+> Pos. 6: SV-1006 - Schaumstoffeinlage 300x200
+>   Menge: 5.000 Stück
+>   Preis: 0,6552 EUR je Stück
+>   Liefertermin: 29.04.2027
+> Pos. 7: SV-1002 - Karton 600x400x300 mm
+>   Menge: 3.650 Stück
+>   Preis: 1,3608 EUR je Stück
+>   Liefertermin: 17.05.2027

@@ -1,0 +1,56 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000008
+Date: Mon, 1 Mar 2027 17:54:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000008. We are pleased to confirm the following:
+Pos. 1: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 250 kg
+  Price: GBP 1.14 per kg
+  delivery: 03/26/2027
+Pos. 2: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 25 t
+  Price: GBP 748.80 per t
+  delivery: April 12, 2027
+Pos. 3: TW-1004 - Cold-rolled strip DC01 0.5 mm
+  Quantity: 30 t
+  Price: GBP 947.60 per t
+  delivery: March 22, 2027
+Pos. 4: TW-1002 - Stainless sheet 1.4301 2.0 mm
+  Quantity: 4,100 kg
+  Price: GBP 3.1825 per kg
+  delivery: April 21, 2027
+The detailed confirmation is attached.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Thursday, February 25, 2027 02:00 PM
+To: Thornbury Wire & Sheet Ltd <orders@s12-supplier.example>
+Subject: Purchase order 4600000008
+
+Dear Sir or Madam,
+
+please find our order 4600000008 below, kindly send your order confirmation.
+Pos. 1: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 250 kg
+  Price: GBP 1.14 per kg
+  delivery: 03/26/2027
+Pos. 2: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 25 t
+  Price: GBP 748.80 per t
+  delivery: April 12, 2027
+Pos. 3: TW-1004 - Cold-rolled strip DC01 0.5 mm
+  Quantity: 30 t
+  Price: GBP 947.60 per t
+  delivery: March 22, 2027
+Pos. 4: TW-1002 - Stainless sheet 1.4301 2.0 mm
+  Quantity: 4,100 kg
+  Price: GBP 3.1825 per kg
+  delivery: 04/21/2027

@@ -1,0 +1,96 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000300",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "t",
+        "quantity": "1,95",
+        "unit_price": "1.377,50",
+        "delivery_date": "8. Juni 2027"
+      },
+      "quantity": "1950",
+      "unit_price": "1.3775",
+      "delivery_date": "2027-06-08",
+      "parts": [],
+      "exceptions": [
+        "unit_mismatch"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4.800",
+        "unit_price": "5,432",
+        "delivery_date": "8. Juni 2027"
+      },
+      "quantity": "4800",
+      "unit_price": "5.4320",
+      "delivery_date": "2027-06-08",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "t",
+        "quantity": "15",
+        "unit_price": "584,10",
+        "delivery_date": "14.05.2027"
+      },
+      "quantity": "15",
+      "unit_price": "584.1000",
+      "delivery_date": "2027-05-14",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3.350",
+        "unit_price": "3,298",
+        "delivery_date": "11. Mai 2027"
+      },
+      "quantity": "3350",
+      "unit_price": "3.2980",
+      "delivery_date": "2027-05-11",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S04",
+  "received_on": "2027-04-21",
+  "title": null,
+  "tags": [
+    "de",
+    "email_pdf",
+    "match",
+    "unit_mismatch",
+    "typo",
+    "reorder"
+  ],
+  "layout": "letter",
+  "scan_of": null,
+  "follow_up_of": null
+}

@@ -1,0 +1,25 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000154
+Date: Mon, 5 Apr 2027 14:48:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000154. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 3.150 Stück
+  Preis: 0,4032 EUR je Stück
+  Liefertermin: 29.04.2027
+Pos. 2: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 2.950 Stück
+  Preis: 10,094 EUR je Stück
+  Liefertermin: 24.05.2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 73772

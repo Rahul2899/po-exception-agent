@@ -1,0 +1,18 @@
+{
+  "po_number": "4700000066",
+  "supplier_id": "S05",
+  "po_date": "2027-03-09",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "850",
+      "unit": "PCE",
+      "unit_price": "0.0630",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "C"
+    }
+  ]
+}

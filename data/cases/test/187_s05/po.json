@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000187",
+  "supplier_id": "S05",
+  "po_date": "2027-03-26",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "3200",
+      "unit": "PCE",
+      "unit_price": "1.9380",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "4850",
+      "unit": "PCE",
+      "unit_price": "0.5500",
+      "currency": "EUR",
+      "requested_date": "2027-04-23",
+      "criticality": "B"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000210",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "1,900",
+        "unit_price": "15.225",
+        "delivery_date": "26.04.2027"
+      },
+      "quantity": "1900",
+      "unit_price": "15.2250",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,100",
+        "unit_price": "1.3635",
+        "delivery_date": "17 May 2027"
+      },
+      "quantity": "2100",
+      "unit_price": "1.3635",
+      "delivery_date": "2027-05-17",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "450",
+        "unit_price": "0.0927",
+        "delivery_date": "21.05.2027"
+      },
+      "quantity": "450",
+      "unit_price": "0.0927",
+      "delivery_date": "2027-05-21",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "pc",
+        "quantity": "3,200",
+        "unit_price": "0.42",
+        "delivery_date": "23.04.2027"
+      },
+      "quantity": "3200",
+      "unit_price": "0.4200",
+      "delivery_date": "2027-04-23",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-04-05",
+  "title": null,
+  "tags": [
+    "en",
+    "email_pdf",
+    "match",
+    "quoted",
+    "thread"
+  ],
+  "layout": "letter",
+  "scan_of": null,
+  "follow_up_of": null
+}

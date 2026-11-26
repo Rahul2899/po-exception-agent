@@ -1,0 +1,99 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000242",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4.100",
+        "unit_price": "1,0976",
+        "delivery_date": "28.04.2027"
+      },
+      "quantity": "4100",
+      "unit_price": "1.0976",
+      "delivery_date": "2027-04-28",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "950",
+        "unit_price": "1,14",
+        "delivery_date": "31.05.2027"
+      },
+      "quantity": "950",
+      "unit_price": "1.1400",
+      "delivery_date": "2027-05-31",
+      "parts": [],
+      "exceptions": [
+        "short_confirmation",
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": "warn"
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3.750",
+        "unit_price": "1,235",
+        "delivery_date": "13.05.2027"
+      },
+      "quantity": "3750",
+      "unit_price": "1.2350",
+      "delivery_date": "2027-05-13",
+      "parts": [],
+      "exceptions": [
+        "date_shift",
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": "warn"
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3.700",
+        "unit_price": "3,193",
+        "delivery_date": "5. Mai 2027"
+      },
+      "quantity": "3700",
+      "unit_price": "3.1930",
+      "delivery_date": "2027-05-05",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S07",
+  "received_on": "2027-04-19",
+  "title": null,
+  "tags": [
+    "de",
+    "cover_pdf",
+    "contradiction",
+    "date_shift",
+    "match",
+    "short_confirmation",
+    "follow_up"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": "242_s07"
+}

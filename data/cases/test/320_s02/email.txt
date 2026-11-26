@@ -1,0 +1,25 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000320
+Date: Fri, 23 Apr 2027 14:33:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000320. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 2050 St. | 0,1224 EUR je St. | Liefertermin 26.05.2027
+Pos. 2 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VEZRINKT | 2300 St. | 0,2828 EUR je St. | Liefertermin 7. Juni 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+Industrieweg 8, 90411 Nürnberg
+Tel. +49 911 5550 340
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 20.04.2027 um 09:14 schrieb Jens Hartwig <orders@s02-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 2050 St. | 0,1285 EUR je St. | Liefertermin 7. Juni 2027
+> Pos. 2 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VEZRINKT | 2300 St. | 0,2969 EUR je St. | Liefertermin 17.06.2027

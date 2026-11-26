@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000122",
+  "supplier_id": "S03",
+  "po_date": "2027-03-17",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "4350",
+      "unit": "PCE",
+      "unit_price": "14.0650",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "2500",
+      "unit": "PCE",
+      "unit_price": "0.0945",
+      "currency": "EUR",
+      "requested_date": "2027-04-09",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "1650",
+      "unit": "PCE",
+      "unit_price": "0.6060",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "B"
+    }
+  ]
+}

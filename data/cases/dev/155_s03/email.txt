@@ -1,0 +1,21 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000155
+Date: Mon, 5 Apr 2027 16:16:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000155. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 3.100 Stück
+  Preis: 9,604 EUR je Stück
+  Liefertermin: 17. Mai 2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 82179

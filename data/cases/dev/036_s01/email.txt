@@ -1,0 +1,16 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000036
+Date: Mon, 8 Mar 2027 09:23:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000036. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 4.100 kg | 1,3196 EUR je kg | Liefertermin 21.04.2027
+Pos. 2 | VS-1004 | Warmband S235JR 3,0 mm | 34 t | 780,00 EUR je t | Liefertermin 29.03.2027
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

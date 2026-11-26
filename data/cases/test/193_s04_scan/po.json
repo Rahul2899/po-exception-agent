@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000192",
+  "supplier_id": "S04",
+  "po_date": "2027-03-29",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "4150",
+      "unit": "KG",
+      "unit_price": "0.8840",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "3350",
+      "unit": "KG",
+      "unit_price": "0.6448",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "1300",
+      "unit": "KG",
+      "unit_price": "10.1920",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4400",
+      "unit": "KG",
+      "unit_price": "3.2980",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "po_number": "4700000175",
+  "supplier_id": "S03",
+  "po_date": "2027-03-29",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "3350",
+      "unit": "PCE",
+      "unit_price": "0.0891",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "2550",
+      "unit": "PCE",
+      "unit_price": "9.9960",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "2350",
+      "unit": "PCE",
+      "unit_price": "10.9250",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "2500",
+      "unit": "PCE",
+      "unit_price": "0.5940",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "350",
+      "unit": "PCE",
+      "unit_price": "1.3905",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "B"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "3700",
+      "unit": "PCE",
+      "unit_price": "0.4242",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "C"
+    }
+  ]
+}

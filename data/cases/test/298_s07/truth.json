@@ -1,0 +1,97 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000283",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "5.000",
+        "unit_price": "1,30",
+        "delivery_date": "18.05."
+      },
+      "quantity": "5000",
+      "unit_price": "1.3000",
+      "delivery_date": "2027-05-18",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.150",
+        "unit_price": "3,131",
+        "delivery_date": "17 May 2027"
+      },
+      "quantity": "1150",
+      "unit_price": "3.1310",
+      "delivery_date": "2027-05-17",
+      "parts": [],
+      "exceptions": [
+        "short_confirmation",
+        "contradiction"
+      ],
+      "route": "ask_supplier",
+      "alert_level": "warn"
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "800",
+        "unit_price": "1,164",
+        "delivery_date": "24.05.2027"
+      },
+      "quantity": "800",
+      "unit_price": "1.1640",
+      "delivery_date": "2027-05-24",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.600",
+        "unit_price": "1,1312",
+        "delivery_date": "2 June 2027"
+      },
+      "quantity": "1600",
+      "unit_price": "1.1312",
+      "delivery_date": "2027-06-02",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S07",
+  "received_on": "2027-04-21",
+  "title": null,
+  "tags": [
+    "mixed",
+    "email_pdf",
+    "contradiction",
+    "match",
+    "short_confirmation",
+    "follow_up"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": "283_s07"
+}

@@ -1,0 +1,40 @@
+{
+  "note": "04/05/2027 means 5 April for this supplier but cannot be read safely without knowing that, so a buyer checks it.",
+  "po_number": "4500000138",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "t",
+        "quantity": "17",
+        "unit_price": "956.80",
+        "delivery_date": "06/01/2027"
+      },
+      "quantity": "17",
+      "unit_price": "956.8000",
+      "delivery_date": "2027-06-01",
+      "parts": [],
+      "exceptions": [
+        "ambiguous_date"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S12",
+  "received_on": "2027-04-28",
+  "title": "UK supplier writes the month first",
+  "tags": [
+    "en",
+    "email_pdf",
+    "ambiguous_date",
+    "demo"
+  ],
+  "layout": "letter",
+  "scan_of": null,
+  "follow_up_of": null
+}

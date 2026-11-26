@@ -1,0 +1,20 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000313
+Date: Thu, 22 Apr 2027 15:33:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000313. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1003 | Rapsöl raffiniert | 2.850 kg | 1,4355 EUR je kg | Liefertermin 18.05.
+Pos. 2 | KZ-1005 | Kakaopulver 20-22 % | 4.950 kg | 5,768 EUR je kg | Liefertermin 27.05.2027
+Pos. 3 | KZ-1004 | Backhefe frisch | 1,5 t | 1.843,00 EUR je t | Liefertermin 17.05.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+Mühlenstraße 19, 86150 Augsburg
+Tel. +49 821 5550 210
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 86150 Augsburg, Amtsgericht 86150 Augsburg, HRB 31618

@@ -1,0 +1,71 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000175 - Auftragsbestätigung
+Date: Tue, 30 Mar 2027 16:23:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000175. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1007 - Versandbeutel 250x350
+  Menge: 3.350 Stück
+  Preis: 0,0891 EUR je Stück
+  Liefertermin: 10. Mai 2027
+Pos. 2: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 2.550 Stück
+  Preis: 9,996 EUR je Stück
+  Liefertermin: 19.04.2027
+Pos. 3: SV-1003 - Europalette EPAL
+  Menge: Teillieferung 1: 850 Stück am 21.04.2027; Teillieferung 2: 250 Stück am 26.04.2027
+  Preis: 10,925 EUR je Stück
+Pos. 4: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 2.500 Stück
+  Preis: 0,6433 EUR je Stück
+  Liefertermin: 24.05.2027
+Pos. 5: SV-1002 - Karton 600x400x300 mm
+  Menge: 350 Stück
+  Preis: 1,3905 EUR je Stück
+  Liefertermin: 26.04.2027
+Pos. 6: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 3.700 Stück
+  Preis: 0,4242 EUR je Stück
+  Liefertermin: 17.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Montag, 29. März 2027 14:00
+An: Sonnreuther Verpackungen KG <orders@s03-supplier.example>
+Betreff: Bestellung 4700000175
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4700000175 mit der Bitte um Auftragsbestätigung.
+Pos. 1: SV-1007 - Versandbeutel 250x350
+  Menge: 3.350 Stück
+  Preis: 0,0891 EUR je Stück
+  Liefertermin: 10. Mai 2027
+Pos. 2: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 2.550 Stück
+  Preis: 9,996 EUR je Stück
+  Liefertermin: 19.04.2027
+Pos. 3: SV-1003 - Europalette EPAL
+  Menge: 2.350 Stück
+  Preis: 10,925 EUR je Stück
+  Liefertermin: 21.04.2027
+Pos. 4: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 2.500 Stück
+  Preis: 0,594 EUR je Stück
+  Liefertermin: 24.05.2027
+Pos. 5: SV-1002 - Karton 600x400x300 mm
+  Menge: 350 Stück
+  Preis: 1,3905 EUR je Stück
+  Liefertermin: 26.04.2027
+Pos. 6: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 3.700 Stück
+  Preis: 0,4242 EUR je Stück
+  Liefertermin: 17.05.2027

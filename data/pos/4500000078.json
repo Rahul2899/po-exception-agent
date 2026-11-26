@@ -1,0 +1,62 @@
+{
+  "po_number": "4500000078",
+  "supplier_id": "S08",
+  "po_date": "2027-03-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "9.8000",
+      "currency": "EUR",
+      "requested_date": "2027-04-12",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "1850",
+      "unit": "PCE",
+      "unit_price": "0.4410",
+      "currency": "EUR",
+      "requested_date": "2027-05-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "3150",
+      "unit": "PCE",
+      "unit_price": "6.3860",
+      "currency": "EUR",
+      "requested_date": "2027-05-12",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "300",
+      "unit": "PCE",
+      "unit_price": "11.2700",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "13.7750",
+      "currency": "EUR",
+      "requested_date": "2027-03-24",
+      "criticality": "C"
+    }
+  ]
+}

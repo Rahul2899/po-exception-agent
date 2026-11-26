@@ -1,0 +1,95 @@
+{
+  "note": "An earlier date than requested is recorded and accepted without an alert.",
+  "po_number": "4500000068",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "St.",
+        "quantity": "5.000",
+        "unit_price": "0,0582",
+        "delivery_date": "27.04.2027"
+      },
+      "quantity": "5000",
+      "unit_price": "0.0582",
+      "delivery_date": "2027-04-27",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "St.",
+        "quantity": "1.800",
+        "unit_price": "0,1164",
+        "delivery_date": "19.03.2027"
+      },
+      "quantity": "1800",
+      "unit_price": "0.1164",
+      "delivery_date": "2027-03-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "St.",
+        "quantity": "1.650",
+        "unit_price": "0,5335",
+        "delivery_date": "KW 10"
+      },
+      "quantity": "1650",
+      "unit_price": "0.5335",
+      "delivery_date": "2027-03-08",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "St.",
+        "quantity": "850",
+        "unit_price": "0,266",
+        "delivery_date": "6. April 2027"
+      },
+      "quantity": "850",
+      "unit_price": "0.2660",
+      "delivery_date": "2027-04-06",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S02",
+  "received_on": "2027-02-16",
+  "title": "Supplier delivers earlier",
+  "tags": [
+    "de",
+    "email_pdf",
+    "date_shift",
+    "match",
+    "demo"
+  ],
+  "layout": "list",
+  "scan_of": null,
+  "follow_up_of": null
+}

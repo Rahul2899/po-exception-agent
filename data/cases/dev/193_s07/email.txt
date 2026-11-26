@@ -1,0 +1,16 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000193
+Date: Tue, 13 Apr 2027 09:46:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000193. Wir bestätigen Ihnen folgende Positionen:
+1) VK-1003 Verzinktes Blech DX51 0,8 mm: 3.350 kg, 1,261 EUR je kg, Liefertermin 25.05.
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 3011 Rotterdam, Amtsgericht 3011 Rotterdam, HRB 13893

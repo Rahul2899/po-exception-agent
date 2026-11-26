@@ -1,0 +1,21 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000291
+Date: Tue, 20 Apr 2027 16:59:00 +0100
+Dear Sir or Madam,
+
+vielen Dank für Ihre Bestellung 4700000291. Wir bestätigen Ihnen folgende Positionen:
+1) BF-1002 Rapeseed oil refined: 3,400 kg, 1.45 EUR je kg, Liefertermin 19.05.2027
+2) BF-1004 Baker's yeast fresh: 1,600 kg, 1.862 EUR je kg, Liefertermin 3. Juni 2027
+3) BF-1007 Wheat flour type 550 bulk: 14 t, 607.70 EUR je t, Liefertermin 24.05.2027
+4) BF-1005 Cocoa powder 20-22 %: 3,800 kg, 5.376 EUR je kg, Liefertermin 20.05.2027
+5) BF-1001 Sugar fine: 4,600 kg, 0.8075 EUR je kg, Liefertermin 28.05.2027
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+ul. Portowa 7, 80-001 Gdansk
+Tel. +48 58 555 03 41
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

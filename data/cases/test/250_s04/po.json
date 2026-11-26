@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000250",
+  "supplier_id": "S04",
+  "po_date": "2027-04-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "1200",
+      "unit": "KG",
+      "unit_price": "0.6448",
+      "currency": "EUR",
+      "requested_date": "2027-05-13",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "600",
+      "unit": "KG",
+      "unit_price": "9.9960",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "B"
+    }
+  ]
+}

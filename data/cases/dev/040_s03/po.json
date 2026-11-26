@@ -1,0 +1,62 @@
+{
+  "po_number": "4600000040",
+  "supplier_id": "S03",
+  "po_date": "2027-03-04",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "1700",
+      "unit": "PCE",
+      "unit_price": "9.6040",
+      "currency": "EUR",
+      "requested_date": "2027-04-06",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "1050",
+      "unit": "PCE",
+      "unit_price": "0.8500",
+      "currency": "EUR",
+      "requested_date": "2027-04-06",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "2500",
+      "unit": "PCE",
+      "unit_price": "14.5000",
+      "currency": "EUR",
+      "requested_date": "2027-04-09",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "2450",
+      "unit": "PCE",
+      "unit_price": "0.0945",
+      "currency": "EUR",
+      "requested_date": "2027-04-28",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "3050",
+      "unit": "PCE",
+      "unit_price": "1.3770",
+      "currency": "EUR",
+      "requested_date": "2027-04-27",
+      "criticality": "B"
+    }
+  ]
+}

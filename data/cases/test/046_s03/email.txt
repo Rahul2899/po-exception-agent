@@ -1,0 +1,23 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000046 - Auftragsbestätigung
+Date: Mon, 8 Mar 2027 11:59:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000046. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 4.150 Stück
+  Preis: 0,4116 EUR je Stück
+  Liefertermin: 15.04.2027
+Pos. 20: SV-1002 - Karton 600x400x300 mm
+  Menge: 2.100 Stück
+  Preis: 1,3095 EUR je Stück
+  Liefertermin: 26.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

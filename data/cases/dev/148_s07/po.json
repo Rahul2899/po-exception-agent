@@ -1,0 +1,18 @@
+{
+  "po_number": "4600000148",
+  "supplier_id": "S07",
+  "po_date": "2027-03-31",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M002",
+      "description": "Stahlblech DC01 1,5 mm",
+      "quantity": "2250",
+      "unit": "KG",
+      "unit_price": "1.0976",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "A"
+    }
+  ]
+}

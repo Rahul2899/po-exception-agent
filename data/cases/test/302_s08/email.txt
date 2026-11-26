@@ -1,0 +1,20 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000302
+Date: Wed, 21 Apr 2027 17:28:00 +0100
+Hello,
+
+Thank you for your order no. 4700000302. We are pleased to confirm the following:
+Pos. 1 | ZP-1007 | Edge protector 50x50x1000 | 1,150 pc | EUR 0.4284 per pc | delivery CW 22
+Pos. 2 | ZP-1001 | Carton 600x400x300 mm | 950 pc | EUR 1.3095 per pc | delivery 11 June 2027
+Pos. 3 | ZP-1002 | EUR pallet EPAL | 50 pc | EUR 11.27 per pc | delivery 17.05.2027
+The detailed confirmation is attached.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+Industrieweg 3, 1013 Amsterdam
+Tel. +31 20 5550 456
+--
+This message and any attachments are confidential and intended only for the addressee.

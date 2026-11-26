@@ -1,0 +1,95 @@
+{
+  "po_number": "4600000240",
+  "supplier_id": "S04",
+  "po_date": "2027-04-20",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "5",
+      "unit": "TNE",
+      "unit_price": "590.0000",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "600",
+      "unit": "KG",
+      "unit_price": "0.6076",
+      "currency": "EUR",
+      "requested_date": "2027-05-26",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "3250",
+      "unit": "KG",
+      "unit_price": "1.8810",
+      "currency": "EUR",
+      "requested_date": "2027-06-08",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "3500",
+      "unit": "KG",
+      "unit_price": "5.6560",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "550",
+      "unit": "KG",
+      "unit_price": "0.8075",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1200",
+      "unit": "KG",
+      "unit_price": "1.5225",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4500",
+      "unit": "KG",
+      "unit_price": "3.2640",
+      "currency": "EUR",
+      "requested_date": "2027-06-04",
+      "criticality": "B"
+    },
+    {
+      "line_no": 8,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "1050",
+      "unit": "KG",
+      "unit_price": "10.0940",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    }
+  ]
+}

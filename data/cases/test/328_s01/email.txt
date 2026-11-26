@@ -1,0 +1,19 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000328
+Date: Mon, 26 Apr 2027 12:40:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000328. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 3.950 kg | 1,287 EUR je kg | Liefertermin 13.05.2027
+Pos. 2 | VS-1004 | Warmband S235JR 3,0 mm | 19 t | Liefertermin 31.05.2027
+Pos. 3 | VS-1001 | Stahlblech DC01 1,0 mm | 350 kg | 1,1845 EUR je kg | Liefertermin 4. Juni 2027
+Pos. 4 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | Teillieferung 1: 350 kg am 24.05.2027; Teillieferung 2: 4.300 kg am 2. Juni 2027 | 3,484 EUR je kg
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 28217 Bremen, Amtsgericht 28217 Bremen, HRB 64139

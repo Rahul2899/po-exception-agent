@@ -1,0 +1,17 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000164
+Date: Mon, 29 Mar 2027 10:28:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000164. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1001 | SECHSKANTSCHRAUBE M8X40 A2 | 2.050 St. | 0,3264 EUR je St. | Liefertermin 5. Mai 2027
+Pos. 2 | HV-1002 | SECHSKANTSCHRAUBE M10X50 A2 | 3.250 St. | 0,561 EUR je St. | Liefertermin 19.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

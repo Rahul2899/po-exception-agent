@@ -1,0 +1,92 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000178",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "unit_price": "3.298",
+        "delivery_date": "10 May 2027"
+      },
+      "quantity": null,
+      "unit_price": "3.2980",
+      "delivery_date": "2027-05-10",
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3800",
+        "unit_price": "2.976"
+      },
+      "quantity": "3800",
+      "unit_price": "2.9760",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4650",
+        "unit_price": "1.248",
+        "delivery_date": "11 May 2027"
+      },
+      "quantity": "4650",
+      "unit_price": "1.2480",
+      "delivery_date": "2027-05-11",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "t",
+        "quantity": "19",
+        "unit_price": "787.80",
+        "delivery_date": "31.05."
+      },
+      "quantity": "19",
+      "unit_price": "787.8000",
+      "delivery_date": "2027-05-31",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S09",
+  "received_on": "2027-04-09",
+  "title": null,
+  "tags": [
+    "en",
+    "cover_pdf",
+    "match",
+    "missing_info"
+  ],
+  "layout": "table",
+  "scan_of": null,
+  "follow_up_of": null
+}

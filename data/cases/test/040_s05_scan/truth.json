@@ -1,0 +1,95 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000039",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "4.600",
+        "unit_price": "0,2142",
+        "delivery_date": "19.04.2027"
+      },
+      "quantity": "4600",
+      "unit_price": "0.2142",
+      "delivery_date": "2027-04-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "900",
+        "unit_price": "0,0606",
+        "delivery_date": "26.04.2027"
+      },
+      "quantity": "900",
+      "unit_price": "0.0606",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "1.350",
+        "unit_price": "0,0891",
+        "delivery_date": "27. April 2027"
+      },
+      "quantity": "1350",
+      "unit_price": "0.0891",
+      "delivery_date": "2027-04-27",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "4.300",
+        "unit_price": "0,0202",
+        "delivery_date": "2. April 2027"
+      },
+      "quantity": "4300",
+      "unit_price": "0.0202",
+      "delivery_date": "2027-04-02",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S05",
+  "received_on": "2027-03-05",
+  "title": null,
+  "tags": [
+    "de",
+    "cover_pdf",
+    "match",
+    "reorder",
+    "scan"
+  ],
+  "layout": "table",
+  "scan_of": "039_s05",
+  "follow_up_of": null
+}

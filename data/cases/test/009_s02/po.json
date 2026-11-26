@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000009",
+  "supplier_id": "S02",
+  "po_date": "2027-02-25",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "2200",
+      "unit": "PCE",
+      "unit_price": "0.2142",
+      "currency": "EUR",
+      "requested_date": "2027-03-26",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "500",
+      "unit": "PCE",
+      "unit_price": "0.5280",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M014",
+      "description": "Sechskantschraube M12x60 8.8 verzinkt",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "0.2744",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "C"
+    }
+  ]
+}

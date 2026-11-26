@@ -1,0 +1,32 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: WG: AB zu Ihrer Bestellung 4600000061
+Date: Mon, 15 Mar 2027 08:05:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Kellerbauer Zutaten GmbH zu Bestellung 4600000061 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Lena
+
+-------- Weitergeleitete Nachricht --------
+Von: Klaus Kellerbauer <orders@s04-supplier.example>
+Gesendet: Montag, 15. März 2027 08:05
+An: purchasing@buyer.example
+Betreff: AB zu Ihrer Bestellung 4600000061
+
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000061. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1004 | Backhefe frisch | 1.250 kg | 1,881 EUR je kg | Liefertermin 26.04.2027
+Pos. 2 | KZ-1001 | Weizenmehl Type 550 | 3.750 kg | 0,6448 EUR je kg | Liefertermin 23.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+Mühlenstraße 19, 86150 Augsburg
+Tel. +49 821 5550 210
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

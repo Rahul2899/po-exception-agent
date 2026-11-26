@@ -1,0 +1,17 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4700000372
+Date: Tue, 4 May 2027 16:39:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000372. We are pleased to confirm the following:
+Pos. 1 | ZP-1005 | Bubble wrap 1.2 m | 2,950 pc | EUR 14.355 per pc | delivery 21.06.2027
+Pos. 2 | ZP-1001 | Carton 600x400x300 mm | 3,600 pc | EUR 1.2825 per pc | delivery 27.05.2027
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 1013 Amsterdam, company no. 78724

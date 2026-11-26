@@ -1,0 +1,38 @@
+From: orders@s10-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000119 - confirmation
+Date: Fri, 19 Mar 2027 10:33:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000119. We are pleased to confirm the following:
+1) BF-1001 Sugar fine: 1,050 kg, EUR 0.884 per kg, delivery 5 May 2027
+2) BF-1006 Skimmed milk powder: 700 kg, EUR 3.536 per kg, delivery 22.04.2027
+3) BF-1004 Baker's yeast fresh: 4,950 kg, EUR 1.843 per kg, delivery 6 May 2027
+4) BF-1007 Wheat flour type 550 bulk: 20 t, EUR 584.10 per t, delivery 3 May 2027
+5) BF-1003 Table salt: 2,550 kg, EUR 0.294 per kg, delivery 8 April 2027
+6) BF-1005 Cocoa powder 20-22 %: 100 kg, EUR 5.3849 per kg, delivery 10 May 2027
+7) BF-1002 Rapeseed oil refined: Part 1: 150 kg on 16.04.2027; Part 2: 350 kg on 22.04.2027, EUR 1.4065 per kg
+
+Best regards,
+Marta Nowak
+Order Desk
+Baltica Foods Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 80-001 Gdansk, company no. 17209
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Thursday, March 18, 2027 02:00 PM
+To: Baltica Foods Sp. z o.o. <orders@s10-supplier.example>
+Subject: Purchase order 4700000119
+
+Dear Sir or Madam,
+
+please find our order 4700000119 below, kindly send your order confirmation.
+1) BF-1001 Sugar fine: 1,050 kg, EUR 0.884 per kg, delivery 5 May 2027
+2) BF-1006 Skimmed milk powder: 700 kg, EUR 3.536 per kg, delivery 22.04.2027
+3) BF-1004 Baker's yeast fresh: 4,950 kg, EUR 1.843 per kg, delivery 6 May 2027
+4) BF-1007 Wheat flour type 550 bulk: 20 t, EUR 584.10 per t, delivery 3 May 2027
+5) BF-1003 Table salt: 2,550 kg, EUR 0.294 per kg, delivery 8 April 2027
+6) BF-1005 Cocoa powder 20-22 %: 100 kg, EUR 5.432 per kg, delivery 10 May 2027
+7) BF-1002 Rapeseed oil refined: 1,000 kg, EUR 1.4065 per kg, delivery 19.04.2027

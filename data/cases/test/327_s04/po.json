@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000327",
+  "supplier_id": "S04",
+  "po_date": "2027-04-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "2800",
+      "unit": "KG",
+      "unit_price": "1.4645",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "3150",
+      "unit": "KG",
+      "unit_price": "3.5020",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "B"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000337
+Date: Tue, 27 Apr 2027 16:33:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000337. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10 | VS-1001 | Stahlblech DC01 1,0 mm | 2.100 kg | 1,173 EUR je kg | Liefertermin 24.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+Hafenallee 31, 28217 Bremen
+Tel. +49 421 5550 120
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

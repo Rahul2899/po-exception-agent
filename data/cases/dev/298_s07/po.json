@@ -1,0 +1,29 @@
+{
+  "po_number": "4600000298",
+  "supplier_id": "S07",
+  "po_date": "2027-05-06",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M008",
+      "description": "Aluminiumblech EN AW-5754 2,0 mm",
+      "quantity": "3600",
+      "unit": "KG",
+      "unit_price": "3.1310",
+      "currency": "EUR",
+      "requested_date": "2027-06-28",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M003",
+      "description": "Stahlblech DC04 2,0 mm",
+      "quantity": "200",
+      "unit": "KG",
+      "unit_price": "1.2360",
+      "currency": "EUR",
+      "requested_date": "2027-06-18",
+      "criticality": "B"
+    }
+  ]
+}

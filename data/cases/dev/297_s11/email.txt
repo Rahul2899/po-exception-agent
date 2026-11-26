@@ -1,0 +1,17 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4600000297 - confirmation
+Date: Fri, 7 May 2027 10:32:00 +0100
+Hello,
+
+Thank you for your order no. 4600000297. We are pleased to confirm the following:
+Pos. 1 | AP-1005 | WASHER M10 ZINC-PLATED | 4,350 pc | GBP 2.00 per 100 pc | delivery June 10, 2027
+Pos. 2 | AP-1002 | HEX BOLT M10X50 A2 | 2,000 pc | GBP 52.80 per 100 pc | delivery 05/27/2027
+Pos. 3 | AP-1003 | HEX NUT M8 A2 | 200 pc | GBP 9.45 per 100 pc | delivery 06/14/2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.

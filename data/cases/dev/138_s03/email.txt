@@ -1,0 +1,50 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Auftragsbestätigung zu Ihrer Bestellung 4600000138
+Date: Wed, 31 Mar 2027 09:26:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Sonnreuther Verpackungen KG zu Bestellung 4600000138 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Lena
+
+-------- Weitergeleitete Nachricht --------
+Von: Monika Sonnreuther <orders@s03-supplier.example>
+Gesendet: Mittwoch, 31. März 2027 09:26
+An: purchasing@buyer.example
+Betreff: Auftragsbestätigung zu Ihrer Bestellung 4600000138
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000138. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1007 - Versandbeutel 250x350
+  Menge: 4600 Stück
+  Preis: 0,0864 EUR je Stück
+  Liefertermin: 24.05.2027
+Pos. 2: SV-1003 - Europalette EPAL
+  Menge: 1750 Stück
+  Preis: 11,96 EUR je Stück
+  Liefertermin: 3. Mai 2027
+Pos. 3: SV-1002 - Karton 600x400x300 mm
+  Menge: 1450 Stück
+  Preis: 1,3365 EUR je Stück
+  Liefertermin: 26.04.2027
+Pos. 4: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 2350 Stück
+  Preis: 10,29 EUR je Stück
+  Liefertermin: 26.04.2027
+Pos. 5: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 2350 Stück
+  Preis: 0,399 EUR je Stück
+  Liefertermin: 24. Mai 2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 93055 Regensburg, Amtsgericht 93055 Regensburg, HRB 17654

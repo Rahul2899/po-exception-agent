@@ -1,0 +1,40 @@
+{
+  "note": "The PO number in the document does not exist in our system, so a human must identify it.",
+  "po_number": "4500001777",
+  "po_found": false,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "2.800",
+        "unit_price": "53,35",
+        "delivery_date": "31. März 2027"
+      },
+      "quantity": "2800",
+      "unit_price": "0.5335",
+      "delivery_date": "2027-03-31",
+      "parts": [],
+      "exceptions": [
+        "unmatched_line"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S05",
+  "received_on": "2027-03-15",
+  "title": "Confirmation for a PO we do not have",
+  "tags": [
+    "de",
+    "email_pdf",
+    "unmatched_line",
+    "demo"
+  ],
+  "layout": "table",
+  "scan_of": null,
+  "follow_up_of": null
+}

@@ -1,0 +1,60 @@
+{
+  "note": "A colleague forwards the supplier mail with the PDF; the price is 7% above the order, so a buyer decides.",
+  "po_number": "4500000039",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.650",
+        "unit_price": "6,2859",
+        "delivery_date": "7. Mai 2027"
+      },
+      "quantity": "1650",
+      "unit_price": "6.2859",
+      "delivery_date": "2027-05-07",
+      "parts": [],
+      "exceptions": [
+        "price_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4.350",
+        "unit_price": "1,919",
+        "delivery_date": "5. April 2027"
+      },
+      "quantity": "4350",
+      "unit_price": "1.9190",
+      "delivery_date": "2027-04-05",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S04",
+  "received_on": "2027-03-17",
+  "title": "Forward from a colleague",
+  "tags": [
+    "de",
+    "cover_pdf",
+    "match",
+    "price_change",
+    "forward",
+    "demo"
+  ],
+  "layout": "letter",
+  "scan_of": null,
+  "follow_up_of": null
+}

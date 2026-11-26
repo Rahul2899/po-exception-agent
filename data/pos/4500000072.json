@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000072",
+  "supplier_id": "S03",
+  "po_date": "2027-03-26",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "12.0750",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "4600",
+      "unit": "PCE",
+      "unit_price": "0.4200",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "C"
+    }
+  ]
+}

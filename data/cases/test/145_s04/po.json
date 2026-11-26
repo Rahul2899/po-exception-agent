@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000145",
+  "supplier_id": "S04",
+  "po_date": "2027-03-19",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1250",
+      "unit": "KG",
+      "unit_price": "1.4790",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "2100",
+      "unit": "KG",
+      "unit_price": "9.8000",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "450",
+      "unit": "KG",
+      "unit_price": "3.4680",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "3100",
+      "unit": "KG",
+      "unit_price": "1.9380",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "A"
+    }
+  ]
+}

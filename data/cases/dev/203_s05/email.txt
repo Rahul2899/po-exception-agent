@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000203 - Auftragsbestätigung
+Date: Thu, 15 Apr 2027 08:55:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000203. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1006 | Zylinderschraube M6 x 20 A2 | 3.350 Stk | 0,2205 EUR je Stk | Liefertermin 10. Mai 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 6020 Innsbruck, Amtsgericht 6020 Innsbruck, HRB 85151

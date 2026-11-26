@@ -1,0 +1,93 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000115",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2650",
+        "unit_price": "1.3635",
+        "delivery_date": "26 April 2027"
+      },
+      "quantity": "2650",
+      "unit_price": "1.3635",
+      "delivery_date": "2027-04-26",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2300",
+        "unit_price": "0.0882",
+        "delivery_date": "3 May 2027"
+      },
+      "quantity": "2300",
+      "unit_price": "0.0882",
+      "delivery_date": "2027-05-03",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "unit_price": "6.014",
+        "quantity_1": "400",
+        "delivery_date_1": "19.04.2027",
+        "quantity_2": "2650",
+        "delivery_date_2": "21.04.2027",
+        "quantity_3": "700",
+        "delivery_date_3": "21.04.2027"
+      },
+      "quantity": "3750",
+      "unit_price": "6.0140",
+      "delivery_date": null,
+      "parts": [
+        {
+          "quantity": "400",
+          "delivery_date": "2027-04-19"
+        },
+        {
+          "quantity": "2650",
+          "delivery_date": "2027-04-21"
+        },
+        {
+          "quantity": "700",
+          "delivery_date": "2027-04-21"
+        }
+      ],
+      "exceptions": [
+        "split_delivery"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-03-25",
+  "title": null,
+  "tags": [
+    "en",
+    "email",
+    "match",
+    "split_delivery"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

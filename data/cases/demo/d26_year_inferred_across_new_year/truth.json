@@ -1,0 +1,40 @@
+{
+  "note": "'14.01.' on a PO dated in December means January of the next year.",
+  "po_number": "4500090026",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4.000",
+        "unit_price": "5,60",
+        "delivery_date": "14.01."
+      },
+      "quantity": "4000",
+      "unit_price": "5.6000",
+      "delivery_date": "2028-01-14",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S04",
+  "received_on": "2027-12-06",
+  "title": "Delivery date without a year after New Year",
+  "tags": [
+    "de",
+    "email",
+    "match",
+    "demo"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

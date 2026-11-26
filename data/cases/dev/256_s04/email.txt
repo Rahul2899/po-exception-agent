@@ -1,0 +1,23 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000256 - Auftragsbestätigung
+Date: Wed, 28 Apr 2027 13:40:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000256. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1002 | Zucker fein | 1.550 kg | 0,867 EUR je kg | Liefertermin 3. Juni 2027
+Pos. 2 | KZ-1005 | Kakaopulver 20-22 % | 1.700 kg | 5,824 EUR je kg | Liefertermin 2. Juni 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 25.04.2027 um 09:14 schrieb Klaus Kellerbauer <orders@s04-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | KZ-1002 | Zucker fein | 1.550 kg | 0,9104 EUR je kg | Liefertermin 15.06.2027
+> Pos. 2 | KZ-1005 | Kakaopulver 20-22 % | 1.700 kg | 6,1152 EUR je kg | Liefertermin 14.06.2027

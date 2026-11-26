@@ -1,0 +1,73 @@
+{
+  "po_number": "4700000375",
+  "supplier_id": "S10",
+  "po_date": "2027-04-29",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "4150",
+      "unit": "KG",
+      "unit_price": "1.4065",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M035",
+      "description": "Speisesalz",
+      "quantity": "3400",
+      "unit": "KG",
+      "unit_price": "0.2850",
+      "currency": "EUR",
+      "requested_date": "2027-06-21",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "27",
+      "unit": "TNE",
+      "unit_price": "572.3000",
+      "currency": "EUR",
+      "requested_date": "2027-05-20",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "1000",
+      "unit": "KG",
+      "unit_price": "3.3660",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "1500",
+      "unit": "KG",
+      "unit_price": "0.8670",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "2900",
+      "unit": "KG",
+      "unit_price": "5.4320",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "note": "A formal letter layout with totals and payment terms around the facts; all lines match.",
+  "po_number": "4500000026",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "2,250",
+        "unit_price": "11.385",
+        "delivery_date": "23.03.2027"
+      },
+      "quantity": "2250",
+      "unit_price": "11.3850",
+      "delivery_date": "2027-03-23",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "200",
+        "unit_price": "10.29",
+        "delivery_date": "25.03.2027"
+      },
+      "quantity": "200",
+      "unit_price": "10.2900",
+      "delivery_date": "2027-03-25",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-03-03",
+  "title": "English letter-style confirmation",
+  "tags": [
+    "en",
+    "cover_pdf",
+    "match",
+    "demo"
+  ],
+  "layout": "letter",
+  "scan_of": null,
+  "follow_up_of": null
+}

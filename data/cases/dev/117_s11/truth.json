@@ -1,0 +1,75 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000117",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "pc",
+        "quantity": "4,750",
+        "unit_price": "10.78",
+        "delivery_date": "May 7, 2027"
+      },
+      "quantity": "4750",
+      "unit_price": "0.1078",
+      "delivery_date": "2027-05-07",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "pc",
+        "quantity": "3,500",
+        "unit_price": "19.95",
+        "delivery_date": "04/30/2027"
+      },
+      "quantity": "3500",
+      "unit_price": "0.1995",
+      "delivery_date": "2027-04-30",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "pc",
+        "quantity": "3,550",
+        "unit_price": "55.00",
+        "delivery_date": "May 6, 2027"
+      },
+      "quantity": "3550",
+      "unit_price": "0.5500",
+      "delivery_date": "2027-05-06",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S11",
+  "received_on": "2027-03-26",
+  "title": null,
+  "tags": [
+    "en",
+    "cover_pdf",
+    "match"
+  ],
+  "layout": "two_column",
+  "scan_of": null,
+  "follow_up_of": null
+}

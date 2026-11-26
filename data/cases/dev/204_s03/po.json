@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000204",
+  "supplier_id": "S03",
+  "po_date": "2027-04-13",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M023",
+      "description": "Karton 400x300x200 mm",
+      "quantity": "1950",
+      "unit": "PCE",
+      "unit_price": "0.8415",
+      "currency": "EUR",
+      "requested_date": "2027-06-03",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "5000",
+      "unit": "PCE",
+      "unit_price": "14.7900",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "100",
+      "unit": "PCE",
+      "unit_price": "0.0855",
+      "currency": "EUR",
+      "requested_date": "2027-05-28",
+      "criticality": "C"
+    }
+  ]
+}

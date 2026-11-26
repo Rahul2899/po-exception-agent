@@ -1,0 +1,15 @@
+From: orders@s07-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4700000310 - Auftragsbestätigung
+Date: Thu, 22 Apr 2027 12:36:00 +0100
+Sehr geehrte Damen und Herren,
+
+Thank you for your order no. 4700000310. We are pleased to confirm the following:
+Please see attachment.
+
+Mit freundlichen Grüßen
+Pieter de Vries
+Verkauf
+Van der Kolk Staalhandel B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

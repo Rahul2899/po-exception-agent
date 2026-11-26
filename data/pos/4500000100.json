@@ -1,0 +1,51 @@
+{
+  "po_number": "4500000100",
+  "supplier_id": "S11",
+  "po_date": "2027-03-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M018",
+      "description": "Unterlegscheibe M10 verzinkt",
+      "quantity": "1750",
+      "unit": "PCE",
+      "unit_price": "0.0192",
+      "currency": "GBP",
+      "requested_date": "2027-04-08",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "2600",
+      "unit": "PCE",
+      "unit_price": "0.0918",
+      "currency": "GBP",
+      "requested_date": "2027-04-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M012",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "1200",
+      "unit": "PCE",
+      "unit_price": "0.1122",
+      "currency": "GBP",
+      "requested_date": "2027-05-20",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "2400",
+      "unit": "PCE",
+      "unit_price": "0.0721",
+      "currency": "GBP",
+      "requested_date": "2027-03-29",
+      "criticality": "C"
+    }
+  ]
+}

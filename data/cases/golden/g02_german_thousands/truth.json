@@ -1,0 +1,75 @@
+{
+  "note": "'1.250 Stk' from a German-writing supplier means 1,250 pieces, not 1.25. The decimal commas elsewhere in the document (0,2058) show the German number format. Note: this supplier would normally quote per 100 pieces; case 08 covers that.",
+  "po_number": "4500000042",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "800",
+        "unit": "Stk",
+        "unit_price": "0,5665",
+        "delivery_date": "18.05.2027"
+      },
+      "quantity": "800",
+      "unit_price": "0.5665",
+      "delivery_date": "2027-05-18",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "1.250",
+        "unit": "Stk",
+        "unit_price": "0,2058",
+        "delivery_date": "20.05.2027"
+      },
+      "quantity": "1250",
+      "unit_price": "0.2058",
+      "delivery_date": "2027-05-20",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "quantity": "1.800",
+        "unit": "Stk",
+        "unit_price": "1,976",
+        "delivery_date": "30.04.2027"
+      },
+      "quantity": "1800",
+      "unit_price": "1.9760",
+      "delivery_date": "2027-04-30",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "quantity": "1.850",
+        "unit": "Stk",
+        "unit_price": "0,0864",
+        "delivery_date": "24.03.2027"
+      },
+      "quantity": "1850",
+      "unit_price": "0.0864",
+      "delivery_date": "2027-03-24",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "auto_accept"
+}

@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000077",
+  "supplier_id": "S05",
+  "po_date": "2027-03-11",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "2300",
+      "unit": "PCE",
+      "unit_price": "0.2037",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "4300",
+      "unit": "PCE",
+      "unit_price": "0.0945",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "B"
+    }
+  ]
+}

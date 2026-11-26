@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000216
+Date: Tue, 6 Apr 2027 16:06:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000216. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1007 | Blechschraube 4,8 x 25 A2 | 3.100 Stk | 7,14 EUR je 100 Stk | Liefertermin 17.05.2027
+Pos. 2 | AM-1003 | Sechskantmutter M8 A2 | 300 Stk | 9,45 EUR je 100 Stk | Liefertermin 28. April 2027
+Pos. 3 | AM-1008 | Gewindestange M8 x 1000 8.8 | 650 Stk | 195,70 EUR je 100 Stk | Liefertermin 24.05.2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

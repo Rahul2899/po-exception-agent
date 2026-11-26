@@ -1,0 +1,30 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000244
+Date: Mon, 26 Apr 2027 15:19:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000244. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: Thornbury BS35 2AA, company no. 97144
+
+On 23 Apr 2027 at 09:14, Helen Thornbury <orders@s12-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1: TW-1001 - Steel sheet DC04 2.0 mm
+>   Quantity: 2,200 kg
+>   Price: GBP 1.2348 per kg
+>   delivery: June 11, 2027
+> Pos. 2: TW-1004 - Cold-rolled strip DC01 0.5 mm
+>   Quantity: 14 t
+>   Price: GBP 975.66 per t
+>   delivery: June 9, 2027

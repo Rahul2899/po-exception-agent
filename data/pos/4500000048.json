@@ -1,0 +1,40 @@
+{
+  "po_number": "4500000048",
+  "supplier_id": "S10",
+  "po_date": "2027-02-09",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "4400",
+      "unit": "KG",
+      "unit_price": "0.8840",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "19",
+      "unit": "TNE",
+      "unit_price": "613.6000",
+      "currency": "EUR",
+      "requested_date": "2027-03-02",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "3100",
+      "unit": "KG",
+      "unit_price": "1.4935",
+      "currency": "EUR",
+      "requested_date": "2027-05-13",
+      "criticality": "B"
+    }
+  ]
+}

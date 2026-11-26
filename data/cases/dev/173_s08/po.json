@@ -1,0 +1,62 @@
+{
+  "po_number": "4600000173",
+  "supplier_id": "S08",
+  "po_date": "2027-04-06",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "2800",
+      "unit": "PCE",
+      "unit_price": "0.4158",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "1550",
+      "unit": "PCE",
+      "unit_price": "6.3860",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "4300",
+      "unit": "PCE",
+      "unit_price": "0.0855",
+      "currency": "EUR",
+      "requested_date": "2027-05-19",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "1150",
+      "unit": "PCE",
+      "unit_price": "14.5000",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "C"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "4800",
+      "unit": "PCE",
+      "unit_price": "12.0750",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "A"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "po_number": "4700000349",
+  "supplier_id": "S04",
+  "po_date": "2027-04-26",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1950",
+      "unit": "KG",
+      "unit_price": "1.5225",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "40",
+      "unit": "TNE",
+      "unit_price": "572.3000",
+      "currency": "EUR",
+      "requested_date": "2027-06-04",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "2200",
+      "unit": "KG",
+      "unit_price": "9.8980",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "3750",
+      "unit": "KG",
+      "unit_price": "0.6448",
+      "currency": "EUR",
+      "requested_date": "2027-06-04",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "3800",
+      "unit": "KG",
+      "unit_price": "0.8840",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "A"
+    }
+  ]
+}

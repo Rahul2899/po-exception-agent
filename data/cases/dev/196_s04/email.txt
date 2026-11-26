@@ -1,0 +1,22 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000196
+Date: Wed, 14 Apr 2027 16:25:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000196. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1002 | Zucker fein | 850 kg | 0,8925 EUR je kg | Liefertermin 10. Mai 2027
+Pos. 2 | KZ-1006 | Haselnusskerne ganz | 4.100 kg | 9,31 EUR je kg | Liefertermin 18.05.
+Pos. 3 | KZ-1005 | Kakaopuver 20-22 % | 3.300 kg | 5,32 EUR je kg | Liefertermin 21.05.2027
+Pos. 4 | KZ-1004 | Backhefe frisch | 400 kg | 1,824 EUR je kg | Liefertermin 2. Juni 2027
+Pos. 5 | KZ-1008 | Weizenmehl Type 550 lose | 14 t | 607,70 EUR je t | Liefertermin 25.05.2027
+Pos. 6 | KZ-1003 | Rapsöl raffiniert | 1.150 kg | 1,421 EUR je kg | Liefertermin 13.05.2027
+Pos. 7 | KZ-1001 | Weizenmehl Type 550 | 2.850 kg | 0,6138 EUR je kg | Liefertermin 31.05.2027
+Pos. 8 | KZ-1007 | Magermilchpulver | 650 kg | 3,332 EUR je kg | Liefertermin 31.05.2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

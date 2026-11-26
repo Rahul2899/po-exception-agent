@@ -1,0 +1,17 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000225
+Date: Wed, 21 Apr 2027 15:31:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000225. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1003 | Sechskantmutter M8 A2 | 3.400 Stk | 8,82 EUR je 100 Stk | Liefertermin 9. Juni 2027
+Pos. 2 | AM-1005 | Unterlegscheibe M10 verzinkt | 2.200 Stk | 1,92 EUR je 100 Stk | Liefertermin 16.06.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

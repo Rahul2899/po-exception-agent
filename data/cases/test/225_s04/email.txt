@@ -1,0 +1,40 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Bestellung 4700000225 - Auftragsbestätigung
+Date: Wed, 7 Apr 2027 15:26:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Kellerbauer Zutaten GmbH zu Bestellung 4700000225 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Lena
+
+-------- Weitergeleitete Nachricht --------
+Von: Klaus Kellerbauer <orders@s04-supplier.example>
+Gesendet: Mittwoch, 7. April 2027 15:26
+An: purchasing@buyer.example
+Betreff: Bestellung 4700000225 - Auftragsbestätigung
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000225. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1005 | Kakaopulver 20-22 % | 1.450 kg | 5,544 EUR je kg | Liefertermin 25.05.2027
+Pos. 2 | KZ-1001 | Weizenmehl Type 550 | 3.550 kg | 0,6386 EUR je kg | Liefertermin 18.05.2027
+Pos. 3 | KZ-1003 | Rapsöl raffiniert | 2.850 kg | 1,4935 EUR je kg | Liefertermin 30.04.2027
+Pos. 4 | KZ-1004 | Backhefe frisch | 3.700 kg | 1,957 EUR je kg | Liefertermin 20.05.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 04.04.2027 um 09:14 schrieb Klaus Kellerbauer <orders@s04-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | KZ-1005 | Kakaopulver 20-22 % | 1.450 kg | 5,8212 EUR je kg | Liefertermin 4. Juni 2027
+> Pos. 2 | KZ-1001 | Weizenmehl Type 550 | 3.550 kg | 0,6705 EUR je kg | Liefertermin 28.05.2027
+> Pos. 3 | KZ-1003 | Rapsöl raffiniert | 2.850 kg | 1,5682 EUR je kg | Liefertermin 12. Mai 2027
+> Pos. 4 | KZ-1004 | Backhefe frisch | 3.700 kg | 2,0548 EUR je kg | Liefertermin 1. Juni 2027

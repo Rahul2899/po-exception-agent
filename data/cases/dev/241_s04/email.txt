@@ -1,0 +1,21 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000241 - Auftragsbestätigung
+Date: Mon, 26 Apr 2027 10:53:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000241. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 23.04.2027 um 09:14 schrieb Klaus Kellerbauer <orders@s04-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | KZ-1008 | Weizenmehl Type 550 lose | 12 t | 631,89 EUR je t | Liefertermin 16.06.2027
+> Pos. 2 | KZ-1002 | Zucker fein | 4.950 kg | 0,8657 EUR je kg | Liefertermin 17.06.2027

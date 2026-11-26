@@ -1,0 +1,22 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000220 - confirmation
+Date: Wed, 7 Apr 2027 14:36:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000220. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+On 4 Apr 2027 at 09:14, Anna Wojcik <orders@s09-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 2,500 kg | EUR 3.5343 per kg | delivery 3 June 2027
+> Pos. 2 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | 2,700 kg | EUR 3.1574 per kg | delivery 20.05.2027
+> Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 4,300 kg | EUR 1.3104 per kg | delivery 27 May 2027

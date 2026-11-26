@@ -1,0 +1,37 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000142
+Date: Thu, 1 Apr 2027 09:21:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000142. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1007 - Versandbeutel 250x350
+  Menge: 750 Stück
+  Preis: 0,0882 EUR je Stück
+  Liefertermin: 20.05.2027
+Pos. 2: SV-1002 - Karton 600x400x300 mm
+  Menge: 2.450 Stück
+  Preis: 1,2825 EUR je Stück
+  Liefertermin: 16.04.2027
+Pos. 3: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 600 Stück
+  Preis: 9,996 EUR je Stück
+  Liefertermin: 19.04.2027
+Pos. 4: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 1.350 Stück
+  Preis: 0,4368 EUR je Stück
+  Liefertermin: 20.05.2027
+Pos. 5: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: 500 Stück
+  Preis: 14,50 EUR je Stück
+  Liefertermin: 7. Mai 2027
+Pos. 6: SV-1001 - Karton 400x300x200 mm
+  Menge: 4.000 Stück
+  Preis: 0,8755 EUR je Stück
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

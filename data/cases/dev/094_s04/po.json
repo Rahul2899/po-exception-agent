@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000094",
+  "supplier_id": "S04",
+  "po_date": "2027-03-17",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "3450",
+      "unit": "KG",
+      "unit_price": "1.5225",
+      "currency": "EUR",
+      "requested_date": "2027-04-08",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "14",
+      "unit": "TNE",
+      "unit_price": "578.2000",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "4500",
+      "unit": "KG",
+      "unit_price": "3.2640",
+      "currency": "EUR",
+      "requested_date": "2027-04-16",
+      "criticality": "B"
+    }
+  ]
+}

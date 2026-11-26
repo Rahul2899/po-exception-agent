@@ -1,0 +1,32 @@
+From: lena.krueger@buyer.example
+To: purchasing@buyer.example
+Subject: FW: Order confirmation - your PO 4700000255
+Date: Tue, 13 Apr 2027 15:42:00 +0100
+Hi all,
+
+the confirmation from Kowalczyk Metal Sp. z o.o. for PO 4700000255 just arrived, please check.
+
+Regards
+Lena
+
+---------- Forwarded message ----------
+From: Anna Wojcik <orders@s09-supplier.example>
+Sent: Tuesday, April 13, 2027 03:42 PM
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000255
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000255. We are pleased to confirm the following:
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 3,500 kg | EUR 3.366 per kg | delivery 24.05.2027
+Pos. 2 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 21 t | EUR 772.20 per t | delivery 3 May 2027
+The detailed confirmation is attached.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+This message and any attachments are confidential and intended only for the addressee.

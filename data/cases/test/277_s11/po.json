@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000277",
+  "supplier_id": "S11",
+  "po_date": "2027-04-14",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "3950",
+      "unit": "PCE",
+      "unit_price": "0.2079",
+      "currency": "GBP",
+      "requested_date": "2027-06-03",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "350",
+      "unit": "PCE",
+      "unit_price": "0.0728",
+      "currency": "GBP",
+      "requested_date": "2027-05-21",
+      "criticality": "C"
+    }
+  ]
+}

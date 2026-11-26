@@ -1,0 +1,76 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4600000019",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "250",
+        "delivery_date": "12. April 2027"
+      },
+      "quantity": "250",
+      "unit_price": null,
+      "delivery_date": "2027-04-12",
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "450",
+        "unit_price": "1,235",
+        "delivery_date": "7. April 2027"
+      },
+      "quantity": "450",
+      "unit_price": "1.2350",
+      "delivery_date": "2027-04-07",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "3.250",
+        "unit_price": "1,176",
+        "delivery_date": "19.04.2027"
+      },
+      "quantity": "3250",
+      "unit_price": "1.1760",
+      "delivery_date": "2027-04-19",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S07",
+  "received_on": "2027-03-04",
+  "title": null,
+  "tags": [
+    "de",
+    "email",
+    "date_shift",
+    "match",
+    "missing_info"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

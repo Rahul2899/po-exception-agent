@@ -1,0 +1,29 @@
+{
+  "po_number": "4600000136",
+  "supplier_id": "S10",
+  "po_date": "2027-03-30",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "32",
+      "unit": "TNE",
+      "unit_price": "619.5000",
+      "currency": "EUR",
+      "requested_date": "2027-05-17",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "4900",
+      "unit": "KG",
+      "unit_price": "5.3760",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "B"
+    }
+  ]
+}

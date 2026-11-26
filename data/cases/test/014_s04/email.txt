@@ -1,0 +1,15 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000014
+Date: Tue, 2 Mar 2027 13:02:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000014. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | KZ-1005 | Kakaopulver 20-22 % | 200 kg | 5,488 EUR je kg | Liefertermin 12. April 2027
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,84 @@
+{
+  "po_number": "4600000295",
+  "supplier_id": "S08",
+  "po_date": "2027-05-03",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M024",
+      "description": "Karton 600x400x300 mm",
+      "quantity": "1400",
+      "unit": "PCE",
+      "unit_price": "1.3230",
+      "currency": "EUR",
+      "requested_date": "2027-06-01",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "50",
+      "unit": "PCE",
+      "unit_price": "0.0936",
+      "currency": "EUR",
+      "requested_date": "2027-06-01",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "9.3100",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "C"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "500",
+      "unit": "PCE",
+      "unit_price": "11.1550",
+      "currency": "EUR",
+      "requested_date": "2027-06-09",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M026",
+      "description": "Stretchfolie 500 mm 23 my",
+      "quantity": "3700",
+      "unit": "PCE",
+      "unit_price": "6.1380",
+      "currency": "EUR",
+      "requested_date": "2027-06-07",
+      "criticality": "C"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "13.9200",
+      "currency": "EUR",
+      "requested_date": "2027-06-14",
+      "criticality": "C"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "1550",
+      "unit": "PCE",
+      "unit_price": "0.4326",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "C"
+    }
+  ]
+}

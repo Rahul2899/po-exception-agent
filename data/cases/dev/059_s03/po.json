@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000059",
+  "supplier_id": "S03",
+  "po_date": "2027-03-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M031",
+      "description": "Kantenschutz 50x50x1000",
+      "quantity": "2150",
+      "unit": "PCE",
+      "unit_price": "0.4158",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "11.9600",
+      "currency": "EUR",
+      "requested_date": "2027-04-19",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M028",
+      "description": "Luftpolsterfolie 1,2 m",
+      "quantity": "3900",
+      "unit": "PCE",
+      "unit_price": "13.7750",
+      "currency": "EUR",
+      "requested_date": "2027-04-07",
+      "criticality": "C"
+    }
+  ]
+}

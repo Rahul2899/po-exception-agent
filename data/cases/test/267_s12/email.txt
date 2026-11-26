@@ -1,0 +1,53 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000267 - confirmation
+Date: Thu, 15 Apr 2027 15:49:00 +0100
+Hello,
+
+Thank you for your order no. 4700000267. We are pleased to confirm the following:
+Pos. 1: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 26 t
+  Price: GBP 803.40 per t
+  delivery: 05/27/2027
+Pos. 2: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 4,750 kg
+  Price: GBP 1.152 per kg
+  delivery: CW 20
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.
+
+On 12 Apr 2027 at 09:14, Helen Thornbury <orders@s12-supplier.example> wrote:
+> Dear Sir or Madam,
+> we confirm provisionally:
+> Pos. 1: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+>   Quantity: 26 t
+>   Price: GBP 843.57 per t
+>   delivery: June 8, 2027
+> Pos. 2: TW-1001 - Steel sheet DC04 2.0 mm
+>   Quantity: 4,750 kg
+>   Price: GBP 1.2096 per kg
+>   delivery: 05/27/2027
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Wednesday, April 14, 2027 02:00 PM
+To: Thornbury Wire & Sheet Ltd <orders@s12-supplier.example>
+Subject: Purchase order 4700000267
+
+Dear Sir or Madam,
+
+please find our order 4700000267 below, kindly send your order confirmation.
+Pos. 1: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 26 t
+  Price: GBP 803.40 per t
+  delivery: 05/27/2027
+Pos. 2: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 4,750 kg
+  Price: GBP 1.152 per kg
+  delivery: 05/17/2027

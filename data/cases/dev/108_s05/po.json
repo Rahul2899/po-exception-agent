@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000108",
+  "supplier_id": "S05",
+  "po_date": "2027-03-18",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "1450",
+      "unit": "PCE",
+      "unit_price": "0.0665",
+      "currency": "EUR",
+      "requested_date": "2027-04-26",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "150",
+      "unit": "PCE",
+      "unit_price": "0.2079",
+      "currency": "EUR",
+      "requested_date": "2027-05-05",
+      "criticality": "A"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M022",
+      "description": "Gewindestange M8x1000 8.8",
+      "quantity": "1550",
+      "unit": "PCE",
+      "unit_price": "1.8620",
+      "currency": "EUR",
+      "requested_date": "2027-04-30",
+      "criticality": "C"
+    }
+  ]
+}

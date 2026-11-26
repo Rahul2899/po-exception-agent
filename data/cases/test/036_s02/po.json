@@ -1,0 +1,29 @@
+{
+  "po_number": "4700000036",
+  "supplier_id": "S02",
+  "po_date": "2027-03-01",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "3000",
+      "unit": "PCE",
+      "unit_price": "0.0594",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "C"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M017",
+      "description": "Unterlegscheibe M8 A2",
+      "quantity": "2900",
+      "unit": "PCE",
+      "unit_price": "0.0306",
+      "currency": "EUR",
+      "requested_date": "2027-04-02",
+      "criticality": "C"
+    }
+  ]
+}

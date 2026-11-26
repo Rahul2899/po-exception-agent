@@ -1,0 +1,15 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4600000178
+Date: Fri, 9 Apr 2027 10:32:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000178. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.

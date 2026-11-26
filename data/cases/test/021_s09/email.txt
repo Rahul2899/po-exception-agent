@@ -1,0 +1,34 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000021
+Date: Thu, 4 Mar 2027 15:21:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000021. We are pleased to confirm the following:
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 300 kg | EUR 3.434 per kg | delivery 2 April 2027
+Pos. 2 | KM-1003 | ALUMIIUM SHEET EN AW-5754 2.0 MM | 4,300 kg | EUR 3.007 per kg | delivery 12 April 2027
+Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 4,900 kg | EUR 1.26 per kg | delivery 15.04.2027
+Pos. 4 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 39 t | EUR 819.00 per t | delivery 23 March 2027
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+ul. Hutnicza 15, 40-001 Katowice
+Tel. +48 32 555 01 22
+--
+This message and any attachments are confidential and intended only for the addressee.
+Registered office: 40-001 Katowice, company no. 39418
+
+From: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Sent: Monday, March 1, 2027 02:00 PM
+To: Kowalczyk Metal Sp. z o.o. <orders@s09-supplier.example>
+Subject: Purchase order 4700000021
+
+Dear Sir or Madam,
+
+please find our order 4700000021 below, kindly send your order confirmation.
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 300 kg | EUR 3.434 per kg | delivery 2 April 2027
+Pos. 2 | KM-1003 | ALUMINIUM SHEET EN AW-5754 2.0 MM | 4,300 kg | EUR 3.007 per kg | delivery 12 April 2027
+Pos. 3 | KM-1001 | STEEL SHEET DC04 2.0 MM | 4,900 kg | EUR 1.26 per kg | delivery 15 April 2027
+Pos. 4 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 39 t | EUR 819.00 per t | delivery 23.03.2027

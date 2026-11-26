@@ -1,0 +1,132 @@
+{
+  "note": "The same document as a degraded scan (noise, skew, blur). Text must come from OCR; unclear scans go to a human.",
+  "po_number": "4500000008",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1,000",
+        "unit_price": "0.297",
+        "delivery_date": "16.03.2027"
+      },
+      "quantity": "1000",
+      "unit_price": "0.2970",
+      "delivery_date": "2027-03-16",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4,850",
+        "unit_price": "1.4935",
+        "delivery_date": "28.04.2027"
+      },
+      "quantity": "4850",
+      "unit_price": "1.4935",
+      "delivery_date": "2027-04-28",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "kg",
+        "quantity": "4,850",
+        "unit_price": "1.976",
+        "delivery_date": "3 May 2027"
+      },
+      "quantity": "4850",
+      "unit_price": "1.9760",
+      "delivery_date": "2027-05-03",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "buyer_review",
+      "alert_level": "escalate"
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "kg",
+        "quantity": "2,650",
+        "unit_price": "5.60",
+        "delivery_date": "23.03.2027"
+      },
+      "quantity": "2650",
+      "unit_price": "5.6000",
+      "delivery_date": "2027-03-23",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "unit": "t",
+        "quantity": "34",
+        "unit_price": "601.80",
+        "delivery_date": "8 March 2027"
+      },
+      "quantity": "34",
+      "unit_price": "601.8000",
+      "delivery_date": "2027-03-08",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 6,
+      "raw": {
+        "unit": "kg",
+        "quantity": "800",
+        "unit_price": "3.298",
+        "delivery_date": "11 May 2027"
+      },
+      "quantity": "800",
+      "unit_price": "3.2980",
+      "delivery_date": "2027-05-11",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S10",
+  "received_on": "2027-02-16",
+  "title": "Scanned copy of the late delivery",
+  "tags": [
+    "en",
+    "cover_pdf",
+    "date_shift",
+    "match",
+    "demo",
+    "scan"
+  ],
+  "layout": "list",
+  "scan_of": "d17_scanned_late_delivery",
+  "follow_up_of": null
+}

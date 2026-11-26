@@ -1,0 +1,26 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000389
+Date: Thu, 6 May 2027 11:05:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000389. Wir bestätigen Ihnen folgende Positionen:
+Pos. 10 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 1.400 kg | 1,2928 EUR je kg
+Pos. 20 | DW-1001 | STAHLBLECH DC01 1,5 MM | 3.150 kg | 1,064 EUR je kg | Liefertermin 9. Juni 2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+Donaulände 12, 4020 Linz
+Tel. +43 732 5550 91
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+Sitz der Gesellschaft: 4020 Linz, Amtsgericht 4020 Linz, HRB 56296
+
+Am 03.05.2027 um 09:14 schrieb Franz Hofer <orders@s06-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | DW-1001 | STAHLBLECH DC01 1,5 MM | 3.150 kg | 1,1172 EUR je kg | Liefertermin 21.06.2027
+> Pos. 2 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 1.400 kg | 1,3574 EUR je kg | Liefertermin 1. Juli 2027

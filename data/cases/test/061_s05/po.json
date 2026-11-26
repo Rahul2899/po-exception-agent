@@ -1,0 +1,62 @@
+{
+  "po_number": "4700000061",
+  "supplier_id": "S05",
+  "po_date": "2027-03-08",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M015",
+      "description": "Sechskantmutter M8 A2",
+      "quantity": "300",
+      "unit": "PCE",
+      "unit_price": "0.0873",
+      "currency": "EUR",
+      "requested_date": "2027-04-15",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M021",
+      "description": "Blechschraube 4,8x25 A2",
+      "quantity": "750",
+      "unit": "PCE",
+      "unit_price": "0.0693",
+      "currency": "EUR",
+      "requested_date": "2027-04-20",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "3950",
+      "unit": "PCE",
+      "unit_price": "0.5720",
+      "currency": "EUR",
+      "requested_date": "2027-04-20",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M019",
+      "description": "Zylinderschraube M6x20 A2",
+      "quantity": "2000",
+      "unit": "PCE",
+      "unit_price": "0.2058",
+      "currency": "EUR",
+      "requested_date": "2027-03-29",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M016",
+      "description": "Sechskantmutter M10 verzinkt",
+      "quantity": "450",
+      "unit": "PCE",
+      "unit_price": "0.0588",
+      "currency": "EUR",
+      "requested_date": "2027-04-21",
+      "criticality": "C"
+    }
+  ]
+}

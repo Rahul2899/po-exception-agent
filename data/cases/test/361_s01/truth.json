@@ -1,0 +1,94 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000324",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "750",
+        "unit_price": "1,30",
+        "delivery_date": "31. Mai 2027"
+      },
+      "quantity": "750",
+      "unit_price": "1.3000",
+      "delivery_date": "2027-05-31",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "kg",
+        "quantity": "700",
+        "unit_price": "1,1615",
+        "delivery_date": "28.05.2027"
+      },
+      "quantity": "700",
+      "unit_price": "1.1615",
+      "delivery_date": "2027-05-28",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "t",
+        "quantity": "34",
+        "unit_price": "756,60",
+        "delivery_date": "14.06."
+      },
+      "quantity": "34",
+      "unit_price": "756.6000",
+      "delivery_date": "2027-06-14",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "kg",
+        "quantity": "1.500",
+        "unit_price": "3,2495",
+        "delivery_date": "14.06.2027"
+      },
+      "quantity": "1500",
+      "unit_price": "3.2495",
+      "delivery_date": "2027-06-14",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S01",
+  "received_on": "2027-05-03",
+  "title": null,
+  "tags": [
+    "de",
+    "cover_pdf",
+    "match",
+    "follow_up"
+  ],
+  "layout": "table",
+  "scan_of": null,
+  "follow_up_of": "324_s01"
+}

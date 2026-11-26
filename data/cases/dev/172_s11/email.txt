@@ -1,0 +1,15 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4600000172
+Date: Thu, 8 Apr 2027 15:16:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4600000172. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+--
+This message and any attachments are confidential and intended only for the addressee.

@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000039",
+  "supplier_id": "S04",
+  "po_date": "2027-03-15",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "1650",
+      "unit": "KG",
+      "unit_price": "5.7120",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "4350",
+      "unit": "KG",
+      "unit_price": "1.9190",
+      "currency": "EUR",
+      "requested_date": "2027-04-05",
+      "criticality": "A"
+    }
+  ]
+}

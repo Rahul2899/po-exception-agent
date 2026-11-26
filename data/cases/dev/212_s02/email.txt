@@ -1,0 +1,17 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000212
+Date: Mon, 19 Apr 2027 14:22:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000212. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1006 | ZYLINDERSCHRAUBE M6X20 A2 | 3.300 St. | 0,21 EUR je St. | Liefertermin 8. Juni 2027
+Pos. 2 | HV-1004 | SECHSKANTMUTTER M10 VERZINKT | 3.150 St. | 0,057 EUR je St. | Liefertermin KW 22
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

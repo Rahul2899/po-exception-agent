@@ -1,0 +1,129 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000237",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "4.950",
+        "unit_price": "0,0936",
+        "delivery_date": "3. Mai 2027"
+      },
+      "quantity": "4950",
+      "unit_price": "0.0936",
+      "delivery_date": "2027-05-03",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "550",
+        "unit_price": "0,07",
+        "delivery_date": "17.05.2027"
+      },
+      "quantity": "550",
+      "unit_price": "0.0700",
+      "delivery_date": "2027-05-17",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 3,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "1.950",
+        "unit_price": "0,21",
+        "delivery_date": "24. Mai 2027"
+      },
+      "quantity": "1950",
+      "unit_price": "0.2100",
+      "delivery_date": "2027-05-24",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 4,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "600",
+        "unit_price": "0,5225",
+        "delivery_date": "21.05."
+      },
+      "quantity": "600",
+      "unit_price": "0.5225",
+      "delivery_date": "2027-05-21",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 5,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "1.750",
+        "unit_price": "0,06",
+        "delivery_date": "24.05.2027"
+      },
+      "quantity": "1750",
+      "unit_price": "0.0600",
+      "delivery_date": "2027-05-24",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    },
+    {
+      "po_line_no": 6,
+      "raw": {
+        "unit": "Stk",
+        "quantity": "2.150",
+        "unit_price": "0,1056",
+        "delivery_date": "6. Mai 2027"
+      },
+      "quantity": "2150",
+      "unit_price": "0.1056",
+      "delivery_date": "2027-05-06",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S05",
+  "received_on": "2027-04-09",
+  "title": null,
+  "tags": [
+    "de",
+    "email",
+    "match"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

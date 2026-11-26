@@ -1,0 +1,29 @@
+From: mehmet.aydin@buyer.example
+To: purchasing@buyer.example
+Subject: WG: Bestellung 4700000400 - Auftragsbestätigung
+Date: Fri, 7 May 2027 12:13:00 +0100
+Hallo zusammen,
+
+die Bestätigung von Alpenrad Metallwaren GmbH zu Bestellung 4700000400 ist gerade gekommen, bitte prüfen.
+
+Gruß
+Mehmet
+
+-------- Weitergeleitete Nachricht --------
+Von: Sabine Gruber <orders@s05-supplier.example>
+Gesendet: Freitag, 7. Mai 2027 12:13
+An: purchasing@buyer.example
+Betreff: Bestellung 4700000400 - Auftragsbestätigung
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000400. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1007 | Blechschraube 4,8 x 25 A2 | 3900 Stk | Liefertermin 31.05.2027
+Pos. 2 | AM-1003 | Sechskantmutter M8 A2 | 1450 Stk | 9,36 EUR je 100 Stk | Liefertermin KW 25
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

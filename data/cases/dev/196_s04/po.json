@@ -1,0 +1,95 @@
+{
+  "po_number": "4600000196",
+  "supplier_id": "S04",
+  "po_date": "2027-04-09",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M033",
+      "description": "Zucker fein",
+      "quantity": "850",
+      "unit": "KG",
+      "unit_price": "0.8925",
+      "currency": "EUR",
+      "requested_date": "2027-05-10",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M038",
+      "description": "Haselnusskerne ganz",
+      "quantity": "4100",
+      "unit": "KG",
+      "unit_price": "9.3100",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M037",
+      "description": "Kakaopulver 20-22 %",
+      "quantity": "3300",
+      "unit": "KG",
+      "unit_price": "5.3200",
+      "currency": "EUR",
+      "requested_date": "2027-05-21",
+      "criticality": "B"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M036",
+      "description": "Backhefe frisch",
+      "quantity": "400",
+      "unit": "KG",
+      "unit_price": "1.8240",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "A"
+    },
+    {
+      "line_no": 5,
+      "material_id": "M040",
+      "description": "Weizenmehl Type 550 lose",
+      "quantity": "14",
+      "unit": "TNE",
+      "unit_price": "607.7000",
+      "currency": "EUR",
+      "requested_date": "2027-05-25",
+      "criticality": "A"
+    },
+    {
+      "line_no": 6,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "1150",
+      "unit": "KG",
+      "unit_price": "1.4210",
+      "currency": "EUR",
+      "requested_date": "2027-05-13",
+      "criticality": "B"
+    },
+    {
+      "line_no": 7,
+      "material_id": "M032",
+      "description": "Weizenmehl Type 550",
+      "quantity": "2850",
+      "unit": "KG",
+      "unit_price": "0.6138",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "A"
+    },
+    {
+      "line_no": 8,
+      "material_id": "M039",
+      "description": "Magermilchpulver",
+      "quantity": "650",
+      "unit": "KG",
+      "unit_price": "3.3320",
+      "currency": "EUR",
+      "requested_date": "2027-05-31",
+      "criticality": "B"
+    }
+  ]
+}

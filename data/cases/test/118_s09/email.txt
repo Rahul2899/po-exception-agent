@@ -1,0 +1,16 @@
+From: orders@s09-supplier.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4700000118
+Date: Fri, 19 Mar 2027 10:27:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000118. We are pleased to confirm the following:
+Pos. 1 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 2,400 kg | EUR 3.536 per kg | delivery 29.04.2027
+The detailed confirmation is attached.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+--
+This message and any attachments are confidential and intended only for the addressee.

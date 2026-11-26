@@ -1,0 +1,51 @@
+{
+  "po_number": "4700000338",
+  "supplier_id": "S03",
+  "po_date": "2027-04-23",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M029",
+      "description": "Schaumstoffeinlage 300x200",
+      "quantity": "4450",
+      "unit": "PCE",
+      "unit_price": "0.6120",
+      "currency": "EUR",
+      "requested_date": "2027-06-04",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M030",
+      "description": "Versandbeutel 250x350",
+      "quantity": "1150",
+      "unit": "PCE",
+      "unit_price": "0.0864",
+      "currency": "EUR",
+      "requested_date": "2027-05-18",
+      "criticality": "C"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "3350",
+      "unit": "PCE",
+      "unit_price": "10.9250",
+      "currency": "EUR",
+      "requested_date": "2027-06-02",
+      "criticality": "A"
+    },
+    {
+      "line_no": 4,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "400",
+      "unit": "PCE",
+      "unit_price": "9.7020",
+      "currency": "EUR",
+      "requested_date": "2027-05-24",
+      "criticality": "C"
+    }
+  ]
+}

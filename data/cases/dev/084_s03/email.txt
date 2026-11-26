@@ -1,0 +1,22 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000084 - Auftragsbestätigung
+Date: Fri, 19 Mar 2027 15:44:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000084. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1007 - Versandbeutel 250x350
+  Menge: 4.050 Stück
+  Preis: 0,0936 EUR je Stück
+  Liefertermin: 19. April 2027
+Pos. 2: SV-1004 - Umreifungsband PP 12 mm
+  Menge: 1.950 Stück
+  Preis: 9,996 EUR je Stück
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

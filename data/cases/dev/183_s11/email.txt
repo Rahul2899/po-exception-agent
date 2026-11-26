@@ -1,0 +1,17 @@
+From: orders@s11-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4609000182
+Date: Mon, 12 Apr 2027 17:15:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4609000182. We are pleased to confirm the following:
+Pos. 1 | AP-1003 | HEX NUT M8 A2 | 3,850 pc | GBP 8.15 per 100 pc | delivery 05/17/2027
+
+Best regards,
+Oliver Pell
+Sales Desk
+Ashford & Pell Fixings Ltd
+Unit 5, Ashford Trade Park, Ashford TN24 8QX
+Tel. +44 1233 555 019
+--
+This message and any attachments are confidential and intended only for the addressee.

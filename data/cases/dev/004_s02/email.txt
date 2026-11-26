@@ -1,0 +1,18 @@
+From: orders@s02-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4600000004
+Date: Mon, 1 Mar 2027 15:49:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4600000004. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | HV-1003 | SECHSKANTSCHRAUBE M12X60 8.8 VERZINKT | 150 St. | 27,72 EUR je 100 St. | Liefertermin 19.03.2027
+Pos. 2 | HV-1008 | GEWINDESTANGE M8X1000 8.8 | 100 St. | 180,50 EUR je 100 St. | Liefertermin 19.04.2027
+Pos. 3 | HV-1007 | SENKSCHRAUBE M5X16 A2 | 3.550 St. | 11,76 EUR je 100 St. | Liefertermin 19.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Jens Hartwig
+Auftragsabwicklung
+Hartwig Verbindungstechnik GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

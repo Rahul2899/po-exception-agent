@@ -1,0 +1,27 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4600000097
+Date: Mon, 22 Mar 2027 10:17:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000097. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Von: Nordmark Fertigung GmbH Einkauf <purchasing@buyer.example>
+Gesendet: Donnerstag, 18. März 2027 14:00
+An: Veltmann Stahlhandel GmbH <orders@s01-supplier.example>
+Betreff: Bestellung 4600000097
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Bestellung 4600000097 mit der Bitte um Auftragsbestätigung.
+Pos. 1 | VS-1001 | Stahlblech DC01 1,0 mm | 2.800 kg | 1,104 EUR je kg | Liefertermin 20.04.2027
+Pos. 2 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 3.700 kg | 1,248 EUR je kg | Liefertermin 30.04.2027
+Pos. 3 | VS-1004 | Warmband S235JR 3,0 mm | 12 t | 780,00 EUR je t | Liefertermin 29.04.2027

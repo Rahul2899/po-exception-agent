@@ -1,0 +1,15 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000171
+Date: Tue, 30 Mar 2027 13:25:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000171. Wir bestätigen Ihnen folgende Positionen:
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

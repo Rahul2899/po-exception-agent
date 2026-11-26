@@ -1,0 +1,39 @@
+{
+  "note": "Generated stream case; truth follows the routing rules in SPEC section 6.",
+  "po_number": "4700000344",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "unit": "kg",
+        "quantity": "500",
+        "unit_price": "2.945",
+        "delivery_date": "20 May 2027"
+      },
+      "quantity": "500",
+      "unit_price": "2.9450",
+      "delivery_date": "2027-05-20",
+      "parts": [],
+      "exceptions": [
+        "qty_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S09",
+  "received_on": "2027-04-28",
+  "title": null,
+  "tags": [
+    "en",
+    "cover_pdf",
+    "qty_change"
+  ],
+  "layout": "table",
+  "scan_of": null,
+  "follow_up_of": null
+}

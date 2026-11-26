@@ -1,0 +1,96 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "auto_accept_rate": 0.0,
+      "edit_rate": 0.14285714285714285,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 2.1904460709014786
+    },
+    {
+      "week": 2,
+      "auto_accept_rate": 0.1724137931034483,
+      "edit_rate": 0.1721311475409836,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.9896357504811345
+    },
+    {
+      "week": 3,
+      "auto_accept_rate": 0.031746031746031744,
+      "edit_rate": 0.19672131147540983,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 5.7448248116450875
+    },
+    {
+      "week": 4,
+      "auto_accept_rate": 0.2753623188405797,
+      "edit_rate": 0.22772277227722773,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 0.026436474543066246
+    },
+    {
+      "week": 5,
+      "auto_accept_rate": 0.4068965517241379,
+      "edit_rate": 0.08695652173913043,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 0.35842293906810013
+    },
+    {
+      "week": 6,
+      "auto_accept_rate": 0.7446808510638298,
+      "edit_rate": 0.08695652173913043,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.8010044557745314
+    },
+    {
+      "week": 7,
+      "auto_accept_rate": 0.5374149659863946,
+      "edit_rate": 0.18421052631578946,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 0.4886081416693661
+    },
+    {
+      "week": 8,
+      "auto_accept_rate": 0.632258064516129,
+      "edit_rate": 0.15151515151515152,
+      "post_accept_changes": 0.0,
+      "calibration_gap": -0.053763440860215075
+    },
+    {
+      "week": 9,
+      "auto_accept_rate": 0.7142857142857143,
+      "edit_rate": 0.32075471698113206,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 3.3479960899315744
+    },
+    {
+      "week": 10,
+      "auto_accept_rate": 0.7131147540983607,
+      "edit_rate": 0.24390243902439024,
+      "post_accept_changes": 0.0,
+      "calibration_gap": 1.2005489662813829
+    }
+  ],
+  "alerts": [
+    {
+      "week": 3,
+      "supplier_id": null,
+      "rule": "calibration_gap",
+      "text": "Predicted confidence is 5.7 points above observed accuracy (limit 5.0)",
+      "case_ids": [
+        "110_s03"
+      ]
+    },
+    {
+      "week": 7,
+      "supplier_id": "S03",
+      "rule": "layout_drift",
+      "text": "2 documents in a row match none of the 7 baseline layouts (best similarity 0.682, 0.682, in stream order; limit 0.7)",
+      "case_ids": [
+        "236_s03",
+        "249_s03"
+      ]
+    }
+  ],
+  "layout_change_detected_after_cases": 13
+}

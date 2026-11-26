@@ -1,0 +1,25 @@
+From: orders@s06-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4700000099
+Date: Tue, 16 Mar 2027 11:51:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4700000099. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | DW-ALT8 | Edelstahlblech 1.4301 1,0 mm | 2.300 kg | 1,313 EUR je kg | Liefertermin 19.04.2027
+Pos. 2 | DW-1001 | STAHLLBECH DC01 1,5 MM | 650 kg | 1,1648 EUR je kg | Liefertermin 26.04.2027
+Pos. 3 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 1.500 kg | 1,2928 EUR je kg | Liefertermin 20.04.2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Franz Hofer
+Verkauf Innendienst
+Donauwerk Handels GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 13.03.2027 um 09:14 schrieb Franz Hofer <orders@s06-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | DW-ALT8 | Edelstahlblech 1.4301 1,0 mm | 2.300 kg | 1,3786 EUR je kg | Liefertermin 29.04.2027
+> Pos. 2 | DW-1001 | STAHLLBECH DC01 1,5 MM | 650 kg | 1,223 EUR je kg | Liefertermin 6. Mai 2027
+> Pos. 3 | DW-1003 | VERZINKTES BLECH DX51 1,5 MM | 1.500 kg | 1,3574 EUR je kg | Liefertermin 30.04.2027

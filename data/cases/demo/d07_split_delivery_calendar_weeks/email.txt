@@ -1,0 +1,22 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: AB zu Ihrer Bestellung 4500000090
+Date: Wed, 17 Mar 2027 08:32:00 +0100
+Guten Tag,
+
+vielen Dank für Ihre Bestellung 4500000090. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1005 - Luftpolsterfolie 1,2 m
+  Menge: Teillieferung 1: 150 Stück am 5. April 2027; Teillieferung 2: 2.300 Stück am 15. April 2027
+  Preis: 15,225 EUR je Stück
+Pos. 2: SV-1008 - Kantenschutz 50x50x1000
+  Menge: 4.300 Stück
+  Preis: 0,441 EUR je Stück
+  Liefertermin: KW 17
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,18 @@
+From: orders@s05-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4700000107
+Date: Thu, 18 Mar 2027 09:16:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4700000107. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1 | AM-1001 | Sechskantschraube M8 x 40 verzinkt | 450 Stk | 11,22 EUR je 100 Stk | Liefertermin 19. April 2027
+Pos. 2 | AM-1005 | Unterlegscheibe M10 verzinkt | 4.350 Stk | 2,03 EUR je 100 Stk | Liefertermin 15.04.2027
+Pos. 3 | AM-ALT6 | Sechskantschraube M12x60 8.8 verzinkt | 2.900 Stk | 22,05 EUR je 100 Stk | Liefertermin 6. Mai 2027
+Pos. 4 | AM-1002 | Sechskantschraube M10 x 50 A2 | 2.200 Stk | 57,20 EUR je 100 Stk | Liefertermin 5. April 2027
+
+Mit freundlichen Grüßen
+Sabine Gruber
+Auftragsabwicklung
+Alpenrad Metallwaren GmbH
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

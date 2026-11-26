@@ -1,0 +1,20 @@
+From: orders@s03-supplier.example
+To: purchasing@buyer.example
+Subject: Bestellung 4600000261 - Auftragsbestätigung
+Date: Thu, 29 Apr 2027 15:06:00 +0100
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4600000261. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: SV-1006 - Schaumstoffeinlage 300x200
+  Menge: 950 Stück
+  Preis: 0,5059 EUR je Stück
+  Liefertermin: 24.05.2027
+
+Mit freundlichen Grüßen
+Monika Sonnreuther
+Verkauf
+Sonnreuther Verpackungen KG
+Gewerbepark 4, 93055 Regensburg
+Tel. +49 941 5550 77
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

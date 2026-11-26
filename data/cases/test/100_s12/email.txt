@@ -1,0 +1,33 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4700000100
+Date: Tue, 16 Mar 2027 17:37:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000100. We are pleased to confirm the following:
+Pos. 1: TW-1001 - Steel sheet DC04 2.0 mm
+  Quantity: 1,850 kg
+  Price: GBP 1.248 per kg
+  delivery: 05/03/2027
+Pos. 2: TW-1004 - Cold-rolled strip DC01 0.5 mm
+  Quantity: 35 t
+  Price: GBP 938.40 per t
+  delivery: 04/20/2027
+Pos. 3: TW-1002 - Stainless sheet 1.4301 2.0 mm
+  Quantity: 1,150 kg
+  Price: GBP 3.5175 per kg
+  delivery: May 3, 2027
+Pos. 4: TW-1003 - Hot-rolled coil S235JR 3.0 mm
+  Quantity: 33 t
+  Price: GBP 772.20 per t
+  delivery: CW 17
+The detailed confirmation is attached.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+12 Mill Lane, Thornbury BS35 2AA
+Tel. +44 1454 555 072
+--
+This message and any attachments are confidential and intended only for the addressee.

@@ -1,0 +1,15 @@
+From: orders@s08-supplier.example
+To: purchasing@buyer.example
+Subject: Your PO 4700000333 - confirmation
+Date: Tue, 27 Apr 2027 09:38:00 +0100
+Dear Sir or Madam,
+
+Thank you for your order no. 4700000333. We are pleased to confirm the following:
+Please see attachment.
+
+Best regards,
+Eva Jansen
+Sales Administration
+Zuiderzee Packaging B.V.
+--
+This message and any attachments are confidential and intended only for the addressee.

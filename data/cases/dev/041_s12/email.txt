@@ -1,0 +1,19 @@
+From: orders@s12-supplier.example
+To: purchasing@buyer.example
+Subject: Order acknowledgement PO 4600000041
+Date: Tue, 9 Mar 2027 12:51:00 +0100
+Dear Sir or Madam,
+
+vielen Dank für Ihre Bestellung 4600000041. Wir bestätigen Ihnen folgende Positionen:
+Pos. 1: TW-1002 - Stainless sheet 1.4301 2.0 mm
+  Menge: 4,500 kg
+  Preis: 3.5175 GBP je kg
+  Liefertermin: 03/31/2027
+Die ausführliche Bestätigung finden Sie im Anhang.
+
+Best regards,
+Helen Thornbury
+Sales Office
+Thornbury Wire & Sheet Ltd
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

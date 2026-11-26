@@ -1,0 +1,40 @@
+{
+  "po_number": "4700000197",
+  "supplier_id": "S12",
+  "po_date": "2027-04-01",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M003",
+      "description": "Stahlblech DC04 2,0 mm",
+      "quantity": "1200",
+      "unit": "KG",
+      "unit_price": "1.2600",
+      "currency": "GBP",
+      "requested_date": "2027-05-25",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M005",
+      "description": "Edelstahlblech 1.4301 2,0 mm",
+      "quantity": "1600",
+      "unit": "KG",
+      "unit_price": "3.1825",
+      "currency": "GBP",
+      "requested_date": "2027-04-22",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M009",
+      "description": "Warmband S235JR 3,0 mm",
+      "quantity": "7",
+      "unit": "TNE",
+      "unit_price": "741.0000",
+      "currency": "GBP",
+      "requested_date": "2027-05-05",
+      "criticality": "B"
+    }
+  ]
+}

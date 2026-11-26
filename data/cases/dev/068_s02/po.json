@@ -1,0 +1,40 @@
+{
+  "po_number": "4600000068",
+  "supplier_id": "S02",
+  "po_date": "2027-03-15",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M020",
+      "description": "Senkschraube M5x16 A2",
+      "quantity": "4650",
+      "unit": "PCE",
+      "unit_price": "0.1188",
+      "currency": "EUR",
+      "requested_date": "2027-04-14",
+      "criticality": "B"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M013",
+      "description": "Sechskantschraube M10x50 A2",
+      "quantity": "4100",
+      "unit": "PCE",
+      "unit_price": "0.5225",
+      "currency": "EUR",
+      "requested_date": "2027-05-03",
+      "criticality": "B"
+    },
+    {
+      "line_no": 3,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "3250",
+      "unit": "PCE",
+      "unit_price": "0.3200",
+      "currency": "EUR",
+      "requested_date": "2027-05-07",
+      "criticality": "A"
+    }
+  ]
+}
