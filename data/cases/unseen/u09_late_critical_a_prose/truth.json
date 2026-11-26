@@ -1,0 +1,40 @@
+{
+  "note": "16-day delay on criticality-A steel sheet (max delay 7 days) -> buyer review with escalate alert.",
+  "po_number": "4910000009",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "2,200",
+        "unit": "kg",
+        "unit_price": "1.12",
+        "delivery_date": "18 April 2027"
+      },
+      "quantity": "2200",
+      "unit_price": "1.12",
+      "delivery_date": "2027-04-18",
+      "parts": [],
+      "exceptions": [
+        "date_shift"
+      ],
+      "route": "buyer_review",
+      "alert_level": "escalate"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S06",
+  "received_on": "2027-03-15",
+  "title": "Criticality-A 16-day delay",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "date"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

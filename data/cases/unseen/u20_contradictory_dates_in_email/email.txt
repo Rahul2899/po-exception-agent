@@ -1,0 +1,11 @@
+From: orders@donauwerk-handels.example
+Date: Mon, 29 Mar 2027 09:00:00 +0200
+Subject: PO 4910000020 confirmed - delivery 23 April 2027
+
+Hi,
+
+We confirm PO 4910000020 for 2,500 kg Verzinktes Blech DX51 1,5 mm at 1.28 EUR/kg.
+Dispatch from our Linz warehouse is booked for delivery on 7 May 2027.
+
+Best regards,
+Donauwerk Handels GmbH

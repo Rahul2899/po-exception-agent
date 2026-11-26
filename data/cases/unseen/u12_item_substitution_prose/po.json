@@ -1,0 +1,18 @@
+{
+  "po_number": "4910000012",
+  "supplier_id": "S02",
+  "po_date": "2027-03-16",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M011",
+      "description": "Sechskantschraube M8x40 A2",
+      "quantity": "4000",
+      "unit": "PCE",
+      "unit_price": "0.32",
+      "currency": "EUR",
+      "requested_date": "2027-04-08",
+      "criticality": "A"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+From: verkoop@vanderkolk-staal.example
+Date: Tue, 16 Mar 2027 11:10:00 +0100
+Subject: Bestellung 4910000011 - Teillieferungen
+
+Guten Tag,
+
+wir bestätigen Ihre Bestellung 4910000011 über insgesamt 2.650 kg Verzinktes Blech DX51 0,8 mm zu 1,30 EUR pro kg in zwei Teillieferungen:
+- erste Lieferung: 1.000 kg am 05.04.2027
+- zweite Lieferung: 1.650 kg am 14.04.2027
+
+Mit freundlichen Grüßen
+Van der Kolk Staalhandel B.V.

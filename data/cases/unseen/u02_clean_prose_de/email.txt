@@ -1,0 +1,11 @@
+From: verkauf@veltmann-stahl.example
+Date: Thu, 4 Mar 2027 11:20:00 +0100
+Subject: Ihre Bestellung 4910000002
+
+Hallo Einkaufsteam,
+
+vielen Dank für Ihren Auftrag 4910000002. Hiermit bestätigen wir die Lieferung von 1.550 kg Stahlblech DC01 1,0 mm zum vereinbarten Preis von 1,15 EUR pro kg. Die Anlieferung erfolgt wie gewünscht am 25.03.2027.
+
+Mit freundlichen Grüßen
+Sabine Brenner
+Veltmann Stahlhandel GmbH

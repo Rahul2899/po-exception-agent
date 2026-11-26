@@ -1,0 +1,41 @@
+{
+  "note": "Supplier substitutes zinc-plated M8x40 for stainless A2 M8x40 in German prose -> item_substitution, buyer review.",
+  "po_number": "4910000012",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "description": "Sechskantschraube M8x40 verzinkt",
+        "quantity": "4.000",
+        "unit": "Stk",
+        "unit_price": "0,32",
+        "delivery_date": "08.04.2027"
+      },
+      "quantity": "4000",
+      "unit_price": "0.32",
+      "delivery_date": "2027-04-08",
+      "parts": [],
+      "exceptions": [
+        "item_substitution"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S02",
+  "received_on": "2027-03-17",
+  "title": "Item substitution in German prose",
+  "tags": [
+    "unseen",
+    "prose",
+    "de",
+    "substitution"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

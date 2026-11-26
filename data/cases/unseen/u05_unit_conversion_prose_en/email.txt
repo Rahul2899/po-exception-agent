@@ -1,0 +1,11 @@
+From: sales@kowalczyk-metal.example
+Date: Tue, 9 Mar 2027 13:15:00 +0100
+Subject: Confirmation for PO 4910000005
+
+Hello,
+
+Confirming your order 4910000005: we will supply 3 t of Steel sheet DC04 2.0 mm at 1,200.00 EUR per t, arriving on 5 April 2027.
+
+Kind regards,
+Marek Kowalczyk
+Kowalczyk Metal Sp. z o.o.

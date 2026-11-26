@@ -1,0 +1,40 @@
+{
+  "note": "Supplier confirms 1,200 pcs instead of ordered 1,000 pcs -> qty_change, buyer review.",
+  "po_number": "4910000014",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "1,200",
+        "unit": "pcs",
+        "unit_price": "6.20",
+        "delivery_date": "09.04.2027"
+      },
+      "quantity": "1200",
+      "unit_price": "6.20",
+      "delivery_date": "2027-04-09",
+      "parts": [],
+      "exceptions": [
+        "qty_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S03",
+  "received_on": "2027-03-19",
+  "title": "Over-confirmation due to pallet rounding",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "qty"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

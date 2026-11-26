@@ -1,5 +1,5 @@
 import type {
-  ActionRequest, ApiStatus, DocumentDetail, DocumentList, DocumentSummary, OrderDetail, OrderList, Overview, Quality, Sample, SearchHit, Stage,
+  ActionRequest, ApiStatus, CreateOrderRequest, DocumentDetail, DocumentList, DocumentSummary, OrderDetail, OrderList, Overview, Quality, Sample, SearchHit, Stage,
 } from "./types";
 
 const BASE = (import.meta.env.VITE_API_URL ?? "").replace(/\/$/, "");
@@ -55,6 +55,7 @@ export const api = {
   link: (id: string, po_number: string) => post<DocumentDetail>(`/api/documents/${encodeURIComponent(id)}/link`, { po_number }),
   orders: (q = "") => request<OrderList>(`/api/orders${query({ q })}`),
   order: (po: string) => request<OrderDetail>(`/api/orders/${encodeURIComponent(po)}`),
+  createOrder: (body: CreateOrderRequest) => post<OrderDetail>("/api/orders", body),
   search: (q: string) => request<{ hits: SearchHit[] }>(`/api/search${query({ q })}`),
   samples: () => request<Sample[]>("/api/samples"),
   submitSample: (id: string) => post<{ id: string }>(`/api/samples/${encodeURIComponent(id)}/submit`),

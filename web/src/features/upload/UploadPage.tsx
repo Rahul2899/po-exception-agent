@@ -1,4 +1,4 @@
-import { ClipboardPaste, FileText, FileUp, Image, Mail, X } from "lucide-react";
+import { ClipboardPaste, FileText, FileUp, FlaskConical, Image, Mail, X } from "lucide-react";
 import { useRef, useState, type DragEvent } from "react";
 import { ApiError, api, announceChange } from "@/api/client";
 import { Button, ErrorNote } from "@/components/ui";
@@ -6,6 +6,7 @@ import { cx } from "@/lib/format";
 import { useNavigate, useParams } from "react-router-dom";
 import { Progress } from "./Progress";
 import { Samples } from "./Samples";
+import { Sandbox } from "./Sandbox";
 const ACCEPT = ".pdf,.png,.jpg,.jpeg,.eml,.txt";
 const ICON: Record<string, typeof FileText> = { pdf: FileText, png: Image, jpg: Image, jpeg: Image, eml: Mail, txt: Mail };
 /** Plain reasons for the refusals the API can give; anything else shows the server's own sentence. */
@@ -54,6 +55,7 @@ function Dropzone({ add }: { add: (files: File[]) => void }) {
 }
 /** Add a document by hand (files and/or pasted email) for testing, then watch the agent check it. */
 export default function UploadPage() {
+  const [tab, setTab] = useState<"upload" | "sandbox">("upload");
   const [files, setFiles] = useState<File[]>([]);
   const [email, setEmail] = useState("");
   const [pasting, setPasting] = useState(false);
@@ -78,19 +80,39 @@ export default function UploadPage() {
   return (
     <div className="thin-scroll h-full overflow-y-auto">
       <div className="mx-auto max-w-[56rem] px-4 py-5 sm:px-6">
-        <h1 className="text-lg">Add document</h1>
-        <p className="mb-4 mt-1 text-sm text-muted">Test with your own file. The agent treats it like incoming mail.</p>
-        <Dropzone add={(more) => setFiles((f) => [...f, ...more])} />
-        <FileChips files={files} remove={(i) => setFiles((f) => f.filter((_, j) => j !== i))} />
-        {pasting
-          ? <textarea autoFocus value={email} onChange={(e) => setEmail(e.target.value)} rows={6} placeholder="Paste the supplier's email here"
-              aria-label="Email text" className="input thin-scroll mt-3 h-auto w-full resize-y py-2 font-mono text-sm leading-relaxed" />
-          : <button type="button" onClick={() => setPasting(true)} className="mt-3 flex items-center gap-1.5 text-sm text-ink-2 hover:text-ink"><ClipboardPaste className="size-4" />Paste the email text</button>}
-        {error && <div className="mt-3"><ErrorNote message={error} /></div>}
-        <div className="mt-4 flex justify-end">
-          <Button variant="primary" className="h-9 px-4" disabled={!ready} busy={busy} onClick={() => void start(() => api.upload(files, email), files[0]?.name ?? "Pasted email")}>Add</Button>
+        <div className="mb-4 flex flex-wrap items-center gap-3">
+          <div>
+            <h1 className="text-lg">Add document</h1>
+            <p className="mt-0.5 text-sm text-muted">Upload a confirmation or create your own PO and inject a supplier reply to see how Plumbline catches issues.</p>
+          </div>
+          <div role="tablist" aria-label="Test mode" className="ml-auto flex rounded-md bg-surface-2 p-0.5">
+            <button role="tab" type="button" aria-selected={tab === "upload"} onClick={() => setTab("upload")}
+              className={cx("flex h-8 items-center gap-1.5 rounded-[5px] px-3 text-xs font-medium transition", tab === "upload" ? "bg-bg text-ink shadow-[0_0_0_1px_var(--line)]" : "text-ink-2 hover:text-ink")}>
+              <FileUp className="size-3.5" aria-hidden="true" />Upload confirmation
+            </button>
+            <button role="tab" type="button" aria-selected={tab === "sandbox"} onClick={() => setTab("sandbox")}
+              className={cx("flex h-8 items-center gap-1.5 rounded-[5px] px-3 text-xs font-medium transition", tab === "sandbox" ? "bg-bg text-ink shadow-[0_0_0_1px_var(--line)]" : "text-ink-2 hover:text-ink")}>
+              <FlaskConical className="size-3.5" aria-hidden="true" />Create PO &amp; test
+            </button>
+          </div>
         </div>
-        <Samples onUse={(s) => void start(() => api.submitSample(s.id), s.title)} />
+        {tab === "sandbox" ? (
+          <Sandbox onStarted={start} />
+        ) : (
+          <>
+            <Dropzone add={(more) => setFiles((f) => [...f, ...more])} />
+            <FileChips files={files} remove={(i) => setFiles((f) => f.filter((_, j) => j !== i))} />
+            {pasting
+              ? <textarea autoFocus value={email} onChange={(e) => setEmail(e.target.value)} rows={6} placeholder="Paste the supplier's email here"
+                  aria-label="Email text" className="input thin-scroll mt-3 h-auto w-full resize-y py-2 font-mono text-sm leading-relaxed" />
+              : <button type="button" onClick={() => setPasting(true)} className="mt-3 flex items-center gap-1.5 text-sm text-ink-2 hover:text-ink"><ClipboardPaste className="size-4" />Paste the email text</button>}
+            {error && <div className="mt-3"><ErrorNote message={error} /></div>}
+            <div className="mt-4 flex justify-end">
+              <Button variant="primary" className="h-9 px-4" disabled={!ready} busy={busy} onClick={() => void start(() => api.upload(files, email), files[0]?.name ?? "Pasted email")}>Add</Button>
+            </div>
+            <Samples onUse={(s) => void start(() => api.submitSample(s.id), s.title)} />
+          </>
+        )}
       </div>
     </div>
   );

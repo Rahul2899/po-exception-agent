@@ -1,0 +1,41 @@
+{
+  "note": "Forwarded thread: old draft below says 3.10 EUR, top reply revises price to 3.28 EUR (+5.8%) -> buyer review.",
+  "po_number": "4910000015",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "1,400",
+        "unit": "kg",
+        "unit_price": "3.28",
+        "delivery_date": "16 April 2027"
+      },
+      "quantity": "1400",
+      "unit_price": "3.28",
+      "delivery_date": "2027-04-16",
+      "parts": [],
+      "exceptions": [
+        "price_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S09",
+  "received_on": "2027-03-22",
+  "title": "Forwarded thread with revised price on top",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "thread",
+    "price"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

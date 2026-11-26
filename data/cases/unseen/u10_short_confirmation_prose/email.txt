@@ -1,0 +1,10 @@
+From: orders@zuiderzee-packaging.example
+Date: Mon, 15 Mar 2027 16:00:00 +0100
+Subject: Partial confirmation PO 4910000010
+
+Hello,
+
+For PO 4910000010, our depot can only confirm 300 pcs of EUR pallet EPAL right now at EUR 11.50 each for delivery on 6 April 2027. We cannot confirm the remaining 200 pcs yet and will come back to you once timber arrives.
+
+Thanks,
+Zuiderzee Packaging B.V.
