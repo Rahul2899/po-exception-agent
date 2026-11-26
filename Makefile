@@ -30,6 +30,8 @@ serve: api
 app: fixtures            ## API plus the built web app on http://127.0.0.1:4173 (Ctrl-C stops both)
 	cd web && pnpm build
 	uv run poagent serve --port 8000 --feed & api=$$!; trap 'kill $$api' EXIT INT TERM; cd web && pnpm preview
+web-install:
+	cd web && pnpm install
 web-dev:        ## Frontend on http://127.0.0.1:5173
 	cd web && pnpm dev
 web-build:

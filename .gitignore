@@ -2,6 +2,9 @@
 .env
 .env.*
 !.env.example
+# Local agent rules and voice synthesis intermediates
+AGENTS.md
+docs/video/voice/
 # Python
 __pycache__/
 *.py[cod]

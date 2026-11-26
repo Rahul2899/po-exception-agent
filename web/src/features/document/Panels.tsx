@@ -1,6 +1,6 @@
 import { Bot, Link2, Send, User } from "lucide-react";
 import { useState } from "react";
-import { api } from "@/api/client";
+import { announceChange, api } from "@/api/client";
 import type { Activity, DocumentDetail } from "@/api/types";
 import { useResource } from "@/api/useResource";
 import { toast } from "@/components/Toaster";
@@ -37,6 +37,7 @@ export function LinkOrder({ doc, onDoc }: { doc: DocumentDetail; onDoc: OnDoc })
     setBusy(true);
     try {
       onDoc(await api.link(doc.id, po.trim()));
+      announceChange();
       toast(`Linked to PO ${po.trim()} and checked again`);
     } catch (e) {
       toast((e as Error).message, { error: true });
