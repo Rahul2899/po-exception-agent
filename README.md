@@ -1,6 +1,6 @@
 # Plumbline
 
-Supplier confirmations arrive by email. The original purchase order lives in the ERP. Plumbline compares the two, records confirmations it can verify, and shows buyers the source of any discrepancy they need to review.
+Suppliers confirm orders by email and PDF. The original purchase order lives in the purchasing system (ERP). Plumbline compares the two, records confirmations it can verify, and shows buyers the source of any discrepancy they need to review.
 
 [Watch the 3:10 captioned walkthrough](docs/video/README.md)
 
@@ -24,7 +24,7 @@ The reader extracts prices, quantities, delivery dates, and source quotes. Pytho
 
 [Architecture](docs/architecture.md) · [Design decisions](docs/decisions/implementation.md) · [Optional n8n integration](integrations/n8n/README.md)
 
-## Evaluation
+## What the tests showed
 
 The frozen evaluation used an offline reader and 400 synthetic confirmations held back from tuning. Of **1,139 automatically accepted items**, **one needed clarification** because the email and PDF gave different delivery dates (95% Wilson interval **0.02%–0.50%**). The system missed the quantity-change recall target and both delivery-date detection targets.
 
@@ -37,4 +37,6 @@ make check
 pnpm --dir web typecheck
 ```
 
-`make app` and `make check` unpack the synthetic fixtures. Run `make fixtures` first if you invoke the Python CLI or pytest directly.
+`make app` and `make check` unpack the demo and development fixtures. Run `make fixtures` before using the Python CLI or pytest directly. The [handwritten Golden cases](data/cases/golden/) are readable in Git.
+
+The 400 held-out confirmations belong to the separate frozen evaluation. The repository includes the saved report and counts that the **Quality** tab displays.

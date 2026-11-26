@@ -152,7 +152,9 @@ def write_stress_report(result: StressResult, out_dir: Path) -> None:
         "",
         f"Split {result.split}, extractor `{result.extractor}` with injected faults, "
         f"{result.n_docs} documents, seed {result.seed}. Every rate is `k/n (rate, 95% Wilson "
-        "interval)`. Definitions are in NOTES_F.md.",
+        "interval)`. Among automatically accepted items, an unsafe route is one that needed "
+        "buyer review or supplier follow-up. A wrong value means the system misread at least "
+        "one field used to make the decision.",
         "",
     ]
     reading = ["## Reading", "", *_reading(result), ""]
