@@ -1,0 +1,39 @@
+{
+  "note": "Unit price omitted in German prose ('Tagespreis bei Verladung') -> missing_info, ask_supplier.",
+  "po_number": "4910000019",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "3.200",
+        "unit": "kg",
+        "delivery_date": "22.04.2027"
+      },
+      "quantity": "3200",
+      "unit_price": null,
+      "delivery_date": "2027-04-22",
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S04",
+  "received_on": "2027-03-26",
+  "title": "Missing price in German prose",
+  "tags": [
+    "unseen",
+    "prose",
+    "de",
+    "missing"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

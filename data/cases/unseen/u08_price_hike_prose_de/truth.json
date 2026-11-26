@@ -1,0 +1,40 @@
+{
+  "note": "+5.5% cocoa price hike in German prose -> buyer review.",
+  "po_number": "4910000008",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "900",
+        "unit": "kg",
+        "unit_price": "5,91",
+        "delivery_date": "14.04.2027"
+      },
+      "quantity": "900",
+      "unit_price": "5.91",
+      "delivery_date": "2027-04-14",
+      "parts": [],
+      "exceptions": [
+        "price_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S04",
+  "received_on": "2027-03-12",
+  "title": "German prose cocoa price hike",
+  "tags": [
+    "unseen",
+    "prose",
+    "de",
+    "price"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

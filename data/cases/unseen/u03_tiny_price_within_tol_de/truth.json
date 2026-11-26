@@ -1,0 +1,40 @@
+{
+  "note": "Small +0.74% / +10 EUR price increase in German prose, within both 2% and 50 EUR tolerances.",
+  "po_number": "4910000003",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "1.000",
+        "unit": "Stk",
+        "unit_price": "1,36",
+        "delivery_date": "26.03.2027"
+      },
+      "quantity": "1000",
+      "unit_price": "1.36",
+      "delivery_date": "2027-03-26",
+      "parts": [],
+      "exceptions": [
+        "price_change"
+      ],
+      "route": "auto_accept",
+      "alert_level": null
+    }
+  ],
+  "route": "auto_accept",
+  "injection": false,
+  "supplier_id": "S03",
+  "received_on": "2027-03-05",
+  "title": "Minor price increase within tolerance",
+  "tags": [
+    "unseen",
+    "prose",
+    "de",
+    "price"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

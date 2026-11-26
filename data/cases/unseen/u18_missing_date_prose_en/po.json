@@ -1,0 +1,18 @@
+{
+  "po_number": "4910000018",
+  "supplier_id": "S10",
+  "po_date": "2027-03-22",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M038",
+      "description": "Hazelnut kernels whole",
+      "quantity": "600",
+      "unit": "KG",
+      "unit_price": "9.80",
+      "currency": "EUR",
+      "requested_date": "2027-04-20",
+      "criticality": "B"
+    }
+  ]
+}

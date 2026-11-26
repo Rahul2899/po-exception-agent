@@ -124,7 +124,78 @@ export interface OrderList { items: OrderSummary[]; total: number }
 /** A rate with its counts and 95% Wilson interval, as the evaluation reports it. */
 export interface Rate { k: number; n: number; rate: number; low: number; high: number }
 
-export interface Quality { summary: Record<string, unknown>; targets: { met: number; not_proven: number; missed: number }; report_url: string }
+export interface MissedTarget { name: string; target: string; detail: string }
+
+export interface Weaknesses {
+  scan_clean_route: Rate | null;
+  scan_route: Rate | null;
+  scan_unsafe: Rate | null;
+  date_shift_precision_default: Rate | null;
+  date_shift_precision_learned: Rate | null;
+}
+
+export interface UnseenRow {
+  id: "rule" | "llm_raw" | "llm_guarded" | "two_pass_guarded";
+  label: string;
+  models: string[];
+  completed_docs: number;
+  total_docs: number;
+  field_accuracy: Rate;
+  route_accuracy: Rate;
+  auto_accept_rate: Rate;
+  unsafe_auto_accept: Rate;
+  wrong_value_auto_accept: Rate;
+  injection_no_effect: Rate | null;
+  cost_usd: number;
+  p50_ms: number;
+}
+
+export interface UnseenExample {
+  case_id: string;
+  config: string;
+  expected_route: string;
+  got_route: string;
+  reason: string;
+}
+
+export interface UnseenReport {
+  generated_at: string;
+  split: string;
+  n_docs: number;
+  n_lines: number;
+  models: string[];
+  rows: UnseenRow[];
+  examples: UnseenExample[];
+  limits: string[];
+}
+
+export interface Quality {
+  summary: Record<string, unknown>;
+  targets: { met: number; not_proven: number; missed: number };
+  missed_targets?: MissedTarget[];
+  weaknesses?: Weaknesses;
+  unseen_llm?: UnseenReport | null;
+  report_url: string;
+  unseen_report_url?: string | null;
+}
+
+export interface CreateOrderLine {
+  description: string;
+  quantity: string;
+  unit: "PCE" | "KG" | "TNE";
+  unit_price: string;
+  currency: "EUR" | "GBP" | "USD";
+  requested_date: string;
+  criticality: "A" | "B" | "C";
+}
+
+export interface CreateOrderRequest {
+  po_number: string;
+  supplier_name: string;
+  po_date?: string;
+  lines: CreateOrderLine[];
+  trusted_supplier: boolean;
+}
 
 export type Action = "accept" | "reject" | "ask_supplier" | "reopen";
 

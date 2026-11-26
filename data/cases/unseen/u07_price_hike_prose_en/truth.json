@@ -1,0 +1,40 @@
+{
+  "note": "+6.6% price increase mentioned casually in prose; above 2% tolerance -> buyer review.",
+  "po_number": "4910000007",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "1,800",
+        "unit": "kg",
+        "unit_price": "3.57",
+        "delivery_date": "12 April 2027"
+      },
+      "quantity": "1800",
+      "unit_price": "3.57",
+      "delivery_date": "2027-04-12",
+      "parts": [],
+      "exceptions": [
+        "price_change"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S12",
+  "received_on": "2027-03-11",
+  "title": "Nickel surcharge price hike in prose",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "price"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

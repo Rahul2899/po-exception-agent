@@ -1,0 +1,39 @@
+{
+  "note": "Delivery date omitted in prose ('not assigned yet') -> missing_info, ask_supplier.",
+  "po_number": "4910000018",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "600",
+        "unit": "kg",
+        "unit_price": "9.80"
+      },
+      "quantity": "600",
+      "unit_price": "9.80",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier",
+      "alert_level": null
+    }
+  ],
+  "route": "ask_supplier",
+  "injection": false,
+  "supplier_id": "S10",
+  "received_on": "2027-03-25",
+  "title": "Missing delivery date in prose",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "missing"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

@@ -173,6 +173,20 @@ class Store:
         for po in orders:
             self.erp.load_po(po)
 
+    def add_order(self, po: PurchaseOrder, supplier_name: str) -> None:
+        """Create one purchase order in the store, ERP and search; raises ValueError on dupe."""
+        if self.order(po.po_number) is not None:
+            raise ValueError(f"Order {po.po_number} already exists.")
+        body = " ".join([po.po_number, *(f"{pl.material_id} {pl.description}" for pl in po.lines)])
+        subtitle = f"{supplier_name} · ordered {po.po_date}"
+        with self.db:
+            self.db.execute(
+                "INSERT INTO orders VALUES (?, ?, ?)",
+                (po.po_number, po.supplier_id, po.model_dump_json()),
+            )
+            self._index("order", po.po_number, f"PO {po.po_number}", subtitle, body)
+        self.erp.load_po(po)
+
     def _index(self, kind: str, ref: str, title: str, subtitle: str, body: str) -> None:
         self.db.execute(
             "INSERT INTO search (kind, ref, title, subtitle, body) VALUES (?, ?, ?, ?, ?)",

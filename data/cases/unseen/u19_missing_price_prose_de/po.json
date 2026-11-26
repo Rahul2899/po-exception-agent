@@ -1,0 +1,18 @@
+{
+  "po_number": "4910000019",
+  "supplier_id": "S04",
+  "po_date": "2027-03-23",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M034",
+      "description": "Rapsöl raffiniert",
+      "quantity": "3200",
+      "unit": "KG",
+      "unit_price": "1.45",
+      "currency": "EUR",
+      "requested_date": "2027-04-22",
+      "criticality": "B"
+    }
+  ]
+}

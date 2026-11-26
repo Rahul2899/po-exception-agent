@@ -1,0 +1,10 @@
+From: orders@donauwerk-handels.example
+Date: Mon, 15 Mar 2027 08:15:00 +0100
+Subject: Delay notice - Order 4910000009
+
+Dear buyer,
+
+We have booked PO 4910000009 for 2,200 kg Stahlblech DC01 1,5 mm at 1.12 EUR/kg. Unfortunately our rolling mill has a maintenance shutdown, so the earliest delivery we can confirm is 18 April 2027.
+
+Apologies for the delay,
+Donauwerk Handels GmbH

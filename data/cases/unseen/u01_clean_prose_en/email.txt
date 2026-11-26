@@ -1,0 +1,11 @@
+From: orders@zuiderzee-packaging.example
+Date: Tue, 2 Mar 2027 09:14:00 +0100
+Subject: Re: Purchase Order 4910000001
+
+Hi purchasing team,
+
+Thanks for sending over PO 4910000001. We are happy to confirm all 2,000 pcs of Carton 400x300x200 mm at the agreed price of EUR 0.85 per pc, scheduled for delivery on 24 March 2027.
+
+Best regards,
+Pieter de Vries
+Zuiderzee Packaging B.V.

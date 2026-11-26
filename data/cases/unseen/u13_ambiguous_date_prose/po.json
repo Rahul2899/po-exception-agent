@@ -1,0 +1,18 @@
+{
+  "po_number": "4910000013",
+  "supplier_id": "S11",
+  "po_date": "2027-03-17",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M015",
+      "description": "Hex nut M8 A2",
+      "quantity": "5000",
+      "unit": "PCE",
+      "unit_price": "0.09",
+      "currency": "GBP",
+      "requested_date": "2027-05-06",
+      "criticality": "B"
+    }
+  ]
+}

@@ -15,7 +15,8 @@ import sqlite3
 import threading
 from collections.abc import AsyncIterator, Callable
 from contextlib import asynccontextmanager
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
+from decimal import Decimal
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
@@ -46,7 +47,7 @@ from poagent.api.mailbox import Mailbox
 from poagent.api.worker import Worker
 from poagent.config import Config, load_config
 from poagent.llm import key_available
-from poagent.models import PurchaseOrder
+from poagent.models import ExceptionType, POLine, PurchaseOrder, SupplierProfile
 from poagent.shapes import (
     Connector,
     DocumentDetail,
@@ -103,6 +104,25 @@ class LinkRequest(BaseModel):
 
 class FeedRequest(BaseModel):
     running: bool
+
+
+class CreateOrderLine(BaseModel):
+    description: str = Field(min_length=2, max_length=200)
+    quantity: Decimal = Field(gt=0, le=Decimal("10000000"))
+    unit: Literal["PCE", "KG", "TNE"] = "KG"
+    unit_price: Decimal = Field(gt=0, le=Decimal("1000000"))
+    currency: Literal["EUR", "GBP", "USD"] = "EUR"
+    requested_date: date
+    criticality: Literal["A", "B", "C"] = "B"
+    material_id: str | None = Field(default=None, max_length=40)
+
+
+class CreateOrderRequest(BaseModel):
+    po_number: str = Field(max_length=20)
+    supplier_name: str = Field(min_length=2, max_length=120)
+    po_date: date | None = None
+    lines: list[CreateOrderLine] = Field(min_length=1, max_length=10)
+    trusted_supplier: bool = True
 
 
 def services(request: Request) -> Services:
@@ -408,6 +428,57 @@ def orders(
     return {"items": items, "total": len(items)}
 
 
+@posting.post("/orders", status_code=201, response_model=OrderDetail)
+def create_order(app: App, body: CreateOrderRequest) -> OrderDetail:
+    """Create a purchase order in the demo ERP so visitors can test their own confirmations."""
+    number = body.po_number.strip()
+    if not PO_NUMBER.match(number):
+        raise HTTPException(400, "Enter an order number of 6 to 12 digits.")
+    raw_supplier = body.supplier_name.strip()
+    matched = next(
+        (
+            s
+            for s in app.worker.master.suppliers
+            if raw_supplier.casefold() in (s.supplier_id.casefold(), s.name.casefold())
+        ),
+        None,
+    )
+    supplier_id = matched.supplier_id if matched else raw_supplier
+    display_name = matched.name if matched else raw_supplier
+    po_lines = [
+        POLine(
+            line_no=i,
+            material_id=(ln.material_id or f"CUSTOM-{i}").strip(),
+            description=ln.description.strip(),
+            quantity=ln.quantity,
+            unit=ln.unit,
+            unit_price=ln.unit_price,
+            currency=ln.currency,
+            requested_date=ln.requested_date,
+            criticality=ln.criticality,
+        )
+        for i, ln in enumerate(body.lines, 1)
+    ]
+    po = PurchaseOrder(
+        po_number=number,
+        supplier_id=supplier_id,
+        po_date=body.po_date or app.clock().date(),
+        lines=po_lines,
+    )
+    try:
+        app.store.add_order(po, display_name)
+    except ValueError as error:
+        raise HTTPException(409, str(error)) from error
+    if matched is None:
+        mode: Literal["auto", "review"] = "auto" if body.trusted_supplier else "review"
+        app.worker.profiles[supplier_id] = SupplierProfile(
+            supplier_id=supplier_id,
+            kw_weekday=app.config.dates.kw_default_weekday,
+            mode={x: mode for x in ExceptionType},
+        )
+    return order_detail(app, po)
+
+
 @router.get("/orders/{po_number}", response_model=OrderDetail)
 def order(app: App, po_number: str) -> OrderDetail:
     """One order: requested versus confirmed per line, and its documents."""
@@ -470,6 +541,15 @@ def quality_report() -> PlainTextResponse:
     report = REPORTS / "eval_report.md"
     if not report.is_file():
         raise HTTPException(404, "No evaluation report yet.")
+    return PlainTextResponse(report.read_text(encoding="utf-8"), media_type="text/markdown")
+
+
+@router.get("/quality/unseen-report")
+def quality_unseen_report() -> PlainTextResponse:
+    """The unseen free-form LLM evaluation report (markdown)."""
+    report = REPORTS / "unseen_llm_report.md"
+    if not report.is_file():
+        raise HTTPException(404, "No unseen LLM evaluation report yet.")
     return PlainTextResponse(report.read_text(encoding="utf-8"), media_type="text/markdown")
 
 

@@ -1,0 +1,18 @@
+{
+  "po_number": "4910000007",
+  "supplier_id": "S12",
+  "po_date": "2027-03-10",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M005",
+      "description": "Stainless sheet 1.4301 2.0 mm",
+      "quantity": "1800",
+      "unit": "KG",
+      "unit_price": "3.35",
+      "currency": "GBP",
+      "requested_date": "2027-04-12",
+      "criticality": "B"
+    }
+  ]
+}

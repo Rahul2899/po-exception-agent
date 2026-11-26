@@ -127,7 +127,7 @@ def _rate(found: Any) -> dict[str, Any] | None:
 
 
 def quality(reports: Path) -> dict[str, Any] | None:
-    """The few numbers that matter, from the held-out test run and the dev stress test."""
+    """The numbers that matter: unseen LLM benchmark, held-out pipeline run, weaknesses, stress."""
     path = reports / "eval_test.json"
     if not path.is_file():
         return None
@@ -149,13 +149,51 @@ def quality(reports: Path) -> dict[str, Any] | None:
         "lines": result["n_lines"],
         "worst_miss": result.get("worst_miss"),
     }
-    outcomes = [t["outcome"] for t in result.get("targets", [])]
+    raw_targets = result.get("targets", [])
+    outcomes = [t["outcome"] for t in raw_targets]
     targets = {
         "met": outcomes.count("met"),
         "missed": outcomes.count("missed"),
         "not_proven": outcomes.count("point_estimate_met_not_proven"),
     }
-    return {"summary": summary, "targets": targets, "report_url": "/api/quality/report"}
+    missed_targets = [
+        {"name": t["name"], "target": t["target"], "detail": t["detail"]}
+        for t in raw_targets
+        if t.get("outcome") == "missed"
+    ]
+    unseen_path = reports / "unseen_llm_eval.json"
+    unseen_md = reports / "unseen_llm_report.md"
+    return {
+        "summary": summary,
+        "targets": targets,
+        "missed_targets": missed_targets,
+        "weaknesses": _weaknesses(result),
+        "unseen_llm": json.loads(unseen_path.read_text()) if unseen_path.is_file() else None,
+        "report_url": "/api/quality/report",
+        "unseen_report_url": "/api/quality/unseen-report" if unseen_md.is_file() else None,
+    }
+
+
+def _stat_precision(stats: list[dict[str, Any]], name: str) -> dict[str, Any] | None:
+    found = next((s for s in stats if s.get("exception") == name), None)
+    return _rate(found.get("precision")) if found else None
+
+
+def _weaknesses(result: dict[str, Any]) -> dict[str, Any]:
+    """Honest weak spots from the held-out report: OCR scan drop and supplier-quirk precision."""
+    scan = result.get("scan_comparison") or {}
+    learned = result.get("with_learned_profiles") or {}
+    return {
+        "scan_clean_route": _rate(scan.get("clean_route_accuracy")),
+        "scan_route": _rate(scan.get("scan_route_accuracy")),
+        "scan_unsafe": _rate(scan.get("scan_unsafe_auto_accept")),
+        "date_shift_precision_default": _stat_precision(
+            result.get("exception_stats", []), "date_shift"
+        ),
+        "date_shift_precision_learned": _stat_precision(
+            learned.get("exception_stats", []), "date_shift"
+        ),
+    }
 
 
 def _stress(path: Path) -> dict[str, Any]:

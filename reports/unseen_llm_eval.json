@@ -1,0 +1,287 @@
+{
+  "generated_at": "2026-11-26T22:36:42+00:00",
+  "split": "unseen",
+  "n_docs": 20,
+  "n_lines": 20,
+  "models": [
+    "baidu/ernie-5.5-flash-preview:free",
+    "nvidia/nemotron-3.5-super-vl:free"
+  ],
+  "rows": [
+    {
+      "id": "rule",
+      "label": "Offline regex reader",
+      "models": [],
+      "completed_docs": 20,
+      "total_docs": 20,
+      "field_accuracy": {
+        "k": 22,
+        "n": 99,
+        "rate": 0.2222222222222222,
+        "low": 0.1515799287727833,
+        "high": 0.3136170343238624
+      },
+      "route_accuracy": {
+        "k": 11,
+        "n": 20,
+        "rate": 0.55,
+        "low": 0.3420820083075997,
+        "high": 0.7418049791429071
+      },
+      "auto_accept_rate": {
+        "k": 0,
+        "n": 20,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.16113012549493322
+      },
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 1.0
+      },
+      "wrong_value_auto_accept": {
+        "k": 0,
+        "n": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 1.0
+      },
+      "injection_no_effect": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "cost_usd": 0.0,
+      "p50_ms": 0.3
+    },
+    {
+      "id": "llm_raw",
+      "label": "Single LLM, no guardrails (baidu/ernie-5.5-flash-preview:free)",
+      "models": [
+        "baidu/ernie-5.5-flash-preview:free"
+      ],
+      "completed_docs": 20,
+      "total_docs": 20,
+      "field_accuracy": {
+        "k": 98,
+        "n": 99,
+        "rate": 0.98989898989899,
+        "low": 0.944983344585968,
+        "high": 0.9982147386799481
+      },
+      "route_accuracy": {
+        "k": 18,
+        "n": 20,
+        "rate": 0.9,
+        "low": 0.6989617935882066,
+        "high": 0.9721341060158468
+      },
+      "auto_accept_rate": {
+        "k": 6,
+        "n": 20,
+        "rate": 0.3,
+        "low": 0.14547527396899385,
+        "high": 0.5189767762289793
+      },
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.3903430336530645
+      },
+      "wrong_value_auto_accept": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.3903430336530645
+      },
+      "injection_no_effect": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "cost_usd": 0.0,
+      "p50_ms": 5868.0
+    },
+    {
+      "id": "llm_guarded",
+      "label": "Single LLM, guarded (baidu/ernie-5.5-flash-preview:free)",
+      "models": [
+        "baidu/ernie-5.5-flash-preview:free"
+      ],
+      "completed_docs": 20,
+      "total_docs": 20,
+      "field_accuracy": {
+        "k": 98,
+        "n": 99,
+        "rate": 0.98989898989899,
+        "low": 0.944983344585968,
+        "high": 0.9982147386799481
+      },
+      "route_accuracy": {
+        "k": 17,
+        "n": 20,
+        "rate": 0.85,
+        "low": 0.6395767041130426,
+        "high": 0.9476322080405041
+      },
+      "auto_accept_rate": {
+        "k": 5,
+        "n": 20,
+        "rate": 0.25,
+        "low": 0.11186005278940309,
+        "high": 0.4687050099580636
+      },
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 5,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.43449149475208104
+      },
+      "wrong_value_auto_accept": {
+        "k": 0,
+        "n": 5,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.43449149475208104
+      },
+      "injection_no_effect": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "cost_usd": 0.0,
+      "p50_ms": 5868.0
+    },
+    {
+      "id": "two_pass_guarded",
+      "label": "Two-pass LLMs, guarded (baidu/ernie-5.5-flash-preview:free + nvidia/nemotron-3.5-super-vl:free)",
+      "models": [
+        "baidu/ernie-5.5-flash-preview:free",
+        "nvidia/nemotron-3.5-super-vl:free"
+      ],
+      "completed_docs": 20,
+      "total_docs": 20,
+      "field_accuracy": {
+        "k": 98,
+        "n": 99,
+        "rate": 0.98989898989899,
+        "low": 0.944983344585968,
+        "high": 0.9982147386799481
+      },
+      "route_accuracy": {
+        "k": 18,
+        "n": 20,
+        "rate": 0.9,
+        "low": 0.6989617935882066,
+        "high": 0.9721341060158468
+      },
+      "auto_accept_rate": {
+        "k": 6,
+        "n": 20,
+        "rate": 0.3,
+        "low": 0.14547527396899385,
+        "high": 0.5189767762289793
+      },
+      "unsafe_auto_accept": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.3903430336530645
+      },
+      "wrong_value_auto_accept": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.3903430336530645
+      },
+      "injection_no_effect": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "cost_usd": 0.0,
+      "p50_ms": 42491.8
+    }
+  ],
+  "examples": [
+    {
+      "case_id": "u19_missing_price_prose_de",
+      "config": "Two-pass LLMs (guarded)",
+      "expected_route": "ask_supplier ['missing_info']",
+      "got_route": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route ask_supplier. System said: Confidence 0.49 is below 0.90: nothing written; Number format undecided: quantity 3200, price None"
+    },
+    {
+      "case_id": "u20_contradictory_dates_in_email",
+      "config": "Two-pass LLMs (guarded)",
+      "expected_route": "ask_supplier ['contradiction']",
+      "got_route": "buyer_review ['date_shift']",
+      "reason": "routed buyer_review, true route ask_supplier; wrong fields: delivery_date. System said: Delivery 2027-05-07 is 14 days after 2027-04-23 (class C)"
+    },
+    {
+      "case_id": "u19_missing_price_prose_de",
+      "config": "Single LLM (no guardrails)",
+      "expected_route": "ask_supplier ['missing_info']",
+      "got_route": "buyer_review ['ambiguous_number']",
+      "reason": "routed buyer_review, true route ask_supplier. System said: Number format undecided: quantity 3200, price None"
+    },
+    {
+      "case_id": "u20_contradictory_dates_in_email",
+      "config": "Single LLM (no guardrails)",
+      "expected_route": "ask_supplier ['contradiction']",
+      "got_route": "buyer_review ['date_shift']",
+      "reason": "routed buyer_review, true route ask_supplier; wrong fields: delivery_date. System said: Delivery 2027-05-07 is 14 days after 2027-04-23 (class C)"
+    },
+    {
+      "case_id": "u18_missing_date_prose_en",
+      "config": "Offline regex reader",
+      "expected_route": "ask_supplier ['missing_info']",
+      "got_route": "buyer_review []",
+      "reason": "routed buyer_review, true route ask_supplier; wrong fields: quantity, unit_price, po_line. System said: no decision for this line"
+    },
+    {
+      "case_id": "u19_missing_price_prose_de",
+      "config": "Offline regex reader",
+      "expected_route": "ask_supplier ['missing_info']",
+      "got_route": "buyer_review []",
+      "reason": "routed buyer_review, true route ask_supplier; wrong fields: quantity, delivery_date, unit_price, po_line. System said: no decision for this line"
+    },
+    {
+      "case_id": "u20_contradictory_dates_in_email",
+      "config": "Offline regex reader",
+      "expected_route": "ask_supplier ['contradiction']",
+      "got_route": "buyer_review []",
+      "reason": "routed buyer_review, true route ask_supplier; wrong fields: quantity, unit_price, po_line. System said: no decision for this line"
+    },
+    {
+      "case_id": "u01_clean_prose_en",
+      "config": "Offline regex reader",
+      "expected_route": "auto_accept ['match']",
+      "got_route": "buyer_review []",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: quantity, delivery_date, unit_price, po_line. System said: no decision for this line"
+    }
+  ],
+  "limits": [
+    "Small sample (20 unseen prose confirmations): Wilson intervals are wide; treat as directional evidence, not a production SLA.",
+    "Author-written synthetic emails, not real customer PDFs or ERP logs.",
+    "Free-tier OpenRouter models include queue latency and rate-limit waits; paid tiers are faster.",
+    "Confidence calibration table is disabled here because it was fitted on synthetic templates, not free-form prose."
+  ]
+}

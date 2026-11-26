@@ -1,0 +1,10 @@
+From: sales@ashford-pell.example
+Date: Thu, 18 Mar 2027 10:30:00 +0000
+Subject: Confirmation PO 4910000013
+
+Hi,
+
+Confirming PO 4910000013 for 5,000 pcs Hex nut M8 A2 at GBP 0.09 per pc. Planned delivery date is 05/06/2027.
+
+Cheers,
+Ashford & Pell Fixings Ltd

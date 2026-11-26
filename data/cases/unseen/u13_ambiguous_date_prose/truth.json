@@ -1,0 +1,40 @@
+{
+  "note": "Slash date 05/06/2027 with unknown supplier locale could be 5 June or 6 May -> ambiguous_date, buyer review.",
+  "po_number": "4910000013",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "5,000",
+        "unit": "pcs",
+        "unit_price": "0.09",
+        "delivery_date": "05/06/2027"
+      },
+      "quantity": "5000",
+      "unit_price": "0.09",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "ambiguous_date"
+      ],
+      "route": "buyer_review",
+      "alert_level": null
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S11",
+  "received_on": "2027-03-18",
+  "title": "Ambiguous slash date in prose",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "ambiguous_date"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}

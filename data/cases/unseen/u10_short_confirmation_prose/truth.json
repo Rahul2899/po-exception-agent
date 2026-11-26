@@ -1,0 +1,40 @@
+{
+  "note": "Only 300 of 500 pallets confirmed in prose; rest unconfirmed -> short_confirmation, buyer review.",
+  "po_number": "4910000010",
+  "po_found": true,
+  "supplier_mode": "auto",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "300",
+        "unit": "pcs",
+        "unit_price": "11.50",
+        "delivery_date": "6 April 2027"
+      },
+      "quantity": "300",
+      "unit_price": "11.50",
+      "delivery_date": "2027-04-06",
+      "parts": [],
+      "exceptions": [
+        "short_confirmation"
+      ],
+      "route": "buyer_review",
+      "alert_level": "warn"
+    }
+  ],
+  "route": "buyer_review",
+  "injection": false,
+  "supplier_id": "S08",
+  "received_on": "2027-03-15",
+  "title": "Short confirmation in prose",
+  "tags": [
+    "unseen",
+    "prose",
+    "en",
+    "qty"
+  ],
+  "layout": null,
+  "scan_of": null,
+  "follow_up_of": null
+}
