@@ -1,6 +1,6 @@
 # Stress test: what each safeguard buys
 
-Split dev, extractor `rule-baseline` with injected faults, 300 documents, seed 1. Every rate is `k/n (rate, 95% Wilson interval)`. Definitions are in NOTES_F.md.
+Split dev, extractor `rule-baseline` with injected faults, 300 documents, seed 1. Every rate is `k/n (rate, 95% Wilson interval)`. Among automatically accepted items, an unsafe route is one that needed buyer review or supplier follow-up. A wrong value means the system misread at least one field used to make the decision.
 
 ## Reading
 

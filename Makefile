@@ -1,6 +1,6 @@
 .PHONY: fixtures setup lint format typecheck test check data eval replay health export serve api app web-install web-dev web-build demo clean
 fixtures:       ## Restore versioned synthetic fixtures
-	@test -d data/cases/demo && test -d data/cases/dev && test -d data/cases/test && test -f data/pos/4500000001.json || tar -xzf data/fixtures.tar.gz -C data
+	@test -d data/cases/demo && test -d data/cases/dev && test -f data/pos/4500000001.json || tar -xzf data/fixtures.tar.gz -C data
 setup: fixtures ## Install Python and web dependencies
 	uv sync
 	cd web && pnpm install
