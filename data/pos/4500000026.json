@@ -1,0 +1,29 @@
+{
+  "po_number": "4500000026",
+  "supplier_id": "S08",
+  "po_date": "2027-03-02",
+  "lines": [
+    {
+      "line_no": 1,
+      "material_id": "M025",
+      "description": "Europalette EPAL",
+      "quantity": "2250",
+      "unit": "PCE",
+      "unit_price": "11.3850",
+      "currency": "EUR",
+      "requested_date": "2027-03-23",
+      "criticality": "A"
+    },
+    {
+      "line_no": 2,
+      "material_id": "M027",
+      "description": "Umreifungsband PP 12 mm",
+      "quantity": "200",
+      "unit": "PCE",
+      "unit_price": "10.2900",
+      "currency": "EUR",
+      "requested_date": "2027-03-25",
+      "criticality": "C"
+    }
+  ]
+}

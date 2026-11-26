@@ -1,0 +1,25 @@
+{
+  "note": "Price on one line is 5% above the PO. Deviation, over the 2% tolerance: buyer review. The PO price is never overwritten.",
+  "po_number": "4500000063",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {"quantity": "25", "unit": "t", "unit_price": "859.95", "delivery_date": "21.05.2027"},
+      "quantity": "25",
+      "unit_price": "859.95",
+      "delivery_date": "2027-05-21",
+      "exceptions": ["price_change"],
+      "route": "buyer_review"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {"quantity": "2,750", "unit": "kg", "unit_price": "3.536", "delivery_date": "18.05.2027"},
+      "quantity": "2750",
+      "unit_price": "3.536",
+      "delivery_date": "2027-05-18",
+      "exceptions": ["match"],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "buyer_review"
+}

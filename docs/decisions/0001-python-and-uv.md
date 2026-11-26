@@ -20,5 +20,5 @@ Python 3.12, dependencies managed with `uv` (one lockfile, fast installs), Pydan
 ## Consequences
 
 - One language end to end, including the UI (Streamlit).
-- Strict typing catches mistakes from AI-written code early.
+- Strict typing catches interface mismatches before runtime.
 - Anyone can reproduce the environment with `uv sync`.

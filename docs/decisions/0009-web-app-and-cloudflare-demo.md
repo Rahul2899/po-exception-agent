@@ -3,7 +3,7 @@ Date: 2026-11-21
 Status: Accepted. Supersedes the UI part of [0005](0005-sqlite-and-streamlit.md); SQLite stays.
 
 ## Context
-The project is judged on the backend and the evaluation, but a recruiter also looks at the demo. A markdown report does not show the pipeline working. The owner wants a polished UI, hosted publicly on Cloudflare, where a visitor picks a sample case and sees a run and a report.
+A walkthrough can show how the pipeline and review interface work together. The delivery plan called for a sample case that a visitor could run and inspect.
 
 ## Decision
 - Frontend: React (Vite) on Cloudflare Pages.

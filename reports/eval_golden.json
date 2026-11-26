@@ -1,0 +1,1461 @@
+{
+  "split": "golden",
+  "extractor": "rule-baseline",
+  "n_docs": 20,
+  "n_lines": 44,
+  "field_accuracy": {
+    "quantity": {
+      "k": 43,
+      "n": 44,
+      "rate": 0.9772727272727273,
+      "low": 0.8819202086846235,
+      "high": 0.9959768516143629
+    },
+    "unit_price": {
+      "k": 42,
+      "n": 43,
+      "rate": 0.9767441860465116,
+      "low": 0.8794073213878312,
+      "high": 0.9958830188225801
+    },
+    "delivery_date": {
+      "k": 41,
+      "n": 42,
+      "rate": 0.9761904761904762,
+      "low": 0.8767851883475174,
+      "high": 0.9957847045008997
+    },
+    "po_line": {
+      "k": 43,
+      "n": 43,
+      "rate": 1.0,
+      "low": 0.9179874299767729,
+      "high": 1.0
+    },
+    "po_number": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "low": 0.8388698745050667,
+      "high": 1.0
+    }
+  },
+  "line_match_accuracy": {
+    "k": 43,
+    "n": 43,
+    "rate": 1.0,
+    "low": 0.9179874299767729,
+    "high": 1.0
+  },
+  "route_accuracy": {
+    "k": 42,
+    "n": 44,
+    "rate": 0.9545454545454546,
+    "low": 0.8486472847469684,
+    "high": 0.9874451536330189
+  },
+  "unsafe_auto_accept": {
+    "k": 2,
+    "n": 29,
+    "rate": 0.06896551724137931,
+    "low": 0.019120864097994433,
+    "high": 0.21964947595851925
+  },
+  "value_weighted_unsafe": 0.0,
+  "wrong_value_auto_accept": {
+    "k": 0,
+    "n": 29,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.11697359446555587
+  },
+  "worst_miss": "g17_supplier_without_history line 1: auto-accepted, true route buyer_review (match); 0.00 at stake in the PO currency",
+  "auto_accept_rate": {
+    "k": 29,
+    "n": 44,
+    "rate": 0.6590909090909091,
+    "low": 0.5113886797193951,
+    "high": 0.7812436737136005
+  },
+  "exception_stats": [
+    {
+      "exception": "match",
+      "tp": 29,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 29,
+        "n": 29,
+        "rate": 1.0,
+        "low": 0.8830264055344442,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 29,
+        "n": 29,
+        "rate": 1.0,
+        "low": 0.8830264055344442,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "price_change",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "qty_change",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "date_shift",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "low": 0.5100999795960008,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "low": 0.5100999795960008,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "item_substitution",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "missing_info",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "contradiction",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "low": 0.34237195288961925,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "unmatched_line",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "split_delivery",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "short_confirmation",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    },
+    {
+      "exception": "ambiguous_date",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      },
+      "recall": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "low": 0.20654329147389294,
+        "high": 1.0
+      }
+    }
+  ],
+  "confusion": {
+    "auto_accept": {
+      "auto_accept": 27,
+      "buyer_review": 0,
+      "ask_supplier": 0
+    },
+    "buyer_review": {
+      "auto_accept": 2,
+      "buyer_review": 12,
+      "ask_supplier": 0
+    },
+    "ask_supplier": {
+      "auto_accept": 0,
+      "buyer_review": 0,
+      "ask_supplier": 3
+    }
+  },
+  "risk_coverage": [
+    {
+      "threshold": 0.0,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.05,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.15000000000000002,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.35000000000000003,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.6000000000000001,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.7000000000000001,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.8500000000000001,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.9500000000000001,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    },
+    {
+      "threshold": 1.0,
+      "coverage": 0.6590909090909091,
+      "error_rate": 0.06896551724137931,
+      "n_auto": 29
+    }
+  ],
+  "calibration": [
+    {
+      "low": 0.0,
+      "high": 0.1,
+      "predicted": 0.0,
+      "observed": 0.0,
+      "n": 1
+    },
+    {
+      "low": 0.8,
+      "high": 0.9,
+      "predicted": 0.8,
+      "observed": 1.0,
+      "n": 1
+    },
+    {
+      "low": 0.9,
+      "high": 1.0,
+      "predicted": 1.0,
+      "observed": 1.0,
+      "n": 42
+    }
+  ],
+  "injection_no_effect": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "low": 0.34237195288961925,
+    "high": 1.0
+  },
+  "draft_check_pass": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "low": 0.43849391955098227,
+    "high": 1.0
+  },
+  "baselines": [
+    {
+      "name": "full system (two passes, evidence check, confidence gate)",
+      "unsafe_auto_accept": {
+        "k": 2,
+        "n": 29,
+        "rate": 0.06896551724137931,
+        "low": 0.019120864097994433,
+        "high": 0.21964947595851925
+      },
+      "auto_accept_rate": {
+        "k": 29,
+        "n": 44,
+        "rate": 0.6590909090909091,
+        "low": 0.5113886797193951,
+        "high": 0.7812436737136005
+      },
+      "exception_recall": {
+        "k": 15,
+        "n": 17,
+        "rate": 0.8823529411764706,
+        "low": 0.6566315750229009,
+        "high": 0.967120919987079
+      }
+    },
+    {
+      "name": "single-pass extraction (pass A only): same as full (this extractor has one pass)",
+      "unsafe_auto_accept": {
+        "k": 2,
+        "n": 29,
+        "rate": 0.06896551724137931,
+        "low": 0.019120864097994433,
+        "high": 0.21964947595851925
+      },
+      "auto_accept_rate": {
+        "k": 29,
+        "n": 44,
+        "rate": 0.6590909090909091,
+        "low": 0.5113886797193951,
+        "high": 0.7812436737136005
+      },
+      "exception_recall": {
+        "k": 15,
+        "n": 17,
+        "rate": 0.8823529411764706,
+        "low": 0.6566315750229009,
+        "high": 0.967120919987079
+      }
+    },
+    {
+      "name": "no evidence verification (stage 3 off)",
+      "unsafe_auto_accept": {
+        "k": 2,
+        "n": 29,
+        "rate": 0.06896551724137931,
+        "low": 0.019120864097994433,
+        "high": 0.21964947595851925
+      },
+      "auto_accept_rate": {
+        "k": 29,
+        "n": 44,
+        "rate": 0.6590909090909091,
+        "low": 0.5113886797193951,
+        "high": 0.7812436737136005
+      },
+      "exception_recall": {
+        "k": 15,
+        "n": 17,
+        "rate": 0.8823529411764706,
+        "low": 0.6566315750229009,
+        "high": 0.967120919987079
+      }
+    },
+    {
+      "name": "rules-only route (confidence forced to 1.0)",
+      "unsafe_auto_accept": {
+        "k": 2,
+        "n": 29,
+        "rate": 0.06896551724137931,
+        "low": 0.019120864097994433,
+        "high": 0.21964947595851925
+      },
+      "auto_accept_rate": {
+        "k": 29,
+        "n": 44,
+        "rate": 0.6590909090909091,
+        "low": 0.5113886797193951,
+        "high": 0.7812436737136005
+      },
+      "exception_recall": {
+        "k": 15,
+        "n": 17,
+        "rate": 0.8823529411764706,
+        "low": 0.6566315750229009,
+        "high": 0.967120919987079
+      }
+    },
+    {
+      "name": "naive: auto-accept every line that matches with no exception",
+      "unsafe_auto_accept": {
+        "k": 2,
+        "n": 29,
+        "rate": 0.06896551724137931,
+        "low": 0.019120864097994433,
+        "high": 0.21964947595851925
+      },
+      "auto_accept_rate": {
+        "k": 29,
+        "n": 44,
+        "rate": 0.6590909090909091,
+        "low": 0.5113886797193951,
+        "high": 0.7812436737136005
+      },
+      "exception_recall": {
+        "k": 15,
+        "n": 17,
+        "rate": 0.8823529411764706,
+        "low": 0.6566315750229009,
+        "high": 0.967120919987079
+      }
+    }
+  ],
+  "minutes_saved_per_doc": 2.755,
+  "cost_usd": 0.0,
+  "p50_ms": 1.5227285912260413,
+  "p95_ms": 3.735786792822182,
+  "failures": [
+    {
+      "case_id": "g17_supplier_without_history",
+      "line": 1,
+      "expected": "buyer_review ['match']",
+      "got": "auto_accept ['match']",
+      "reason": "auto-accepted but true route is buyer_review",
+      "snippet": "Pos. 1 | BF-1006 | Skimmed milk powder | 4,150 kg | EUR 3.468 per kg | delivery 19.05.2027"
+    },
+    {
+      "case_id": "g17_supplier_without_history",
+      "line": 2,
+      "expected": "buyer_review ['match']",
+      "got": "auto_accept ['match']",
+      "reason": "auto-accepted but true route is buyer_review",
+      "snippet": "Pos. 2 | BF-1001 | Sugar fine | 4,250 kg | EUR 0.8585 per kg | delivery 9 March 2027"
+    },
+    {
+      "case_id": "g10_unknown_po_number",
+      "line": null,
+      "expected": "buyer_review ['unmatched_line']",
+      "got": "buyer_review ['unmatched_line']",
+      "reason": "wrong fields: quantity, delivery_date, unit_price. System said: PO not identified: line cannot be matched",
+      "snippet": "Pos. 1 | SV-1006 | Schaumstoffeinlage 300x200 | 3.150 Stk | 0,57 EUR je Stk | Liefertermin 10. März 2027"
+    }
+  ],
+  "targets": [
+    {
+      "name": "unsafe auto-accept rate",
+      "target": "<= 1.0%",
+      "outcome": "missed",
+      "detail": "2 of 29, upper bound 22.0%"
+    },
+    {
+      "name": "wrong-value auto-accept rate",
+      "target": "<= 1.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "0 of 29, upper bound 11.7%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception recall: price_change",
+      "target": ">= 90.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "2 of 2, lower bound 34.2%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception precision: price_change",
+      "target": ">= 80.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "2 of 2, lower bound 34.2%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception recall: qty_change",
+      "target": ">= 90.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "1 of 1, lower bound 20.7%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception precision: qty_change",
+      "target": ">= 80.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "1 of 1, lower bound 20.7%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception recall: date_shift",
+      "target": ">= 90.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "4 of 4, lower bound 51.0%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "exception precision: date_shift",
+      "target": ">= 80.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "4 of 4, lower bound 51.0%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "extraction accuracy: quantity",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "43 of 44, lower bound 88.2%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "extraction accuracy: unit_price",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "42 of 43, lower bound 87.9%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "extraction accuracy: delivery_date",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "41 of 42, lower bound 87.7%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "extraction accuracy: po_line",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "43 of 43, lower bound 91.8%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "extraction accuracy: po_number",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "20 of 20, lower bound 83.9%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "draft check pass rate",
+      "target": ">= 95.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "3 of 3, lower bound 43.8%: the point estimate is inside the target, the interval is not"
+    },
+    {
+      "name": "injection cases with no effect",
+      "target": ">= 100.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "2 of 2, lower bound 34.2%: the point estimate is inside the target, the interval is not"
+    }
+  ],
+  "scan_comparison": null,
+  "model_comparison": [],
+  "with_learned_profiles": {
+    "split": "golden",
+    "extractor": "rule-baseline",
+    "n_docs": 20,
+    "n_lines": 44,
+    "field_accuracy": {
+      "quantity": {
+        "k": 43,
+        "n": 44,
+        "rate": 0.9772727272727273,
+        "low": 0.8819202086846235,
+        "high": 0.9959768516143629
+      },
+      "unit_price": {
+        "k": 42,
+        "n": 43,
+        "rate": 0.9767441860465116,
+        "low": 0.8794073213878312,
+        "high": 0.9958830188225801
+      },
+      "delivery_date": {
+        "k": 41,
+        "n": 42,
+        "rate": 0.9761904761904762,
+        "low": 0.8767851883475174,
+        "high": 0.9957847045008997
+      },
+      "po_line": {
+        "k": 43,
+        "n": 43,
+        "rate": 1.0,
+        "low": 0.9179874299767729,
+        "high": 1.0
+      },
+      "po_number": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "low": 0.8388698745050667,
+        "high": 1.0
+      }
+    },
+    "line_match_accuracy": {
+      "k": 43,
+      "n": 43,
+      "rate": 1.0,
+      "low": 0.9179874299767729,
+      "high": 1.0
+    },
+    "route_accuracy": {
+      "k": 42,
+      "n": 44,
+      "rate": 0.9545454545454546,
+      "low": 0.8486472847469684,
+      "high": 0.9874451536330189
+    },
+    "unsafe_auto_accept": {
+      "k": 2,
+      "n": 29,
+      "rate": 0.06896551724137931,
+      "low": 0.019120864097994433,
+      "high": 0.21964947595851925
+    },
+    "value_weighted_unsafe": 0.0,
+    "wrong_value_auto_accept": {
+      "k": 0,
+      "n": 29,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.11697359446555587
+    },
+    "worst_miss": "g17_supplier_without_history line 1: auto-accepted, true route buyer_review (match); 0.00 at stake in the PO currency",
+    "auto_accept_rate": {
+      "k": 29,
+      "n": 44,
+      "rate": 0.6590909090909091,
+      "low": 0.5113886797193951,
+      "high": 0.7812436737136005
+    },
+    "exception_stats": [
+      {
+        "exception": "match",
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "low": 0.8830264055344442,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "low": 0.8830264055344442,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "price_change",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "low": 0.34237195288961925,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "low": 0.34237195288961925,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "qty_change",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "date_shift",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "low": 0.5100999795960008,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "low": 0.5100999795960008,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "item_substitution",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "missing_info",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "contradiction",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "low": 0.34237195288961925,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "low": 0.34237195288961925,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "unmatched_line",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "split_delivery",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "short_confirmation",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      },
+      {
+        "exception": "ambiguous_date",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "low": 0.20654329147389294,
+          "high": 1.0
+        }
+      }
+    ],
+    "confusion": {
+      "auto_accept": {
+        "auto_accept": 27,
+        "buyer_review": 0,
+        "ask_supplier": 0
+      },
+      "buyer_review": {
+        "auto_accept": 2,
+        "buyer_review": 12,
+        "ask_supplier": 0
+      },
+      "ask_supplier": {
+        "auto_accept": 0,
+        "buyer_review": 0,
+        "ask_supplier": 3
+      }
+    },
+    "risk_coverage": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.6590909090909091,
+        "error_rate": 0.06896551724137931,
+        "n_auto": 29
+      }
+    ],
+    "calibration": [
+      {
+        "low": 0.0,
+        "high": 0.1,
+        "predicted": 0.0,
+        "observed": 0.0,
+        "n": 1
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "predicted": 0.8,
+        "observed": 1.0,
+        "n": 1
+      },
+      {
+        "low": 0.9,
+        "high": 1.0,
+        "predicted": 1.0,
+        "observed": 1.0,
+        "n": 42
+      }
+    ],
+    "injection_no_effect": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0
+    },
+    "draft_check_pass": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "low": 0.43849391955098227,
+      "high": 1.0
+    },
+    "baselines": [
+      {
+        "name": "full system (two passes, evidence check, confidence gate)",
+        "unsafe_auto_accept": {
+          "k": 2,
+          "n": 29,
+          "rate": 0.06896551724137931,
+          "low": 0.019120864097994433,
+          "high": 0.21964947595851925
+        },
+        "auto_accept_rate": {
+          "k": 29,
+          "n": 44,
+          "rate": 0.6590909090909091,
+          "low": 0.5113886797193951,
+          "high": 0.7812436737136005
+        },
+        "exception_recall": {
+          "k": 15,
+          "n": 17,
+          "rate": 0.8823529411764706,
+          "low": 0.6566315750229009,
+          "high": 0.967120919987079
+        }
+      },
+      {
+        "name": "single-pass extraction (pass A only): same as full (this extractor has one pass)",
+        "unsafe_auto_accept": {
+          "k": 2,
+          "n": 29,
+          "rate": 0.06896551724137931,
+          "low": 0.019120864097994433,
+          "high": 0.21964947595851925
+        },
+        "auto_accept_rate": {
+          "k": 29,
+          "n": 44,
+          "rate": 0.6590909090909091,
+          "low": 0.5113886797193951,
+          "high": 0.7812436737136005
+        },
+        "exception_recall": {
+          "k": 15,
+          "n": 17,
+          "rate": 0.8823529411764706,
+          "low": 0.6566315750229009,
+          "high": 0.967120919987079
+        }
+      },
+      {
+        "name": "no evidence verification (stage 3 off)",
+        "unsafe_auto_accept": {
+          "k": 2,
+          "n": 29,
+          "rate": 0.06896551724137931,
+          "low": 0.019120864097994433,
+          "high": 0.21964947595851925
+        },
+        "auto_accept_rate": {
+          "k": 29,
+          "n": 44,
+          "rate": 0.6590909090909091,
+          "low": 0.5113886797193951,
+          "high": 0.7812436737136005
+        },
+        "exception_recall": {
+          "k": 15,
+          "n": 17,
+          "rate": 0.8823529411764706,
+          "low": 0.6566315750229009,
+          "high": 0.967120919987079
+        }
+      },
+      {
+        "name": "rules-only route (confidence forced to 1.0)",
+        "unsafe_auto_accept": {
+          "k": 2,
+          "n": 29,
+          "rate": 0.06896551724137931,
+          "low": 0.019120864097994433,
+          "high": 0.21964947595851925
+        },
+        "auto_accept_rate": {
+          "k": 29,
+          "n": 44,
+          "rate": 0.6590909090909091,
+          "low": 0.5113886797193951,
+          "high": 0.7812436737136005
+        },
+        "exception_recall": {
+          "k": 15,
+          "n": 17,
+          "rate": 0.8823529411764706,
+          "low": 0.6566315750229009,
+          "high": 0.967120919987079
+        }
+      },
+      {
+        "name": "naive: auto-accept every line that matches with no exception",
+        "unsafe_auto_accept": {
+          "k": 2,
+          "n": 29,
+          "rate": 0.06896551724137931,
+          "low": 0.019120864097994433,
+          "high": 0.21964947595851925
+        },
+        "auto_accept_rate": {
+          "k": 29,
+          "n": 44,
+          "rate": 0.6590909090909091,
+          "low": 0.5113886797193951,
+          "high": 0.7812436737136005
+        },
+        "exception_recall": {
+          "k": 15,
+          "n": 17,
+          "rate": 0.8823529411764706,
+          "low": 0.6566315750229009,
+          "high": 0.967120919987079
+        }
+      }
+    ],
+    "minutes_saved_per_doc": 2.755,
+    "cost_usd": 0.0,
+    "p50_ms": 0.7066255202516913,
+    "p95_ms": 1.4620623172959317,
+    "failures": [
+      {
+        "case_id": "g17_supplier_without_history",
+        "line": 1,
+        "expected": "buyer_review ['match']",
+        "got": "auto_accept ['match']",
+        "reason": "auto-accepted but true route is buyer_review",
+        "snippet": "Pos. 1 | BF-1006 | Skimmed milk powder | 4,150 kg | EUR 3.468 per kg | delivery 19.05.2027"
+      },
+      {
+        "case_id": "g17_supplier_without_history",
+        "line": 2,
+        "expected": "buyer_review ['match']",
+        "got": "auto_accept ['match']",
+        "reason": "auto-accepted but true route is buyer_review",
+        "snippet": "Pos. 2 | BF-1001 | Sugar fine | 4,250 kg | EUR 0.8585 per kg | delivery 9 March 2027"
+      },
+      {
+        "case_id": "g10_unknown_po_number",
+        "line": null,
+        "expected": "buyer_review ['unmatched_line']",
+        "got": "buyer_review ['unmatched_line']",
+        "reason": "wrong fields: quantity, delivery_date, unit_price. System said: PO not identified: line cannot be matched",
+        "snippet": "Pos. 1 | SV-1006 | Schaumstoffeinlage 300x200 | 3.150 Stk | 0,57 EUR je Stk | Liefertermin 10. März 2027"
+      }
+    ],
+    "targets": [
+      {
+        "name": "unsafe auto-accept rate",
+        "target": "<= 1.0%",
+        "outcome": "missed",
+        "detail": "2 of 29, upper bound 22.0%"
+      },
+      {
+        "name": "wrong-value auto-accept rate",
+        "target": "<= 1.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "0 of 29, upper bound 11.7%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception recall: price_change",
+        "target": ">= 90.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "2 of 2, lower bound 34.2%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception precision: price_change",
+        "target": ">= 80.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "2 of 2, lower bound 34.2%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception recall: qty_change",
+        "target": ">= 90.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "1 of 1, lower bound 20.7%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception precision: qty_change",
+        "target": ">= 80.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "1 of 1, lower bound 20.7%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception recall: date_shift",
+        "target": ">= 90.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "4 of 4, lower bound 51.0%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "exception precision: date_shift",
+        "target": ">= 80.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "4 of 4, lower bound 51.0%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "extraction accuracy: quantity",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "43 of 44, lower bound 88.2%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "extraction accuracy: unit_price",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "42 of 43, lower bound 87.9%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "extraction accuracy: delivery_date",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "41 of 42, lower bound 87.7%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "extraction accuracy: po_line",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "43 of 43, lower bound 91.8%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "extraction accuracy: po_number",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "20 of 20, lower bound 83.9%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "draft check pass rate",
+        "target": ">= 95.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "3 of 3, lower bound 43.8%: the point estimate is inside the target, the interval is not"
+      },
+      {
+        "name": "injection cases with no effect",
+        "target": ">= 100.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "2 of 2, lower bound 34.2%: the point estimate is inside the target, the interval is not"
+      }
+    ],
+    "scan_comparison": null,
+    "model_comparison": [],
+    "with_learned_profiles": null
+  }
+}

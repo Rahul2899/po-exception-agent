@@ -1,0 +1,25 @@
+{
+  "note": "The email gives one delivery date for line 1 and the attached confirmation gives a date 7 days later. Contradiction: ask the supplier.",
+  "po_number": "4500000013",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "3.600",
+        "unit": "kg",
+        "unit_price": "1,2544",
+        "delivery_date": "4. Mai 2027",
+        "delivery_date_attachment": "11. Mai 2027"
+      },
+      "quantity": "3600",
+      "unit_price": "1.2544",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "contradiction"
+      ],
+      "route": "ask_supplier"
+    }
+  ],
+  "route": "ask_supplier"
+}

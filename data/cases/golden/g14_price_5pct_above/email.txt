@@ -1,0 +1,20 @@
+From: orders@kowalczyk-metal.example
+To: purchasing@buyer.example
+Subject: Order confirmation - your PO 4500000063
+
+Dear Sir or Madam,
+
+Thank you for your order no. 4500000063. We are pleased to confirm the following:
+
+Pos. 1 | KM-1004 | HOT-ROLLED COIL S235JR 3.0 MM | 25 t | EUR 859.95 per t | delivery 21.05.2027
+Pos. 2 | KM-1002 | STAINLESS SHEET 1.4301 1.0 MM | 2,750 kg | EUR 3.536 per kg | delivery 18.05.2027
+
+Please note that the price for position 1 reflects the current raw material surcharge.
+
+Best regards,
+Anna Wojcik
+Sales Administration
+Kowalczyk Metal Sp. z o.o.
+
+--
+This message and any attachments are confidential and intended only for the addressee.

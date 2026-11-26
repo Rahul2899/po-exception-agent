@@ -2,7 +2,6 @@
 .env
 .env.*
 !.env.example
-
 # Python
 __pycache__/
 *.py[cod]
@@ -10,26 +9,35 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.coverage
-htmlcov/
-dist/
-build/
-*.egg-info/
-
-# Local runtime data
+# Local runtime data (app store, uploads, page images)
+var/
 *.sqlite
 *.db
-# LLM response cache (rebuildable, can be large)
-.cache/llm/
-# Raw per-run outputs; the final report is committed
-reports/runs/
-
-# Editors and OS
+.cache/
+# Frontend
+web/node_modules/
+web/dist/
+web/.vite/
+.wrangler/
 .DS_Store
-.idea/
-.vscode/*
-!.vscode/settings.json
-!.vscode/extensions.json
+# Videos are large (20+ MB); keep them out of git and upload to LinkedIn directly
+docs/video/*.mp4
+# Replay trails: trail_test.json (1,036,121 bytes) is over the 1000 KB pre-commit limit; both trails are ignored because `poagent replay --split <split>` writes them again
+reports/trail_*.json
 
-# Claude Code local overrides (personal, not shared)
-.claude/settings.local.json
+# Local coverage and reproducible web export
+.coverage
+.coverage.*
+htmlcov/
+web/public/demo/
+*.sqlite-*
+*.db-*
+
+# Local model recordings
+data/recorded/
+
+# Synthetic fixtures restored by make fixtures
+data/cases/demo/
+data/cases/dev/
+data/cases/test/
+data/pos/*.json

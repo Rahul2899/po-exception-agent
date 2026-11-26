@@ -1,0 +1,40 @@
+{
+  "note": "Line 1 has price and quantity but no delivery date. Only the supplier can supply it, so the route is ask_supplier.",
+  "po_number": "4500000026",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "2,250",
+        "unit": "pcs",
+        "unit_price": "11.385"
+      },
+      "quantity": "2250",
+      "unit_price": "11.3850",
+      "delivery_date": null,
+      "parts": [],
+      "exceptions": [
+        "missing_info"
+      ],
+      "route": "ask_supplier"
+    },
+    {
+      "po_line_no": 2,
+      "raw": {
+        "quantity": "200",
+        "unit": "pcs",
+        "unit_price": "10.29",
+        "delivery_date": "25.03.2027"
+      },
+      "quantity": "200",
+      "unit_price": "10.2900",
+      "delivery_date": "2027-03-25",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "ask_supplier"
+}

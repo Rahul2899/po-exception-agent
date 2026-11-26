@@ -1,0 +1,17 @@
+From: orders@s04-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500000007
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000007. Wir bestätigen Ihnen folgende Positionen:
+
+Siehe Anhang.
+
+Mit freundlichen Grüßen
+Klaus Kellerbauer
+Disposition
+Kellerbauer Zutaten GmbH
+
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.

@@ -1,0 +1,24 @@
+From: orders@s01-supplier.example
+To: purchasing@buyer.example
+Subject: Auftragsbestätigung zu Ihrer Bestellung 4500000025
+
+Sehr geehrte Damen und Herren,
+
+vielen Dank für Ihre Bestellung 4500000025. Wir bestätigen Ihnen folgende Positionen:
+
+Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 4.350 kg | 1,274 EUR je kg | Liefertermin 30.03.2027
+Pos. 2 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4.550 kg | 3,216 EUR je kg | Liefertermin 12. April 2027
+
+Mit freundlichen Grüßen
+Petra Lindner
+Vertrieb Innendienst
+Veltmann Stahlhandel GmbH
+
+--
+Diese E-Mail und ihre Anhänge sind vertraulich und nur für den Adressaten bestimmt.
+
+Am 12.03.2027 um 09:14 schrieb Petra Lindner <orders@s01-supplier.example>:
+> Sehr geehrte Damen und Herren,
+> hiermit bestätigen wir vorläufig:
+> Pos. 1 | VS-1003 | Verzinktes Blech DX51 0,8 mm | 4.350 kg | 1,3377 EUR je kg | Liefertermin 9. April 2027
+> Pos. 2 | VS-1002 | Edelstahlblech 1.4301 2,0 mm | 4.550 kg | 3,3768 EUR je kg | Liefertermin 22.04.2027

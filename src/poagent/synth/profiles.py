@@ -26,3 +26,7 @@ QUIRKS: dict[str, Quirks] = {
     "S11": Quirks(date_locale="mdy", kw_weekday="friday", price_per_100=True, layout="two_column"),
     "S12": Quirks(date_locale="mdy", kw_weekday="monday", price_per_100=False, layout="letter"),
 }
+
+Layout = Literal["table", "list", "two_column", "letter"]
+# supplier -> (share of the stream after which its PDFs switch, new layout); tests monitoring
+LAYOUT_CHANGE: dict[str, tuple[float, Layout]] = {"S03": (0.5, "table")}

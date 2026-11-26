@@ -1,0 +1,482 @@
+{
+  "name": "Plumbline: supplier confirmation intake",
+  "nodes": [
+    {
+      "parameters": {
+        "mailbox": "INBOX",
+        "postProcessAction": "nothing",
+        "format": "raw",
+        "options": {}
+      },
+      "id": "n1",
+      "name": "Confirmation mailbox (IMAP)",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2,
+      "position": [
+        0,
+        200
+      ],
+      "notes": "Point this at the mailbox that receives supplier confirmations. Add your IMAP credential."
+    },
+    {
+      "parameters": {
+        "jsCode": "// The whole mail as one .eml file; the API reads its text and first PDF or image attachment.\n// The mail is untrusted data: it is only copied, never evaluated.\nconst raw = $input.first().json.raw ?? '';\nconst data = raw.replace(/-/g, '+').replace(/_/g, '/');  // base64url -> base64\nreturn [{ json: {}, binary: { mail: { data, mimeType: 'message/rfc822', fileName: 'mail.eml' } } }];"
+      },
+      "id": "n2",
+      "name": "Mail as .eml file",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.PLUMBLINE_API_URL || 'http://127.0.0.1:8000' }}/api/documents",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Plumbline-Client",
+              "value": "n8n"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "files[]",
+              "inputDataFieldName": "mail"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "id": "n3",
+      "name": "POST /api/documents",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        200
+      ],
+      "notes": "Returns 202 {id} at once; reading runs in the background."
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.PLUMBLINE_API_URL || 'http://127.0.0.1:8000' }}/api/documents/{{ $json.id }}/events",
+        "options": {
+          "timeout": 600000,
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "n4",
+      "name": "Wait for the events to finish",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        200
+      ],
+      "notes": "The event stream ends after its 'done' or 'error' event, so this request returns when reading is finished."
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.PLUMBLINE_API_URL || 'http://127.0.0.1:8000' }}/api/documents/{{ $('POST /api/documents').item.json.id }}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "n5",
+      "name": "GET /api/documents/{id}",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "posted",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "posted"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "waiting_supplier",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "waiting_supplier"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "needs_review",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "needs_review"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "approved",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "approved"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "rejected",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "rejected"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "other (failed)"
+        }
+      },
+      "id": "n6",
+      "name": "Route (status)",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [
+        1100,
+        200
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "n8",
+      "name": "Booked by the agent, nothing to do",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1340,
+        0
+      ],
+      "notes": "The agent booked it to the ERP; a person can undo it in the app."
+    },
+    {
+      "parameters": {},
+      "id": "n9",
+      "name": "Agent asked the supplier, wait for the reply",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1340,
+        100
+      ],
+      "notes": "The query is in the agent's outbox; the reply comes in as a new mail through this workflow."
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $env.PLUMBLINE_FROM_EMAIL }}",
+        "toEmail": "={{ $env.BUYER_EMAIL }}",
+        "subject": "=Needs you: {{ $json.supplier || 'Unknown supplier' }}, PO {{ $json.po_number || 'not found' }}",
+        "emailFormat": "text",
+        "text": "=A supplier confirmation waits for you in Plumbline.\n\nSupplier: {{ $json.supplier || 'unknown' }}\nOrder: {{ $json.po_number || 'not found' }}\n{{ $json.title }}\n\n{{ $json.decision }}\n\nOpen it: {{ $env.PLUMBLINE_APP_URL || 'http://127.0.0.1:5173' }}/review/d/{{ $json.id }}\n\nNothing has been booked and nothing has been sent to the supplier for this document.",
+        "options": {}
+      },
+      "id": "n7",
+      "name": "Tell the buyer: needs you",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1340,
+        200
+      ],
+      "notes": "Goes to your own buyer, never to the supplier. Failed documents land here too. Add an SMTP credential."
+    },
+    {
+      "parameters": {},
+      "id": "n10",
+      "name": "Settled by a person, nothing to do",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1340,
+        400
+      ],
+      "notes": "Approved or rejected in the app before this workflow read the result."
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 18
+            }
+          ]
+        }
+      },
+      "id": "n11",
+      "name": "Every evening at 18:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        600
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.PLUMBLINE_API_URL || 'http://127.0.0.1:8000' }}/api/overview",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "n12",
+      "name": "GET /api/overview",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        600
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $env.PLUMBLINE_FROM_EMAIL }}",
+        "toEmail": "={{ $env.BUYER_EMAIL }}",
+        "subject": "=Plumbline today: {{ $json.today.needs_review }} waiting for you",
+        "emailFormat": "text",
+        "text": "=Received: {{ $json.today.received }}\nHandled automatically: {{ $json.today.handled_automatically }} ({{ Math.round($json.automation_rate * 100) }}%)\nBooked to ERP: {{ $json.today.booked }}\nAsked suppliers: {{ $json.today.asked_supplier }}\nWaiting for you: {{ $json.today.needs_review }}\n\nOpen the queue: {{ $env.PLUMBLINE_APP_URL || 'http://127.0.0.1:5173' }}/review",
+        "options": {}
+      },
+      "id": "n13",
+      "name": "Daily summary to the buyer",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        440,
+        600
+      ],
+      "notes": "Goes to your own buyer. Add an SMTP credential."
+    }
+  ],
+  "connections": {
+    "Confirmation mailbox (IMAP)": {
+      "main": [
+        [
+          {
+            "node": "Mail as .eml file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mail as .eml file": {
+      "main": [
+        [
+          {
+            "node": "POST /api/documents",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "POST /api/documents": {
+      "main": [
+        [
+          {
+            "node": "Wait for the events to finish",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait for the events to finish": {
+      "main": [
+        [
+          {
+            "node": "GET /api/documents/{id}",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GET /api/documents/{id}": {
+      "main": [
+        [
+          {
+            "node": "Route (status)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route (status)": {
+      "main": [
+        [
+          {
+            "node": "Booked by the agent, nothing to do",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Agent asked the supplier, wait for the reply",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Tell the buyer: needs you",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Settled by a person, nothing to do",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Settled by a person, nothing to do",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Tell the buyer: needs you",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every evening at 18:00": {
+      "main": [
+        [
+          {
+            "node": "GET /api/overview",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GET /api/overview": {
+      "main": [
+        [
+          {
+            "node": "Daily summary to the buyer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

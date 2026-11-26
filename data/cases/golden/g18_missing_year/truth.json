@@ -1,0 +1,24 @@
+{
+  "note": "'Liefertermin 14.01.' has no year and the PO is dated 3 December 2027. The first 14 January on or after the PO date is in 2028. The year is inferred (flag year_inferred, lower confidence in real runs; the route assumes confidence 1.0). This case carries its own po.json. The spec example '12.01.' was changed to 14.01. so it is not also a day/month ambiguity.",
+  "po_number": "4500090018",
+  "lines": [
+    {
+      "po_line_no": 1,
+      "raw": {
+        "quantity": "5.000",
+        "unit": "kg",
+        "unit_price": "0,62",
+        "delivery_date": "14.01."
+      },
+      "quantity": "5000",
+      "unit_price": "0.6200",
+      "delivery_date": "2028-01-14",
+      "parts": [],
+      "exceptions": [
+        "match"
+      ],
+      "route": "auto_accept"
+    }
+  ],
+  "route": "auto_accept"
+}
