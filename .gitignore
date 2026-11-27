@@ -7,6 +7,7 @@ AGENTS.md
 docs/decisions/
 docs/video/
 integrations/
+tests/unit/test_n8n.py
 # Python
 __pycache__/
 *.py[cod]
