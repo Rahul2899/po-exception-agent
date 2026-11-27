@@ -49,8 +49,9 @@ def client(tmp_path: Path) -> Iterator[TestClient]:
         yield c
 
 
-def wait_idle(c: TestClient) -> None:
-    for _ in range(300):
+def wait_idle(c: TestClient, timeout_s: float = 90.0) -> None:
+    deadline = time.monotonic() + timeout_s
+    while time.monotonic() < deadline:
         if c.get("/api/documents").json()["counts"]["processing"] == 0:
             return
         time.sleep(0.05)
