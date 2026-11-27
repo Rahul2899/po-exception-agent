@@ -127,41 +127,45 @@ Guessing could mean recording the wrong amount.
 Plumbline flags the number and leaves the decision with the buyer.
 
 33
-00:02:09,451 --> 00:02:15,894
-We tested the offline reader on 400 synthetic confirmations held back from tuning.
+00:02:09,451 --> 00:02:13,448
+Anyone can also test their own purchase order right in the app.
 
 34
-00:02:15,944 --> 00:02:20,803
-Of 1,139 items accepted automatically, 1 needed clarification.
+00:02:13,498 --> 00:02:21,480
+Enter an order, pick a scenario such as an eight percent price hike paired with a hidden prompt injection, and run the check.
 
 35
-00:02:20,853 --> 00:02:24,683
-The email and PDF disagreed on the delivery date.
+00:02:21,530 --> 00:02:28,034
+Plumbline ignores the injected text, catches the higher price, and holds the confirmation for a buyer.
 
 36
-00:02:24,733 --> 00:02:29,117
-In a separate development test, we added reading errors.
+00:02:28,134 --> 00:02:36,557
+On 20 unseen free-form emails with no fixed template, offline regexes read only 22 of 99 fields.
 
 37
-00:02:29,167 --> 00:02:33,789
-The confidence check let fewer items through automatically.
+00:02:36,607 --> 00:02:46,531
+Two free OpenRouter models read 98 of 99 and routed 18 of 20 correctly, with both misses failing safe to a buyer.
 
 38
-00:02:33,839 --> 00:02:40,915
-We observed 0 errors among 267 accepted items with the check, and 10 among 515 without it.
+00:02:46,581 --> 00:03:03,742
+On 400 held-out synthetic orders testing the rules engine, 1 of 1,139 automatic bookings needed clarification, while scanned PDFs dropped to fifty-seven percent accuracy and three targets missed.
 
 39
-00:02:41,015 --> 00:02:48,728
-The goal is to get reliable supplier commitments into the ERP and give the buyer time for decisions that need judgment.
+00:03:03,792 --> 00:03:13,274
+In a synthetic fault stress test, the confidence check cut automatic errors from 10 of 515 down to 0 of 267.
 
 40
-00:02:48,778 --> 00:02:58,773
-Routine confirmations can be recorded, missing details go back to the supplier, and exceptions like the cocoa price go to a buyer with the source in view.
+00:03:13,374 --> 00:03:21,104
+The goal is to get reliable supplier commitments into the ERP and give the buyer time for decisions that need judgment.
 
 41
-00:02:58,823 --> 00:03:01,969
-The demo shows that workflow on synthetic orders.
+00:03:21,154 --> 00:03:29,800
+Routine confirmations can be recorded, missing details go back to the supplier, and exceptions go to a buyer with the source in view.
 
 42
-00:03:02,019 --> 00:03:09,406
-A real rollout would first require testing on representative supplier documents and validating the ERP connection.
+00:03:29,850 --> 00:03:32,480
+Everything here runs on synthetic orders.
+
+43
+00:03:32,530 --> 00:03:39,410
+A real rollout would start with a shadow run on real supplier documents before enabling automatic booking.
