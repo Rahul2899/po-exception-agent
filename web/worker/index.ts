@@ -5,17 +5,20 @@ import {
   createOrderDetail,
   filterSummaries,
   getDocument,
+  getFile,
   getOrder,
   listDocuments,
   listOrders,
   logAudit,
   resetSession,
   saveDocument,
+  saveFile,
   saveOrder,
   searchAll,
   toOrderSummary,
 } from "./db";
-import { evaluateConfirmation, toSummary } from "./engine";
+import { evaluateConfirmation, toSummary, type BinaryAttachment } from "./engine";
+import { base64ToBytes, bytesToBase64, extractPdfText } from "./pdf";
 import {
   checkCsrfAndOrigin,
   checkRateLimit,
@@ -165,6 +168,7 @@ async function routeApi(
     const ct = request.headers.get("Content-Type") ?? "";
     let emailText = "";
     let filename: string | null = null;
+    let attachment: BinaryAttachment | null = null;
 
     if (ct.includes("multipart/form-data")) {
       const form = await request.formData();
@@ -185,14 +189,30 @@ async function routeApi(
         if (ext === ".txt" || ext === ".eml") {
           const text = await f.text();
           emailText = emailText ? `${emailText}\n\n${text}` : text;
-        } else if (!emailText) {
-          return reply(
-            {
-              detail:
-                "Live binary PDF/image OCR requires the local Python/ONNX runtime. In the Cloudflare edge demo, paste email text, upload .eml/.txt, try any built-in sample PDF, or use Create PO & test.",
-            },
-            422,
-          );
+        } else if (ext === ".pdf") {
+          const bytes = new Uint8Array(await f.arrayBuffer());
+          const pdfText = await extractPdfText(bytes);
+          if (pdfText) {
+            emailText = emailText ? `${emailText}\n\n--- PDF: ${f.name} ---\n${pdfText}` : pdfText;
+          }
+          if (!attachment) {
+            attachment = {
+              filename: f.name,
+              contentType: "application/pdf",
+              base64: bytesToBase64(bytes),
+              kind: "pdf",
+            };
+          }
+        } else {
+          const bytes = new Uint8Array(await f.arrayBuffer());
+          if (!attachment) {
+            attachment = {
+              filename: f.name,
+              contentType: f.type || (ext === ".png" ? "image/png" : "image/jpeg"),
+              base64: bytesToBase64(bytes),
+              kind: "image",
+            };
+          }
         }
       }
     } else {
@@ -200,8 +220,8 @@ async function routeApi(
       emailText = String(body?.email_text ?? "").trim();
     }
 
-    if (!emailText) {
-      return reply({ detail: "Please provide a supplier email or text confirmation." }, 400);
+    if (!emailText && !attachment) {
+      return reply({ detail: "Please upload a PDF, image, or supplier email confirmation." }, 400);
     }
     if (emailText.length > 200_000) {
       return reply({ detail: "Email text exceeds the 200 KB upload cap." }, 413);
@@ -214,8 +234,20 @@ async function routeApi(
       filename,
       source: "upload",
       lookupOrder: (po) => getOrder(env, sid, po),
+      attachment,
       env,
     });
+    if (attachment) {
+      await saveFile(env, sid, docId, attachment.filename, attachment.contentType, attachment.base64);
+      result.doc.attachment_url = `/api/documents/${encodeURIComponent(docId)}/file`;
+      if (attachment.kind === "image") {
+        result.doc.pages = [{ page: 1, image_url: result.doc.attachment_url, width: 1000, height: 1400, boxes: [] }];
+        if (!result.doc.flags.includes("scanned")) result.doc.flags.push("scanned");
+      }
+      if (!result.doc.email_text.trim()) {
+        result.doc.email_text = `(Uploaded ${attachment.kind.toUpperCase()}: ${attachment.filename})`;
+      }
+    }
     await saveDocument(env, sid, result.doc);
     if (result.updatedOrder) await saveOrder(env, sid, result.updatedOrder);
     await logAudit(env, sid, "visitor", "upload", result.doc.po_number, docId, result.doc.title);
@@ -231,6 +263,24 @@ async function routeApi(
     if (method === "GET" && !sub) {
       const doc = await getDocument(env, sid, docId);
       return doc ? reply(doc) : reply({ detail: "There is no such document." }, 404);
+    }
+
+    if (method === "GET" && sub === "file") {
+      const file = await getFile(env, sid, docId);
+      if (!file) return reply({ detail: "There is no file attached to this document." }, 404);
+      const safeName = file.filename.replace(/["\\\r\n]/g, "_");
+      return withSecurityHeaders(
+        new Response(base64ToBytes(file.body_b64) as unknown as BodyInit, {
+          status: 200,
+          headers: {
+            "Content-Type": file.content_type,
+            "Content-Disposition": `inline; filename="${safeName}"`,
+            "Cache-Control": "private, no-store",
+          },
+        }),
+        requestId,
+        cookieHeader,
+      );
     }
 
     if (method === "GET" && sub === "events") {

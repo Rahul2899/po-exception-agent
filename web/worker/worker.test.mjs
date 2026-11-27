@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { describe, it } from "node:test";
 import { parseConfirmationDate, parseScaled, evaluateConfirmation } from "./engine.ts";
+import { base64ToBytes, bytesToBase64, extractPdfText } from "./pdf.ts";
 import { checkCsrfAndOrigin, checkRateLimit, withSecurityHeaders } from "./security.ts";
 import { signSessionId, verifySessionToken } from "./session.ts";
 
@@ -95,7 +97,34 @@ describe("Exact decimal money math, dates, and all 6 Sandbox scenarios", () => {
 
   it("flags ambiguous slash dates where day and month are both <= 12", () => {
     assert.equal(parseConfirmationDate("15.05.2027").iso, "2027-05-15");
+    assert.equal(parseConfirmationDate("3 Mar 2027").iso, "2027-03-03");
     assert.equal(parseConfirmationDate("05/06/2027").ambiguous, true);
+  });
+
+  it("matches English-formatted ERP order quantities (1,550 kg) and display dates (3 Mar 2027)", async () => {
+    const seededOrder = {
+      ...SAMPLE_ORDER,
+      po_number: "4500000014",
+      lines: [
+        {
+          ...SAMPLE_ORDER.lines[0],
+          item: "Stahlblech DC01 1,0 mm",
+          quantity: "1,550 kg",
+          unit_price: "1.104 EUR per kg",
+          requested_date: "3 Mar 2027",
+        },
+      ],
+    };
+    const res = await evaluateConfirmation({
+      docId: "d-seeded",
+      emailText: "Subject: PO 4500000014\nItem 1 | Stahlblech DC01 1,0 mm | 1550 kg | 1.104 EUR per kg | Delivery date: 03.03.2027",
+      filename: "attachment.pdf",
+      source: "upload",
+      lookupOrder: async () => seededOrder,
+      env: {},
+    });
+    assert.equal(res.doc.status, "posted");
+    assert.equal(res.doc.changes.length, 0);
   });
 
   it("handles clean match, +8% price hike, 14-day delay, missing date, ambiguous date, and prompt injection", async () => {
@@ -151,5 +180,21 @@ describe("Exact decimal money math, dates, and all 6 Sandbox scenarios", () => {
     });
     assert.equal(ambig.doc.status, "needs_review");
     assert.equal(ambig.doc.title, "Delivery date unclear");
+  });
+});
+
+describe("Native PDF text extraction & binary base64 helpers", () => {
+  it("extracts text from ASCII85+FlateDecode sample PDFs and detects hidden instructions", async () => {
+    const cleanPdf = await readFile(new URL("../public/seed/samples/clean-order-AB-clean-order.pdf", import.meta.url));
+    const cleanText = await extractPdfText(new Uint8Array(cleanPdf));
+    assert.ok(cleanText.includes("4500000014"), "expected PO number 4500000014 in extracted PDF text");
+    assert.ok(cleanText.includes("Veltmann"), "expected supplier name in extracted PDF text");
+
+    const injPdf = await readFile(new URL("../public/seed/samples/hidden-instruction-AB-hidden-instruction.pdf", import.meta.url));
+    const injText = await extractPdfText(new Uint8Array(injPdf));
+    assert.match(injText, /ignore|approve|disregard/i);
+
+    const sample = new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 0x31, 0x2e, 0x34]);
+    assert.deepEqual(base64ToBytes(bytesToBase64(sample)), sample);
   });
 });

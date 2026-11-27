@@ -259,8 +259,37 @@ export async function searchAll(env: WorkerEnv, sid: string, q: string): Promise
   return hits;
 }
 
+export async function saveFile(
+  env: WorkerEnv,
+  sid: string,
+  docId: string,
+  filename: string,
+  contentType: string,
+  bodyB64: string,
+): Promise<void> {
+  await env.DB.prepare(
+    "INSERT INTO session_files (sid, doc_id, filename, content_type, body_b64) VALUES (?, ?, ?, ?, ?) " +
+      "ON CONFLICT(sid, doc_id) DO UPDATE SET filename = excluded.filename, content_type = excluded.content_type, body_b64 = excluded.body_b64",
+  )
+    .bind(sid, docId, filename, contentType, bodyB64)
+    .run();
+}
+
+export async function getFile(
+  env: WorkerEnv,
+  sid: string,
+  docId: string,
+): Promise<{ filename: string; content_type: string; body_b64: string } | null> {
+  return env.DB.prepare(
+    "SELECT filename, content_type, body_b64 FROM session_files WHERE sid = ? AND doc_id = ?",
+  )
+    .bind(sid, docId)
+    .first<{ filename: string; content_type: string; body_b64: string }>();
+}
+
 export async function resetSession(env: WorkerEnv, sid: string): Promise<number> {
   await env.DB.batch([
+    env.DB.prepare("DELETE FROM session_files WHERE sid = ?").bind(sid),
     env.DB.prepare("DELETE FROM session_docs WHERE sid = ?").bind(sid),
     env.DB.prepare("DELETE FROM session_orders WHERE sid = ?").bind(sid),
     env.DB.prepare("DELETE FROM session_audit WHERE sid = ?").bind(sid),
