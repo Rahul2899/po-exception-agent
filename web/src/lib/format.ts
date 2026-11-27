@@ -19,7 +19,8 @@ export function ago(iso: string, now = Date.now()): string {
   const t = new Date(iso).getTime();
   const s = (now - t) / 1000;
   if (Number.isNaN(t)) return "";
-  if (s < 0 || s > 7 * 86400) return (new Date(t).getFullYear() === new Date(now).getFullYear() ? day : dayYear).format(t);
+  // A few seconds "in the future" is clock lag between server and this page's ticking `now`, not a future event.
+  if (s < -300 || s > 7 * 86400) return (new Date(t).getFullYear() === new Date(now).getFullYear() ? day : dayYear).format(t);
   if (s < 60) return "just now";
   if (s < 3600) return `${Math.floor(s / 60)} min ago`;
   if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
