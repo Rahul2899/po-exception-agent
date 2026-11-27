@@ -3,7 +3,7 @@ import { VIDEO_BASE } from "./useVideoFiles";
 
 interface Chapter { start: number; title: string; text: string }
 
-/** The captioned demo and its chapter transcript. */
+/** The narrated demo and its chapter transcript. English captions are enabled by default. */
 export function Player({ poster }: { poster: boolean }) {
   const video = useRef<HTMLVideoElement>(null);
   const [chapters, setChapters] = useState<Chapter[]>([]);
@@ -18,9 +18,18 @@ export function Player({ poster }: { poster: boolean }) {
       .catch(() => {}); // Older video bundles can still play without chapters.
     return () => controller.abort();
   }, []);
+  useEffect(() => {
+    const tracks = video.current?.textTracks;
+    const show = () => { for (const t of Array.from(tracks ?? [])) t.mode = "showing"; };
+    show();
+    tracks?.addEventListener("addtrack", show);
+    return () => tracks?.removeEventListener("addtrack", show);
+  }, []);
   return (
     <>
-    <video ref={video} src={`${VIDEO_BASE}/plumbline-demo.en.mp4`} poster={poster ? `${VIDEO_BASE}/poster.jpg` : undefined} controls playsInline preload="metadata" className="aspect-video w-full border border-line bg-ink" />
+    <video ref={video} src={`${VIDEO_BASE}/plumbline-demo.en.mp4`} poster={poster ? `${VIDEO_BASE}/poster.jpg` : undefined} controls playsInline preload="metadata" className="aspect-video w-full border border-line bg-ink">
+      <track kind="subtitles" src={`${VIDEO_BASE}/captions.en.vtt`} srcLang="en" label="English" default />
+    </video>
     {chapters.length > 0 && <details className="mt-4 rounded-md border border-line bg-bg">
       <summary className="cursor-pointer px-4 py-3 text-sm font-medium">Chapters and transcript</summary>
       <ol className="divide-y divide-line border-t border-line">

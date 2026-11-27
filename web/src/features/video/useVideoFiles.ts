@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 export const VIDEO_BASE = "/video";
-export const FILES = ["plumbline-demo.en.mp4", "poster.jpg"] as const;
+export const FILES = ["plumbline-demo.en.mp4", "captions.en.vtt", "poster.jpg"] as const;
 export type VideoFile = (typeof FILES)[number];
 /** Which of the video files exist. A single-page-app host answers a missing file with index.html, so the content type is checked too. */
 export function useVideoFiles(): Record<VideoFile, boolean> | null {
