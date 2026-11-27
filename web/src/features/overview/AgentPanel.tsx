@@ -1,11 +1,13 @@
 import { Mail, Pause, Play, Send, Server, type LucideIcon } from "lucide-react";
 import { useEffect, useState } from "react";
-import { api } from "@/api/client";
+import { useNavigate } from "react-router-dom";
+import { announceChange, api } from "@/api/client";
 import type { Connector, Overview } from "@/api/types";
 import { useResource, type Resource } from "@/api/useResource";
 import { toast } from "@/components/Toaster";
 import { Tooltip } from "@/components/ui";
 import { ago, cx, when } from "@/lib/format";
+import { docPath } from "@/lib/labels";
 
 const OVERVIEW_POLL_MS = 30000;
 /** The overview is refreshed by live events; the slow poll only keeps "last: 2 min ago" honest when nothing happens. */
@@ -79,6 +81,31 @@ export function AgentSwitch({ overview, compact = false }: { overview: Resource<
 /** Sidebar block: the agent switch and the connectors it works through, each with its last event. */
 export function AgentPanel({ overview }: { overview: Resource<Overview> }) {
   const now = useNow();
+  const navigate = useNavigate();
+  const running = overview.data?.feed.running ?? false;
+  const intervalMs = Math.max(10, overview.data?.feed.interval_s ?? 20) * 1000;
+
+  useEffect(() => {
+    if (!running) return;
+    const tick = async () => {
+      try {
+        const res = await api.feedTick();
+        if (res.document) {
+          announceChange();
+          const d = res.document;
+          toast(`New: ${d.supplier ?? "Supplier"} — ${d.title}`, {
+            info: true,
+            action: { label: "Open", run: () => navigate(docPath(d.id, d.status)) },
+          });
+        }
+      } catch {
+        // Local Python backend streams live arrivals over SSE directly; ignore 404.
+      }
+    };
+    const timer = window.setInterval(() => void tick(), intervalMs);
+    return () => window.clearInterval(timer);
+  }, [running, intervalMs, navigate]);
+
   return (
     <section aria-label="Agent" className="mb-4 mt-1">
       <AgentSwitch overview={overview} />

@@ -18,7 +18,7 @@ import {
   toOrderSummary,
 } from "./db";
 import { evaluateConfirmation, toSummary, type BinaryAttachment } from "./engine";
-import { base64ToBytes, bytesToBase64, extractPdfText } from "./pdf";
+import { base64ToBytes, bytesToBase64, extractPdfJpegs, extractPdfText } from "./pdf";
 import {
   checkCsrfAndOrigin,
   checkRateLimit,
@@ -136,6 +136,27 @@ async function routeApi(
     return reply({ running, interval_s: 20 });
   }
 
+  if (method === "POST" && path === "/api/feed/tick") {
+    const sess = await env.DB.prepare("SELECT feed_running FROM sessions WHERE sid = ?")
+      .bind(sid)
+      .first<{ feed_running: number }>();
+    if (!sess?.feed_running) return reply({ running: false, document: null });
+    const docs = await listDocuments(env, sid);
+    const feedCount = docs.filter((d) => d.source === "feed").length;
+    const entry = SEED.samples[feedCount % SEED.samples.length];
+    const now = new Date().toISOString();
+    const docId = `feed_${crypto.randomUUID().replace(/-/g, "").slice(0, 14)}`;
+    const copy: DocumentDetail = {
+      ...(JSON.parse(JSON.stringify(entry.result)) as DocumentDetail),
+      id: docId,
+      received_at: now,
+      source: "feed",
+    };
+    await saveDocument(env, sid, copy);
+    await logAudit(env, sid, "agent", "feed_arrival", copy.po_number, docId, entry.meta.title);
+    return reply({ running: true, document: toSummary(copy) });
+  }
+
   if (method === "GET" && path === "/api/events") {
     // Edge-friendly SSE greeting that cleanly confirms connectivity without holding idle Worker CPU.
     return withSecurityHeaders(
@@ -168,7 +189,10 @@ async function routeApi(
     const ct = request.headers.get("Content-Type") ?? "";
     let emailText = "";
     let filename: string | null = null;
-    let attachment: BinaryAttachment | null = null;
+    let storedFile: { filename: string; contentType: string; base64: string } | null = null;
+    let modelAttachment: BinaryAttachment | null = null;
+    const pageImages: Array<{ contentType: string; base64: string }> = [];
+    let isScanned = false;
 
     if (ct.includes("multipart/form-data")) {
       const form = await request.formData();
@@ -191,27 +215,43 @@ async function routeApi(
           emailText = emailText ? `${emailText}\n\n${text}` : text;
         } else if (ext === ".pdf") {
           const bytes = new Uint8Array(await f.arrayBuffer());
+          const pdfB64 = bytesToBase64(bytes);
+          if (!storedFile) storedFile = { filename: f.name, contentType: "application/pdf", base64: pdfB64 };
           const pdfText = await extractPdfText(bytes);
-          if (pdfText) {
+          if (pdfText.trim().length >= 40) {
             emailText = emailText ? `${emailText}\n\n--- PDF: ${f.name} ---\n${pdfText}` : pdfText;
-          }
-          if (!attachment) {
-            attachment = {
-              filename: f.name,
-              contentType: "application/pdf",
-              base64: bytesToBase64(bytes),
-              kind: "pdf",
-            };
+            if (!modelAttachment) {
+              modelAttachment = { filename: f.name, contentType: "application/pdf", base64: pdfB64, kind: "pdf" };
+            }
+          } else {
+            // Scanned PDF (no selectable text layer): extract embedded JPEG scan pages for Vision OCR!
+            const jpegs = extractPdfJpegs(bytes);
+            if (jpegs.length > 0) {
+              isScanned = true;
+              for (const jpg of jpegs) {
+                pageImages.push({ contentType: "image/jpeg", base64: bytesToBase64(jpg) });
+              }
+              if (!modelAttachment) {
+                modelAttachment = {
+                  filename: f.name,
+                  contentType: "image/jpeg",
+                  base64: pageImages[0].base64,
+                  kind: "image",
+                };
+              }
+            } else if (!modelAttachment) {
+              modelAttachment = { filename: f.name, contentType: "application/pdf", base64: pdfB64, kind: "pdf" };
+            }
           }
         } else {
           const bytes = new Uint8Array(await f.arrayBuffer());
-          if (!attachment) {
-            attachment = {
-              filename: f.name,
-              contentType: f.type || (ext === ".png" ? "image/png" : "image/jpeg"),
-              base64: bytesToBase64(bytes),
-              kind: "image",
-            };
+          const imgType = f.type || (ext === ".png" ? "image/png" : "image/jpeg");
+          const imgB64 = bytesToBase64(bytes);
+          isScanned = true;
+          pageImages.push({ contentType: imgType, base64: imgB64 });
+          if (!storedFile) storedFile = { filename: f.name, contentType: imgType, base64: imgB64 };
+          if (!modelAttachment) {
+            modelAttachment = { filename: f.name, contentType: imgType, base64: imgB64, kind: "image" };
           }
         }
       }
@@ -220,7 +260,7 @@ async function routeApi(
       emailText = String(body?.email_text ?? "").trim();
     }
 
-    if (!emailText && !attachment) {
+    if (!emailText && !modelAttachment) {
       return reply({ detail: "Please upload a PDF, image, or supplier email confirmation." }, 400);
     }
     if (emailText.length > 200_000) {
@@ -234,19 +274,30 @@ async function routeApi(
       filename,
       source: "upload",
       lookupOrder: (po) => getOrder(env, sid, po),
-      attachment,
+      attachment: modelAttachment,
       env,
     });
-    if (attachment) {
-      await saveFile(env, sid, docId, attachment.filename, attachment.contentType, attachment.base64);
+    if (storedFile) {
+      await saveFile(env, sid, docId, storedFile.filename, storedFile.contentType, storedFile.base64);
       result.doc.attachment_url = `/api/documents/${encodeURIComponent(docId)}/file`;
-      if (attachment.kind === "image") {
-        result.doc.pages = [{ page: 1, image_url: result.doc.attachment_url, width: 1000, height: 1400, boxes: [] }];
-        if (!result.doc.flags.includes("scanned")) result.doc.flags.push("scanned");
+    }
+    if (pageImages.length > 0) {
+      for (let i = 0; i < pageImages.length; i++) {
+        await saveFile(env, sid, `${docId}:page:${i + 1}`, `page-${i + 1}.jpg`, pageImages[i].contentType, pageImages[i].base64);
       }
-      if (!result.doc.email_text.trim()) {
-        result.doc.email_text = `(Uploaded ${attachment.kind.toUpperCase()}: ${attachment.filename})`;
-      }
+      result.doc.pages = pageImages.map((_, i) => ({
+        page: i + 1,
+        image_url: `/api/documents/${encodeURIComponent(docId)}/pages/${i + 1}.png`,
+        width: 1000,
+        height: 1400,
+        boxes: [],
+      }));
+    }
+    if (isScanned && !result.doc.flags.includes("scanned")) {
+      result.doc.flags.push("scanned");
+    }
+    if (!result.doc.email_text.trim() && storedFile) {
+      result.doc.email_text = `(Uploaded file: ${storedFile.filename})`;
     }
     await saveDocument(env, sid, result.doc);
     if (result.updatedOrder) await saveOrder(env, sid, result.updatedOrder);
@@ -275,6 +326,22 @@ async function routeApi(
           headers: {
             "Content-Type": file.content_type,
             "Content-Disposition": `inline; filename="${safeName}"`,
+            "Cache-Control": "private, no-store",
+          },
+        }),
+        requestId,
+        cookieHeader,
+      );
+    }
+
+    if (method === "GET" && sub?.startsWith("pages/") && docMatch[3]) {
+      const pageFile = await getFile(env, sid, `${docId}:page:${docMatch[3]}`);
+      if (!pageFile) return reply({ detail: "Page image not found." }, 404);
+      return withSecurityHeaders(
+        new Response(base64ToBytes(pageFile.body_b64) as unknown as BodyInit, {
+          status: 200,
+          headers: {
+            "Content-Type": pageFile.content_type,
             "Cache-Control": "private, no-store",
           },
         }),
@@ -372,6 +439,19 @@ async function routeApi(
       const order = await getOrder(env, sid, num);
       if (!order) return reply({ detail: `Order ${num} is not in the system.` }, 404);
 
+      const pageOne = await getFile(env, sid, `${docId}:page:1`);
+      const origFile = await getFile(env, sid, docId);
+      const linkAttachment: BinaryAttachment | null = pageOne
+        ? { filename: doc.filename ?? "page-1.jpg", contentType: pageOne.content_type, base64: pageOne.body_b64, kind: "image" }
+        : origFile
+          ? {
+              filename: origFile.filename,
+              contentType: origFile.content_type,
+              base64: origFile.body_b64,
+              kind: origFile.content_type === "application/pdf" ? "pdf" : "image",
+            }
+          : null;
+
       const evaluated = await evaluateConfirmation({
         docId: doc.id,
         emailText: doc.email_text,
@@ -379,6 +459,7 @@ async function routeApi(
         source: doc.source,
         lookupOrder: (po) => getOrder(env, sid, po),
         forcedOrder: order,
+        attachment: linkAttachment,
         env,
       });
       evaluated.doc.pages = doc.pages;
