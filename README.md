@@ -2,7 +2,7 @@
 
 Suppliers confirm orders by email and PDF. The original purchase order lives in the purchasing system (ERP). Plumbline compares the two, books confirmations it can verify, drafts supplier queries when details are missing, and shows buyers the exact source of every discrepancy they need to review.
 
-[Watch the 3:40 narrated walkthrough](docs/video/README.md) · [Live LLM report](reports/unseen_llm_report.md) · [Held-out pipeline report](reports/eval_report.md)
+[Watch the 3:31 narrated walkthrough](docs/video/README.md) · [Live LLM report](reports/unseen_llm_report.md) · [Held-out pipeline report](reports/eval_report.md)
 
 ## Run it locally
 
@@ -32,7 +32,7 @@ The language model only reads documents and drafts replies. Plain Python verifie
 
 Real document systems are never 0% error or 100% accurate. Plumbline splits its evaluation into **two distinct tests** and reports exact counts with 95% Wilson intervals everywhere:
 
-### 1. Live AI models on unseen free-form emails (20 non-template confirmations, OpenRouter free tier)
+### 1. Live AI models on unseen free-form emails (20 non-template confirmations, two independent models via OpenRouter)
 
 Twenty natural German and English prose confirmations ([data/cases/unseen/](data/cases/unseen/)) written without any of the synthetic generator's table formats, including two prompt-injection attacks. This tests why regexes fail on messy emails and how free LLMs (`baidu/ernie-5.5-flash-preview:free` and `nvidia/nemotron-3.5-super-vl:free`, $0.00 cost) behave inside Plumbline's guardrails:
 
