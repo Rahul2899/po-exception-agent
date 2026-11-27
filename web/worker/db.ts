@@ -142,12 +142,14 @@ export function createOrderDetail(body: CreateOrderRequest): OrderDetail {
   const unitLabel: Record<string, string> = { KG: "kg", PCE: "pcs", TNE: "t" };
   const oneLabel: Record<string, string> = { KG: "kg", PCE: "pc", TNE: "t" };
   const today = new Date().toISOString().slice(0, 10);
-  return {
+  const order: OrderDetail & { trusted_supplier?: boolean; criticalities?: Record<number, string> } = {
     po_number: body.po_number.trim(),
     supplier: body.supplier_name.trim(),
     order_date: body.po_date || today,
     open_lines: body.lines.length,
     status: "awaiting_confirmation",
+    trusted_supplier: body.trusted_supplier !== false,
+    criticalities: Object.fromEntries(body.lines.map((ln, idx) => [idx + 1, ln.criticality || "B"])),
     lines: body.lines.map((ln, idx) => ({
       line: idx + 1,
       item: ln.description.trim(),
@@ -161,6 +163,7 @@ export function createOrderDetail(body: CreateOrderRequest): OrderDetail {
     })),
     documents: [],
   };
+  return order;
 }
 
 const ACTION_PREFIXES = [

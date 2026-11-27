@@ -96,11 +96,12 @@ function EmailText({ doc, changes }: { doc: DocumentDetail; changes: Map<string,
   );
 }
 
-type Tab = "pages" | "email";
+type Tab = "pages" | "pdf" | "email";
 
-/** The supplier's document: rendered pages with the read values boxed, or the email with quotes marked. */
+/** The supplier's document: rendered pages with the read values boxed, inline PDF preview, or the email with quotes marked. */
 export function Viewer({ doc, focus }: { doc: DocumentDetail; focus: Focus | null }) {
-  const [tab, setTab] = useState<Tab>(doc.pages.length ? "pages" : "email");
+  const hasInlinePdf = doc.pages.length === 0 && Boolean(doc.attachment_url) && /\.pdf$/i.test(doc.filename ?? "");
+  const [tab, setTab] = useState<Tab>(doc.pages.length ? "pages" : hasInlinePdf ? "pdf" : "email");
   const [zoom, setZoom] = useState(100);
   const root = useRef<HTMLDivElement>(null);
   const changes = useMemo(() => new Map(doc.changes.map((c) => [focusKey(c.line, c.field), `${c.ordered} → ${c.confirmed}`])), [doc.changes]);
@@ -124,7 +125,8 @@ export function Viewer({ doc, focus }: { doc: DocumentDetail; focus: Focus | nul
       <div className="flex shrink-0 items-center gap-4 border-b border-line px-4">
         <div role="tablist" aria-label="Document view" className="flex gap-4">
           {doc.pages.length > 0 && <button role="tab" aria-selected={tab === "pages"} className={tabCls(tab === "pages")} onClick={() => setTab("pages")}><FileText className="size-4" aria-hidden="true" />Document<span className="num text-xs text-muted">{doc.pages.length}</span></button>}
-          <button role="tab" aria-selected={tab === "email"} className={tabCls(tab === "email")} onClick={() => setTab("email")}><Mail className="size-4" aria-hidden="true" />Email</button>
+          {hasInlinePdf && <button role="tab" aria-selected={tab === "pdf"} className={tabCls(tab === "pdf")} onClick={() => setTab("pdf")}><FileText className="size-4" aria-hidden="true" />PDF</button>}
+          <button role="tab" aria-selected={tab === "email"} className={tabCls(tab === "email")} onClick={() => setTab("email")}><Mail className="size-4" aria-hidden="true" />{hasInlinePdf ? "Extracted text" : "Email"}</button>
         </div>
         <div className="ml-auto flex items-center gap-0.5">
           {tab === "pages" && <>
@@ -135,7 +137,11 @@ export function Viewer({ doc, focus }: { doc: DocumentDetail; focus: Focus | nul
           {doc.attachment_url && <a href={apiUrl(doc.attachment_url)} target="_blank" rel="noreferrer" aria-label="Download the original" title="Download the original" className="grid size-8 place-items-center rounded-md text-ink-2 hover:bg-surface-2 hover:text-ink"><Download className="size-4" /></a>}
         </div>
       </div>
-      {tab === "pages" ? <Pages doc={doc} changes={changes} zoom={zoom} /> : <EmailText doc={doc} changes={changes} />}
+      {tab === "pages"
+        ? <Pages doc={doc} changes={changes} zoom={zoom} />
+        : tab === "pdf" && doc.attachment_url
+          ? <iframe src={apiUrl(doc.attachment_url)} title={doc.filename ?? "Uploaded PDF"} className="min-h-0 flex-1 w-full bg-canvas" />
+          : <EmailText doc={doc} changes={changes} />}
       {tab === "pages" && <NotFound quotes={missing} />}
     </div>
   );

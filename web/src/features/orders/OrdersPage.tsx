@@ -1,4 +1,4 @@
-import { Package, Search, X } from "lucide-react";
+import { Package, Plus, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { api } from "@/api/client";
@@ -38,6 +38,9 @@ export default function OrdersPage() {
             <input value={draft} onChange={(e) => setDraft(e.target.value)} placeholder="PO number, supplier or item" className="input w-full pl-8 pr-7" />
             {draft && <button type="button" aria-label="Clear search" onClick={() => setDraft("")} className="absolute right-2 top-1/2 -translate-y-1/2 text-muted hover:text-ink"><X className="size-3.5" /></button>}
           </label>
+          <Link to="/upload?mode=create" className="inline-flex h-8 items-center gap-1.5 rounded-md bg-brand px-3 text-sm font-medium text-bg hover:brightness-110">
+            <Plus className="size-3.5" aria-hidden="true" />New PO
+          </Link>
         </div>
         <Segmented label="Filter by status" className="mt-4 w-fit max-w-full" value={filter} onChange={(f) => setParams((p) => { p.set("status", f); return p; }, { replace: true })}
           options={FILTERS.map((f) => ({ id: f, label: f === "all" ? "All" : ORDER_STATUS[f].label, count: count(f) }))} />

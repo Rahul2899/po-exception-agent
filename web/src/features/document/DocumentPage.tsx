@@ -87,7 +87,17 @@ function Notices({ doc, onDoc, focus }: { doc: DocumentDetail; onDoc: (d: Docume
       {poMissing && doc.status !== "processing" && (
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-md border border-review/30 bg-review-soft px-3 py-2 text-sm">
           <span className="min-w-0 flex-1 basis-48 text-review">{doc.po_number ? <>PO <span className="mono">{doc.po_number}</span> is not in your orders.</> : "No PO number found."}</span>
-          {(OPEN.has(doc.status) || doc.status === "waiting_supplier") && <LinkOrder doc={doc} onDoc={onDoc} />}
+          {(OPEN.has(doc.status) || doc.status === "waiting_supplier") && (
+            <div className="flex flex-wrap items-center gap-2">
+              <LinkOrder doc={doc} onDoc={onDoc} />
+              <Link
+                to={`/upload?mode=create${doc.po_number ? `&po=${encodeURIComponent(doc.po_number)}` : ""}${doc.supplier ? `&supplier=${encodeURIComponent(doc.supplier)}` : ""}`}
+                className="inline-flex h-7 items-center rounded-md border border-review/40 bg-bg px-2.5 text-xs font-medium text-ink hover:border-review"
+              >
+                Create PO{doc.po_number ? ` ${doc.po_number}` : ""}
+              </Link>
+            </div>
+          )}
         </div>
       )}
     </div>

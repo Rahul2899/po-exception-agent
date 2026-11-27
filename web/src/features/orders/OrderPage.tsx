@@ -1,4 +1,4 @@
-import { ArrowLeft, Check, Inbox } from "lucide-react";
+import { ArrowLeft, Check, FileUp, Inbox } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { api } from "@/api/client";
 import type { OrderLine } from "@/api/types";
@@ -64,9 +64,12 @@ export default function OrderPage() {
     <div className="thin-scroll h-full overflow-y-auto">
       <div className="mx-auto max-w-[72rem] px-4 py-5 sm:px-6">
         <Link to="/orders" className="inline-flex items-center gap-1 text-xs text-muted hover:text-ink"><ArrowLeft className="size-3.5" />Orders</Link>
-        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
           <h1 className="mono text-lg">PO {order.po_number}</h1>
           <OrderStatusPill status={order.status} />
+          <Link to="/upload" className="ml-auto inline-flex h-8 items-center gap-1.5 rounded-md border border-line bg-bg px-3 text-xs font-medium text-ink-2 hover:border-line-strong hover:text-ink">
+            <FileUp className="size-3.5" aria-hidden="true" />Upload confirmation
+          </Link>
         </div>
         <p className="mt-1 text-sm text-ink-2">{order.supplier} · ordered {date(order.order_date)} · {order.open_lines} of {order.lines.length} items open</p>
         <section className="mt-6">

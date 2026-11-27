@@ -3,7 +3,7 @@ import { useRef, useState, type DragEvent } from "react";
 import { ApiError, api, announceChange } from "@/api/client";
 import { Button, ErrorNote } from "@/components/ui";
 import { cx } from "@/lib/format";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { Progress } from "./Progress";
 import { Samples } from "./Samples";
 import { Sandbox } from "./Sandbox";
@@ -55,7 +55,11 @@ function Dropzone({ add }: { add: (files: File[]) => void }) {
 }
 /** Add a document by hand (files and/or pasted email) for testing, then watch the agent check it. */
 export default function UploadPage() {
-  const [tab, setTab] = useState<"upload" | "sandbox">("upload");
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialMode = searchParams.get("mode") === "create" ? "sandbox" : "upload";
+  const initialPo = searchParams.get("po") ?? undefined;
+  const initialSupplier = searchParams.get("supplier") ?? undefined;
+  const [tab, setTab] = useState<"upload" | "sandbox">(initialMode);
   const [files, setFiles] = useState<File[]>([]);
   const [email, setEmail] = useState("");
   const [pasting, setPasting] = useState(false);
@@ -63,6 +67,10 @@ export default function UploadPage() {
   const [error, setError] = useState<string | null>(null);
   const job = useParams().id;
   const navigate = useNavigate();
+  const switchTab = (next: "upload" | "sandbox") => {
+    setTab(next);
+    setSearchParams((p) => { if (next === "sandbox") p.set("mode", "create"); else p.delete("mode"); return p; }, { replace: true });
+  };
   const start = async (submit: () => Promise<{ id: string }>, label: string) => {
     setBusy(true);
     setError(null);
@@ -86,18 +94,18 @@ export default function UploadPage() {
             <p className="mt-0.5 text-sm text-muted">Upload a confirmation or create your own PO and inject a supplier reply to see how Plumbline catches issues.</p>
           </div>
           <div role="tablist" aria-label="Test mode" className="ml-auto flex rounded-md bg-surface-2 p-0.5">
-            <button role="tab" type="button" aria-selected={tab === "upload"} onClick={() => setTab("upload")}
+            <button role="tab" type="button" aria-selected={tab === "upload"} onClick={() => switchTab("upload")}
               className={cx("flex h-8 items-center gap-1.5 rounded-[5px] px-3 text-xs font-medium transition", tab === "upload" ? "bg-bg text-ink shadow-[0_0_0_1px_var(--line)]" : "text-ink-2 hover:text-ink")}>
               <FileUp className="size-3.5" aria-hidden="true" />Upload confirmation
             </button>
-            <button role="tab" type="button" aria-selected={tab === "sandbox"} onClick={() => setTab("sandbox")}
+            <button role="tab" type="button" aria-selected={tab === "sandbox"} onClick={() => switchTab("sandbox")}
               className={cx("flex h-8 items-center gap-1.5 rounded-[5px] px-3 text-xs font-medium transition", tab === "sandbox" ? "bg-bg text-ink shadow-[0_0_0_1px_var(--line)]" : "text-ink-2 hover:text-ink")}>
               <FlaskConical className="size-3.5" aria-hidden="true" />Create PO &amp; test
             </button>
           </div>
         </div>
         {tab === "sandbox" ? (
-          <Sandbox onStarted={start} />
+          <Sandbox onStarted={start} initialPo={initialPo} initialSupplier={initialSupplier} />
         ) : (
           <>
             <Dropzone add={(more) => setFiles((f) => [...f, ...more])} />
@@ -107,8 +115,9 @@ export default function UploadPage() {
                   aria-label="Email text" className="input thin-scroll mt-3 h-auto w-full resize-y py-2 font-mono text-sm leading-relaxed" />
               : <button type="button" onClick={() => setPasting(true)} className="mt-3 flex items-center gap-1.5 text-sm text-ink-2 hover:text-ink"><ClipboardPaste className="size-4" />Paste the email text</button>}
             {error && <div className="mt-3"><ErrorNote message={error} /></div>}
-            <div className="mt-4 flex justify-end">
-              <Button variant="primary" className="h-9 px-4" disabled={!ready} busy={busy} onClick={() => void start(() => api.upload(files, email), files[0]?.name ?? "Pasted email")}>Add</Button>
+            <div className="mt-4 flex items-center justify-end gap-3">
+              {busy && <span className="text-xs text-muted">Reading document with AI models…</span>}
+              <Button variant="primary" className="h-9 px-4" disabled={!ready} busy={busy} onClick={() => void start(() => api.upload(files, email), files[0]?.name ?? "Pasted email")}>Check confirmation</Button>
             </div>
             <Samples onUse={(s) => void start(() => api.submitSample(s.id), s.title)} />
           </>

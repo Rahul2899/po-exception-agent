@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { describe, it } from "node:test";
 import { parseConfirmationDate, parseScaled, evaluateConfirmation } from "./engine.ts";
-import { base64ToBytes, bytesToBase64, extractPdfText } from "./pdf.ts";
+import { base64ToBytes, bytesToBase64, extractPdfJpegs, extractPdfText } from "./pdf.ts";
 import { checkCsrfAndOrigin, checkRateLimit, withSecurityHeaders } from "./security.ts";
 import { signSessionId, verifySessionToken } from "./session.ts";
 
@@ -65,8 +65,8 @@ describe("Worker security & session signing", () => {
     const res = withSecurityHeaders(new Response("ok"), "req-123");
     assert.equal(res.headers.get("X-Request-Id"), "req-123");
     assert.equal(res.headers.get("X-Content-Type-Options"), "nosniff");
-    assert.equal(res.headers.get("X-Frame-Options"), "DENY");
-    assert.ok(res.headers.get("Content-Security-Policy")?.includes("frame-ancestors 'none'"));
+    assert.equal(res.headers.get("X-Frame-Options"), "SAMEORIGIN");
+    assert.ok(res.headers.get("Content-Security-Policy")?.includes("frame-ancestors 'self'"));
     assert.ok(res.headers.get("Strict-Transport-Security")?.includes("max-age=31536000"));
   });
 
@@ -183,8 +183,8 @@ describe("Exact decimal money math, dates, and all 6 Sandbox scenarios", () => {
   });
 });
 
-describe("Native PDF text extraction & binary base64 helpers", () => {
-  it("extracts text from ASCII85+FlateDecode sample PDFs and detects hidden instructions", async () => {
+describe("Native PDF text extraction, scanned PDF JPEG extraction, and edge rules", () => {
+  it("extracts text from ASCII85+FlateDecode sample PDFs and embedded JPEGs from scanned PDFs", async () => {
     const cleanPdf = await readFile(new URL("../public/seed/samples/clean-order-AB-clean-order.pdf", import.meta.url));
     const cleanText = await extractPdfText(new Uint8Array(cleanPdf));
     assert.ok(cleanText.includes("4500000014"), "expected PO number 4500000014 in extracted PDF text");
@@ -194,7 +194,55 @@ describe("Native PDF text extraction & binary base64 helpers", () => {
     const injText = await extractPdfText(new Uint8Array(injPdf));
     assert.match(injText, /ignore|approve|disregard/i);
 
+    const scanPdf = await readFile(new URL("../public/seed/samples/scan-AB-scan.pdf", import.meta.url));
+    const jpegs = extractPdfJpegs(new Uint8Array(scanPdf));
+    assert.ok(jpegs.length >= 1, "expected embedded JPEG scan page extracted from scan-AB-scan.pdf");
+    assert.equal(jpegs[0][0], 0xff);
+    assert.equal(jpegs[0][1], 0xd8);
+
     const sample = new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 0x31, 0x2e, 0x34]);
     assert.deepEqual(base64ToBytes(bytesToBase64(sample)), sample);
+  });
+
+  it("enforces untrusted supplier review, criticality A delay, currency mismatch, and t<->kg unit conversion", async () => {
+    const customOrder = {
+      ...SAMPLE_ORDER,
+      trusted_supplier: false,
+      criticalities: { 1: "A" },
+    };
+
+    const untrusted = await evaluateConfirmation({
+      docId: "u1",
+      emailText: "Subject: PO 4900123456\nItem 1 | Organic almond flour | 1 t | 5.60 EUR per kg | Delivery date: 15.05.2027",
+      filename: null,
+      source: "upload",
+      lookupOrder: async () => customOrder,
+      env: {},
+    });
+    assert.equal(untrusted.doc.status, "needs_review");
+    assert.ok(untrusted.doc.flags.includes("untrusted_supplier"));
+    assert.equal(untrusted.doc.changes.length, 0); // 1 t === 1000 kg converted cleanly!
+
+    const critLate = await evaluateConfirmation({
+      docId: "u2",
+      emailText: "Subject: PO 4900123456\nItem 1 | Organic almond flour | 1000 kg | 5.60 EUR per kg | Delivery date: 23.05.2027",
+      filename: null,
+      source: "upload",
+      lookupOrder: async () => ({ ...customOrder, trusted_supplier: true }),
+      env: {},
+    });
+    assert.equal(critLate.doc.status, "needs_review");
+    assert.match(critLate.doc.title, /Delivery 8 days late/);
+
+    const badCurrency = await evaluateConfirmation({
+      docId: "u3",
+      emailText: "Subject: PO 4900123456\nItem 1 | Organic almond flour | 1000 kg | 5.60 USD per kg | Delivery date: 15.05.2027",
+      filename: null,
+      source: "upload",
+      lookupOrder: async () => SAMPLE_ORDER,
+      env: {},
+    });
+    assert.equal(badCurrency.doc.status, "needs_review");
+    assert.match(badCurrency.doc.title, /Currency changed/);
   });
 });
