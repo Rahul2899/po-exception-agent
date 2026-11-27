@@ -75,6 +75,7 @@ const confidenceIn = (text: string) => /confidence (\d\.\d+)/i.exec(text)?.[1];
 /** An exception line says why, from the API's "Waiting for you: <title> (confidence …)": "Needs you: Price 5% above order, confidence 0.62"; the confidence only below the gate. */
 function lineText(activity: Activity, review: boolean, gate: number | null): string {
   if (RECEIVED.test(activity.text)) return "Received by email"; // the subject repeats the PO shown beside it
+  if (/^asked the supplier/i.test(activity.text)) return "Asked the supplier to clarify"; // the subject is in the supplier's language
   if (!review) return plain(activity.text);
   const title = activity.text.replace(/^waiting for (you|a person):?\s*/i, "").replace(/\s*\(confidence[^)]*\)\.?$/i, "");
   const confidence = Number(confidenceIn(activity.text));
@@ -200,6 +201,10 @@ export default function OverviewPage() {
           <h1 className="text-lg">Last 24 hours</h1>
           <span className="text-sm text-muted">{today.format(new Date())}</span>
         </div>
+        <p className="-mt-2 mb-4 max-w-3xl text-sm text-ink-2">
+          Plumbline reads supplier order confirmations, checks each one against the purchase order, books the clean ones and asks you only about the rest.{" "}
+          <Link to="/upload" className="font-medium text-brand hover:underline">Try a sample confirmation</Link>
+        </p>
         {error && !data && <ErrorNote message={error.message} onRetry={reload} />}
         {!data && !error && <Skeleton className="h-[74px] w-full rounded-lg" />}
         {data && <Figures overview={data} />}

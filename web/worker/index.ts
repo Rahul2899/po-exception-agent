@@ -179,8 +179,7 @@ async function routeApi(
     const q = url.searchParams.get("q");
     const limit = Math.min(500, Math.max(1, Number(url.searchParams.get("limit") ?? 100) || 100));
     return reply({
-      items: filterSummaries(docs, status, q, limit),
-      total: docs.length,
+      ...filterSummaries(docs, status, q, limit),
       counts: buildCounts(docs),
     });
   }

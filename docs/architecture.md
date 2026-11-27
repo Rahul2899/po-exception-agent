@@ -36,4 +36,4 @@ flowchart LR
 | n8n outside the core | A separate workflow can deliver incoming email and alert buyers. Decision behavior can be exercised without a mailbox credential or n8n instance. |
 | Separate evaluation | Runtime runs on the document and order. The evaluator compares outputs with expected labels on synthetic datasets. Saved held-out and stress reports answer different questions. |
 
-[Decision records](decisions/README.md) · [Implementation decisions](decisions/implementation.md) · [n8n integration](../integrations/n8n/README.md) · [Operating assumptions](threat-model.md) · [Held-out evaluation](../reports/eval_report.md)
+[Operating assumptions](threat-model.md) · [Held-out evaluation](../reports/eval_report.md)

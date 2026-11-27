@@ -6,13 +6,13 @@ import { cx, itemWording } from "@/lib/format";
 import { fieldLabel, statusInfo, TONE } from "@/lib/labels";
 
 /** Only what differs from the order. Clicking a change points at it in the document. */
-export function Changes({ changes, unsure, onPick }: { changes: Change[]; unsure: boolean; onPick: (c: Change) => void }) {
+export function Changes({ changes, reason, onPick }: { changes: Change[]; reason: string | null; onPick: (c: Change) => void }) {
   if (!changes.length) {
     return (
       <section>
         <SectionTitle>What changed</SectionTitle>
-        {unsure
-          ? <p className="flex items-start gap-2 rounded-md border border-review/30 bg-review-soft px-3 py-2.5 text-ink-2"><AlertCircle className="mt-0.5 size-4 shrink-0 text-review" aria-hidden="true" />A buyer needs to verify the supplier’s confirmation.</p>
+        {reason
+          ? <p className="flex items-start gap-2 rounded-md border border-review/30 bg-review-soft px-3 py-2.5 text-ink-2"><AlertCircle className="mt-0.5 size-4 shrink-0 text-review" aria-hidden="true" />{itemWording(reason)}: nothing differs from the order yet, but a buyer must check it.</p>
           : <p className="flex items-center gap-2 rounded-md border border-line px-3 py-2.5 text-ink-2">No confirmed differences to display.</p>}
       </section>
     );
