@@ -32,6 +32,7 @@ import type { CreateOrderRequest, DocumentDetail, WorkerEnv } from "./types";
 
 const PO_RE = /^\d{6,12}$/;
 const MAX_UPLOAD_BYTES = 2 * 1024 * 1024;
+const FEED_CAP = 50; // demo-feed documents per visitor
 const ALLOWED_EXT = new Set([".txt", ".eml", ".pdf", ".png", ".jpg", ".jpeg"]);
 
 const ALLOWED_ACTIONS: Record<string, Set<string>> = {
@@ -143,6 +144,11 @@ async function routeApi(
     if (!sess?.feed_running) return reply({ running: false, document: null });
     const docs = await listDocuments(env, sid);
     const feedCount = docs.filter((d) => d.source === "feed").length;
+    if (feedCount >= FEED_CAP) {
+      // Cap per visitor: an open tab must not grow the session (and D1 writes) without end.
+      await env.DB.prepare("UPDATE sessions SET feed_running = 0 WHERE sid = ?").bind(sid).run();
+      return reply({ running: false, document: null, capped: FEED_CAP });
+    }
     const entry = SEED.samples[feedCount % SEED.samples.length];
     const now = new Date().toISOString();
     const docId = `feed_${crypto.randomUUID().replace(/-/g, "").slice(0, 14)}`;
