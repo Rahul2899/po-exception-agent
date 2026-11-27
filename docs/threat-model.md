@@ -12,4 +12,4 @@ The reference build runs locally using synthetic documents, a simulated mailbox,
 | An external client tries to use the local API | The service binds to loopback by default. The client header and origin checks support local browser use. They are not user authentication. |
 | A secret reaches the repository | Local environment files and runtime data are ignored. The example environment files contain configuration names and placeholders. |
 
-[Architecture](architecture.md) · [Held-out failures](../reports/eval_report.md) · [n8n boundaries](../integrations/n8n/README.md)
+[Architecture](architecture.md) · [Held-out failures](../reports/eval_report.md)

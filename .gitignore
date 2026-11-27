@@ -2,9 +2,11 @@
 .env
 .env.*
 !.env.example
-# Local agent rules and voice synthesis intermediates
+# Local-only: agent rules, decision notes, video script, optional integrations
 AGENTS.md
-docs/video/voice/
+docs/decisions/
+docs/video/
+integrations/
 # Python
 __pycache__/
 *.py[cod]
@@ -26,8 +28,6 @@ web/.vite/
 .dev.vars
 .dev.vars.*
 .DS_Store
-# Videos are large (20+ MB); keep them out of git and upload to LinkedIn directly
-docs/video/*.mp4
 # Replay trails: trail_test.json (1,036,121 bytes) is over the 1000 KB pre-commit limit; both trails are ignored because `poagent replay --split <split>` writes them again
 reports/trail_*.json
 
@@ -47,3 +47,4 @@ data/cases/demo/
 data/cases/dev/
 data/cases/test/
 data/pos/*.json
+.playwright-mcp/

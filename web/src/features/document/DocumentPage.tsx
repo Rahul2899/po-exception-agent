@@ -149,7 +149,7 @@ export function DocumentPage() {
             <Viewer doc={doc} focus={focus} />
           </div>
           <aside aria-label="Details" className="contents @3xl:thin-scroll @3xl:flex @3xl:w-[22rem] @3xl:shrink-0 @3xl:flex-col @3xl:overflow-y-auto @3xl:border-l @3xl:border-line @5xl:w-[26rem]">
-            <div className="order-1 p-4 sm:px-5 @3xl:pb-0"><Changes changes={doc.changes} unsure={doc.status === "needs_review"} onPick={(c) => pick(focusKey(c.line, c.field))} />
+            <div className="order-1 p-4 sm:px-5 @3xl:pb-0"><Changes changes={doc.changes} reason={doc.status === "needs_review" ? doc.title : null} onPick={(c) => pick(focusKey(c.line, c.field))} />
               {showEmail && <div className="mt-6"><SentEmail doc={doc} /></div>}
             </div>
             <div className="order-3 space-y-6 p-4 pb-8 sm:px-5">

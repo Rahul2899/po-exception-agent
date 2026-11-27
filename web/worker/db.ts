@@ -306,14 +306,14 @@ export function filterSummaries(
   status: string | null,
   q: string | null,
   limit: number,
-): DocumentSummary[] {
+): { items: DocumentSummary[]; total: number } {
   const needle = (q ?? "").trim().toLowerCase();
-  return docs
+  const matches = docs
     .filter((d) => (!status || d.status === status))
     .filter((d) => {
       if (!needle) return true;
       return `${d.supplier ?? ""} ${d.po_number ?? ""} ${d.title} ${d.filename ?? ""}`.toLowerCase().includes(needle);
-    })
-    .slice(0, limit)
-    .map(toSummary);
+    });
+  // total counts every match, not every document, so "6 of 6 waiting" never reads "6 of 25".
+  return { items: matches.slice(0, limit).map(toSummary), total: matches.length };
 }

@@ -2,7 +2,7 @@
 
 Suppliers confirm orders by email and PDF. The original purchase order lives in the purchasing system (ERP). Plumbline compares the two, books confirmations it can verify, drafts supplier queries when details are missing, and shows buyers the exact source of every discrepancy they need to review.
 
-[Try the live demo](https://plumbline.rahul-aegis.workers.dev) · [Watch the 3:31 narrated walkthrough](docs/video/README.md) · [Live LLM report](reports/unseen_llm_report.md) · [Held-out pipeline report](reports/eval_report.md)
+[Try the live demo](https://plumbline.po-agent.workers.dev) · [Live LLM report](reports/unseen_llm_report.md) · [Held-out pipeline report](reports/eval_report.md)
 
 ## Run it locally
 
@@ -26,7 +26,7 @@ The mailbox, outbox, and ERP are simulated. Local state lives in `var/`.
 
 The language model only reads documents and drafts replies. Plain Python verifies every source quote word for word, normalises numbers/dates/units (`Decimal`, never floats), matches lines to the purchase order, scores confidence from deterministic signals, and applies purchasing tolerances. Embedded instructions inside supplier emails are treated as data, never commands.
 
-[Architecture](docs/architecture.md) · [Design decisions](docs/decisions/implementation.md) · [Optional n8n integration](integrations/n8n/README.md)
+[Architecture](docs/architecture.md)
 
 ## Evaluation (what is proven, what broke, what is still unproven)
 

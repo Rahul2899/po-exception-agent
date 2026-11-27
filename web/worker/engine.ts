@@ -296,7 +296,7 @@ async function llmExtract(
         headers: {
           Authorization: `Bearer ${env.OPENROUTER_API_KEY}`,
           "Content-Type": "application/json",
-          "HTTP-Referer": "https://plumbline.rahul-aegis.workers.dev",
+          "HTTP-Referer": "https://plumbline.po-agent.workers.dev",
           "X-Title": "Plumbline PO Confirmation Checker",
         },
         body: JSON.stringify(payload),
