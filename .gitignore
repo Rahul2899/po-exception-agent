@@ -22,6 +22,9 @@ web/node_modules/
 web/dist/
 web/.vite/
 .wrangler/
+.cloudflare/
+.dev.vars
+.dev.vars.*
 .DS_Store
 # Videos are large (20+ MB); keep them out of git and upload to LinkedIn directly
 docs/video/*.mp4

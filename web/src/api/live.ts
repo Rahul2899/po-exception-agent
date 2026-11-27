@@ -41,9 +41,23 @@ let attempt = 0;
 function retry() {
   source?.close();
   source = null;
-  setState("retrying");
   window.clearTimeout(retryTimer);
-  retryTimer = window.setTimeout(connect, BACKOFF_MS[Math.min(attempt++, BACKOFF_MS.length - 1)]);
+  // Edge Workers close idle SSE streams gracefully; confirm /api/status before flagging "retrying".
+  void fetch(apiUrl("/api/status"), { cache: "no-store" })
+    .then((r) => {
+      if (r.ok) {
+        attempt = 0;
+        setState("open");
+        retryTimer = window.setTimeout(connect, 15000);
+      } else {
+        setState("retrying");
+        retryTimer = window.setTimeout(connect, BACKOFF_MS[Math.min(attempt++, BACKOFF_MS.length - 1)]);
+      }
+    })
+    .catch(() => {
+      setState("retrying");
+      retryTimer = window.setTimeout(connect, BACKOFF_MS[Math.min(attempt++, BACKOFF_MS.length - 1)]);
+    });
 }
 
 /**
