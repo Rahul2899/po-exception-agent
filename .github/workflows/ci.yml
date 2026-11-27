@@ -48,7 +48,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: pnpm
           cache-dependency-path: web/pnpm-lock.yaml
 
@@ -57,6 +57,9 @@ jobs:
 
       - name: Typecheck
         run: pnpm --dir web typecheck
+
+      - name: Worker security & engine tests
+        run: pnpm --dir web test:worker
 
       - name: Build
         run: pnpm --dir web build
