@@ -62,7 +62,7 @@ export const api = {
   quality: () => request<Quality>("/api/quality"),
   overview: () => request<Overview>("/api/overview"),
   setFeed: (running: boolean) => post<{ running: boolean }>("/api/feed", { running }),
-  feedTick: () => post<{ running: boolean; document: DocumentSummary | null }>("/api/feed/tick"),
+  feedTick: () => post<{ running: boolean; document: DocumentSummary | null; capped?: number }>("/api/feed/tick"),
 };
 
 export interface StreamHandlers { stage: (s: Stage) => void; done: (d: DocumentSummary) => void; error: (message: string) => void }

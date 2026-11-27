@@ -90,6 +90,11 @@ export function AgentPanel({ overview }: { overview: Resource<Overview> }) {
     const tick = async () => {
       try {
         const res = await api.feedTick();
+        if (!res.running) {
+          announceChange();
+          if (res.capped) toast(`Demo feed paused after ${res.capped} documents.`, { info: true });
+          return;
+        }
         if (res.document) {
           announceChange();
           const d = res.document;
