@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { describe, it } from "node:test";
-import { parseConfirmationDate, parseScaled, evaluateConfirmation } from "./engine.ts";
+import { parseConfirmationDate, parseScaled, evaluateConfirmation, restampDocument } from "./engine.ts";
 import { base64ToBytes, bytesToBase64, extractPdfJpegs, extractPdfText } from "./pdf.ts";
 import { checkCsrfAndOrigin, checkRateLimit, withSecurityHeaders } from "./security.ts";
 import { signSessionId, verifySessionToken } from "./session.ts";
+import { ago } from "../src/lib/format.ts";
 
 const SAMPLE_ORDER = {
   po_number: "4900123456",
@@ -245,4 +246,46 @@ describe("Native PDF text extraction, scanned PDF JPEG extraction, and edge rule
     assert.equal(badCurrency.doc.status, "needs_review");
     assert.match(badCurrency.doc.title, /Currency changed/);
   });
+});
+
+describe("restampDocument", () => {
+  const seeded = {
+    ...SAMPLE_ORDER,
+    id: "seed",
+    source: "seed",
+    received_at: "2026-11-27T15:00:00.000Z",
+    erp: { booked_at: "2026-11-27T15:00:05.000Z", lines: 1 },
+    outbox: null,
+    draft_email: null,
+    activity: [{ at: "2026-11-27T15:00:00.000Z", who: "system", text: "Read." }],
+  };
+
+  it("moves every timestamp to the new arrival time, keeping their order", () => {
+    const copy = restampDocument(seeded, "smp_1", "sample", "2026-11-27T18:00:00.000Z");
+    assert.equal(copy.received_at, "2026-11-27T18:00:00.000Z");
+    assert.equal(copy.erp.booked_at, "2026-11-27T18:00:05.000Z");
+    assert.equal(copy.activity[0].at, "2026-11-27T18:00:00.000Z");
+    assert.equal(copy.id, "smp_1");
+    assert.equal(copy.source, "sample");
+  });
+
+  it("leaves the seeded original untouched", () => {
+    restampDocument(seeded, "smp_2", "feed", "2026-11-27T18:00:00.000Z");
+    assert.equal(seeded.erp.booked_at, "2026-11-27T15:00:05.000Z");
+  });
+});
+
+describe("ago", () => {
+  const now = Date.parse("2026-11-27T18:00:00.000Z");
+  for (const [offsetS, expected] of [
+    [-5, "just now"],
+    [30, "just now"],
+    [120, "2 min ago"],
+    [3 * 3600, "3 h ago"],
+    [-3600, "27 Nov"],
+  ]) {
+    it(`${offsetS}s before now reads "${expected}"`, () => {
+      assert.equal(ago(new Date(now - offsetS * 1000).toISOString(), now), expected);
+    });
+  }
 });

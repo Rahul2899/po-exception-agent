@@ -804,6 +804,21 @@ export async function evaluateConfirmation(params: {
   return { doc, updatedOrder };
 }
 
+/** Copy a precomputed document as if it arrived at `now`: every timestamp moves by the same offset, so "booked" never reads older than "received". */
+export function restampDocument(doc: DocumentDetail, id: string, source: string, now: string): DocumentDetail {
+  const copy = JSON.parse(JSON.stringify(doc)) as DocumentDetail;
+  const offset = Date.parse(now) - Date.parse(copy.received_at);
+  const shift = (at: string) => new Date(Date.parse(at) + offset).toISOString();
+  copy.id = id;
+  copy.source = source;
+  copy.received_at = now;
+  if (copy.erp) copy.erp.booked_at = shift(copy.erp.booked_at);
+  if (copy.outbox) copy.outbox.sent_at = shift(copy.outbox.sent_at);
+  if (copy.draft_email?.sent_at) copy.draft_email.sent_at = shift(copy.draft_email.sent_at);
+  copy.activity = copy.activity.map((a) => ({ ...a, at: shift(a.at) }));
+  return copy;
+}
+
 export function toSummary(doc: DocumentDetail): DocumentDetail extends never ? never : import("./types").DocumentSummary {
   return {
     id: doc.id,

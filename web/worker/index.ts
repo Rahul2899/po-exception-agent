@@ -17,7 +17,7 @@ import {
   searchAll,
   toOrderSummary,
 } from "./db";
-import { evaluateConfirmation, toSummary, type BinaryAttachment } from "./engine";
+import { evaluateConfirmation, restampDocument, toSummary, type BinaryAttachment } from "./engine";
 import { base64ToBytes, bytesToBase64, extractPdfJpegs, extractPdfText } from "./pdf";
 import {
   checkCsrfAndOrigin,
@@ -146,12 +146,7 @@ async function routeApi(
     const entry = SEED.samples[feedCount % SEED.samples.length];
     const now = new Date().toISOString();
     const docId = `feed_${crypto.randomUUID().replace(/-/g, "").slice(0, 14)}`;
-    const copy: DocumentDetail = {
-      ...(JSON.parse(JSON.stringify(entry.result)) as DocumentDetail),
-      id: docId,
-      received_at: now,
-      source: "feed",
-    };
+    const copy = restampDocument(entry.result, docId, "feed", now);
     await saveDocument(env, sid, copy);
     await logAudit(env, sid, "agent", "feed_arrival", copy.po_number, docId, entry.meta.title);
     return reply({ running: true, document: toSummary(copy) });
@@ -525,12 +520,7 @@ async function routeApi(
     if (!entry) return reply({ detail: "There is no such sample." }, 404);
     const now = new Date().toISOString();
     const docId = `smp_${crypto.randomUUID().replace(/-/g, "").slice(0, 14)}`;
-    const copy: DocumentDetail = {
-      ...(JSON.parse(JSON.stringify(entry.result)) as DocumentDetail),
-      id: docId,
-      received_at: now,
-      source: "sample",
-    };
+    const copy = restampDocument(entry.result, docId, "sample", now);
     await saveDocument(env, sid, copy);
     await logAudit(env, sid, "visitor", "sample_submit", copy.po_number, docId, entry.meta.title);
     return reply({ id: docId }, 202);
