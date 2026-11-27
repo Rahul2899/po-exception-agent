@@ -81,50 +81,47 @@ The purchasing rules still apply.
 00:01:52.174 --> 00:01:54.682
 The price change stays with the buyer.
 
-00:01:54.782 --> 00:01:57.061
-This scan uses recorded AI readings.
+00:01:54.782 --> 00:01:58.015
+On a scanned PDF, the quantity contains a dot.
 
-00:01:57.111 --> 00:01:58.872
-The quantity contains a dot.
-
-00:01:58.922 --> 00:02:02.042
+00:01:58.065 --> 00:02:01.511
 Is that a decimal point or a thousands separator?
 
-00:02:02.092 --> 00:02:05.082
-Guessing could mean recording the wrong amount.
+00:02:01.561 --> 00:02:04.294
+Guessing could record the wrong amount.
 
-00:02:05.132 --> 00:02:09.351
-Plumbline flags the number and leaves the decision with the buyer.
+00:02:04.344 --> 00:02:09.218
+Plumbline flags the ambiguity and leaves the decision with the buyer.
 
-00:02:09.451 --> 00:02:13.448
-Anyone can also test their own purchase order right in the app.
+00:02:09.318 --> 00:02:13.038
+You can also test your own purchase order right in the app.
 
-00:02:13.498 --> 00:02:21.480
-Enter an order, pick a scenario such as an eight percent price hike paired with a hidden prompt injection, and run the check.
+00:02:13.088 --> 00:02:20.577
+Enter an order, pick a scenario such as an eight percent price hike with a hidden prompt injection, and run the check.
 
-00:02:21.530 --> 00:02:28.034
-Plumbline ignores the injected text, catches the higher price, and holds the confirmation for a buyer.
+00:02:20.627 --> 00:02:27.413
+Plumbline ignores the injected instruction, flags the higher price, and routes the confirmation to a buyer.
 
-00:02:28.134 --> 00:02:36.557
-On 20 unseen free-form emails with no fixed template, offline regexes read only 22 of 99 fields.
+00:02:27.513 --> 00:02:35.728
+On twenty unseen, free-form emails with no fixed template, simple rules read only twenty-two of ninety-nine fields.
 
-00:02:36.607 --> 00:02:46.531
-Two free OpenRouter models read 98 of 99 and routed 18 of 20 correctly, with both misses failing safe to a buyer.
+00:02:35.778 --> 00:02:47.442
+Two independent AI models routed through OpenRouter read ninety-eight of ninety-nine and routed eighteen of twenty right, with both misses failing safe to a buyer.
 
-00:02:46.581 --> 00:03:03.742
-On 400 held-out synthetic orders testing the rules engine, 1 of 1,139 automatic bookings needed clarification, while scanned PDFs dropped to fifty-seven percent accuracy and three targets missed.
+00:02:47.492 --> 00:02:58.510
+On four hundred synthetic orders, one of over eleven hundred automatic bookings needed review, while scanned PDFs dropped to fifty-seven percent accuracy.
 
-00:03:03.792 --> 00:03:13.274
-In a synthetic fault stress test, the confidence check cut automatic errors from 10 of 515 down to 0 of 267.
+00:02:58.560 --> 00:03:04.763
+In a fault stress test, the confidence gate cut automatic errors from ten down to zero.
 
-00:03:13.374 --> 00:03:21.104
+00:03:04.863 --> 00:03:12.593
 The goal is to get reliable supplier commitments into the ERP and give the buyer time for decisions that need judgment.
 
-00:03:21.154 --> 00:03:29.800
+00:03:12.643 --> 00:03:21.288
 Routine confirmations can be recorded, missing details go back to the supplier, and exceptions go to a buyer with the source in view.
 
-00:03:29.850 --> 00:03:32.480
+00:03:21.338 --> 00:03:23.968
 Everything here runs on synthetic orders.
 
-00:03:32.530 --> 00:03:39.410
+00:03:24.018 --> 00:03:30.898
 A real rollout would start with a shadow run on real supplier documents before enabling automatic booking.

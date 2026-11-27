@@ -849,7 +849,9 @@ def supplier_name(run: CaseRun, master: Master) -> str | None:
     """The master-data name of the PO's supplier, else of the sender, else the name as written."""
     if known := _po_supplier(run, master) or sender_supplier(run.document.email_text, master):
         return known.name
-    return run.extract.supplier_name.value if run.extract else None
+    if run.extract and run.extract.supplier_name.value:
+        return run.extract.supplier_name.value
+    return run.po.supplier_id if run.po else None
 
 
 def build_view(

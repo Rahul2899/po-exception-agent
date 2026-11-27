@@ -39,7 +39,7 @@ function UnseenLlmSection({ report, reportUrl }: { report: UnseenReport; reportU
           <Cpu className="size-4 text-brand" aria-hidden="true" />
           1. Live AI models on unseen free-form emails
         </h2>
-        <span className="num text-xs text-muted">{report.n_docs} non-template emails · {report.n_lines} items · OpenRouter free tier ($0.00)</span>
+        <span className="num text-xs text-muted">{report.n_docs} non-template emails · {report.n_lines} items · two independent models via OpenRouter</span>
         {reportUrl && (
           <a href={apiUrl(reportUrl)} target="_blank" rel="noreferrer" className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-brand hover:underline">
             Full LLM report<ExternalLink className="size-3" />
