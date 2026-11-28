@@ -1,4 +1,4 @@
-import { ArrowRight, Check, CheckCheck, CircleAlert, Inbox, Mail, Reply, RotateCcw, Send, Server, X, type LucideIcon } from "lucide-react";
+import { ArrowRight, Check, CheckCheck, CircleAlert, FileUp, FlaskConical, Inbox, Mail, Reply, RotateCcw, Send, Server, X, type LucideIcon } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { runAction } from "@/api/actions";
@@ -197,13 +197,22 @@ export default function OverviewPage() {
   return (
     <div className="thin-scroll h-full overflow-y-auto">
       <div className="mx-auto max-w-[80rem] px-4 py-5 sm:px-6">
-        <div className="mb-4 flex items-baseline gap-3">
-          <h1 className="text-lg">Last 24 hours</h1>
-          <span className="text-sm text-muted">{today.format(new Date())}</span>
+        <div className="mb-3 flex flex-wrap items-center gap-3">
+          <div className="flex items-baseline gap-3">
+            <h1 className="text-lg">Last 24 hours</h1>
+            <span className="text-sm text-muted">{today.format(new Date())}</span>
+          </div>
+          <div className="ml-auto flex flex-wrap gap-2">
+            <Link to="/upload?mode=create" className="inline-flex h-8 items-center gap-1.5 rounded-md border border-line-strong bg-bg px-3 text-sm font-medium text-ink hover:bg-surface-2">
+              <FlaskConical className="size-3.5 text-brand" aria-hidden="true" />Create PO &amp; test
+            </Link>
+            <Link to="/upload" className="inline-flex h-8 items-center gap-1.5 rounded-md bg-brand px-3 text-sm font-medium text-bg hover:brightness-110">
+              <FileUp className="size-3.5" aria-hidden="true" />Upload confirmation
+            </Link>
+          </div>
         </div>
-        <p className="-mt-2 mb-4 max-w-3xl text-sm text-ink-2">
-          Plumbline reads supplier order confirmations, checks each one against the purchase order, books the clean ones and asks you only about the rest.{" "}
-          <Link to="/upload" className="font-medium text-brand hover:underline">Try a sample confirmation</Link>
+        <p className="mb-4 max-w-3xl text-sm text-ink-2">
+          Plumbline reads supplier order confirmations (PDF, scan, or email), checks each item against the purchase order, books clean matches automatically, and flags only exceptions for your review.
         </p>
         {error && !data && <ErrorNote message={error.message} onRetry={reload} />}
         {!data && !error && <Skeleton className="h-[74px] w-full rounded-lg" />}
