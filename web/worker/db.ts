@@ -47,6 +47,15 @@ export async function listDocuments(env: WorkerEnv, sid: string): Promise<Docume
   return [...merged.values()].sort((a, b) => b.received_at.localeCompare(a.received_at));
 }
 
+/** Count the seed and visitor documents without reading their detail JSON. */
+export async function countDocuments(env: WorkerEnv, sid: string): Promise<number> {
+  const seedIds = [...SEED_DOC_MAP.keys()];
+  const extra = await env.DB.prepare(
+    `SELECT COUNT(*) AS total FROM session_docs WHERE sid = ? AND doc_id NOT IN (${seedIds.map(() => "?").join(", ")})`,
+  ).bind(sid, ...seedIds).first<{ total: number }>();
+  return seedIds.length + (extra?.total ?? 0);
+}
+
 export async function getDocument(env: WorkerEnv, sid: string, docId: string): Promise<DocumentDetail | null> {
   const row = await env.DB.prepare(
     "SELECT detail_json FROM session_docs WHERE sid = ? AND doc_id = ?",
