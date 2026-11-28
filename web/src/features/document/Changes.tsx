@@ -13,7 +13,7 @@ export function Changes({ changes, reason, onPick }: { changes: Change[]; reason
         <SectionTitle>What changed</SectionTitle>
         {reason
           ? <p className="flex items-start gap-2 rounded-md border border-review/30 bg-review-soft px-3 py-2.5 text-ink-2"><AlertCircle className="mt-0.5 size-4 shrink-0 text-review" aria-hidden="true" />{itemWording(reason)}: nothing differs from the order yet, but a buyer must check it.</p>
-          : <p className="flex items-center gap-2 rounded-md border border-line px-3 py-2.5 text-ink-2">No confirmed differences to display.</p>}
+          : <p className="flex items-center gap-2 rounded-md border border-line px-3 py-2.5 text-ink-2">All items match the purchase order within tolerance.</p>}
       </section>
     );
   }
@@ -56,9 +56,9 @@ const Cell = ({ ordered, confirmed }: { ordered: string | null; confirmed: strin
   );
 };
 
-/** Every line, compact and collapsed by default. */
-export function AllLines({ lines }: { lines: LineView[] }) {
-  const [open, setOpen] = useState(false);
+/** Every line; expanded automatically when nothing changed so clean matches show what was verified. */
+export function AllLines({ lines, defaultOpen = false }: { lines: LineView[]; defaultOpen?: boolean }) {
+  const [open, setOpen] = useState(defaultOpen);
   return (
     <section>
       <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="mb-2 flex min-h-7 w-full items-center gap-2 text-left">

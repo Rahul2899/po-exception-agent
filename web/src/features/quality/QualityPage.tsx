@@ -270,7 +270,7 @@ export default function QualityPage() {
           <ul className="mt-2 list-disc space-y-1 pl-5">
             <li>No real customer ERP documents or live supplier PDFs have been tested yet — every case here is synthetic.</li>
             <li>The 400-doc held-out split used the offline rule reader on generated templates; only the unseen prose benchmark (and partial dev sample) ran live LLMs.</li>
-            <li>Free-tier OpenRouter models include queue latency (tens of seconds); production rollouts require a shadow run on representative real supplier documents first.</li>
+            <li>Hosted OpenRouter demo models include shared-queue latency; production rollouts should use dedicated model endpoints and start with a shadow run on representative supplier documents.</li>
           </ul>
         </section>
       </div>

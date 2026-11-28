@@ -64,10 +64,10 @@ export function AgentSwitch({ overview, compact = false }: { overview: Resource<
     }
     setBusy(false);
   };
-  const label = !data ? "Agent" : running ? "Agent running" : "Paused";
+  const label = !data ? "Feed" : running ? "Live feed on" : "Auto-feed off";
   return (
     <button type="button" onClick={() => void toggle()} disabled={!data || busy} aria-pressed={running}
-      title={running ? "Pause the agent" : "Resume the agent"}
+      title={running ? "Pause simulated incoming supplier emails" : "Start simulated incoming supplier emails"}
       className={cx("group flex h-8 items-center gap-2 rounded-md border border-line bg-bg px-2.5 text-sm transition hover:border-line-strong disabled:opacity-60", compact ? "" : "w-full")}>
       <span className={cx("size-2 shrink-0 rounded-full", running ? "live-dot bg-ok" : "bg-line-strong")} aria-hidden="true" />
       <span className={cx("truncate font-medium", compact && "hidden sm:inline")}>{label}</span>

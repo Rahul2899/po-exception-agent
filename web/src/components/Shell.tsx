@@ -114,8 +114,8 @@ export function Shell({ children }: { children: ReactNode }) {
         <nav aria-label="Main" className="flex flex-col gap-0.5">
           {NAV.map((n) => <NavItem key={n.to} entry={n} active={n.match(pathname)} badge={n.to === "/review" ? needsYou : undefined} />)}
         </nav>
-        <div className="mt-auto flex items-center gap-1">
-          <NavLink to="/upload" className={cx("flex h-8 flex-1 items-center gap-2 rounded-md px-2.5 text-xs transition hover:bg-surface-2 hover:text-ink", pathname.startsWith("/upload") ? "text-ink" : "text-muted")}>
+        <div className="mt-auto flex items-center gap-1.5">
+          <NavLink to="/upload" className={cx("flex h-8 flex-1 items-center gap-2 rounded-md border px-2.5 text-xs font-medium transition", pathname.startsWith("/upload") ? "border-brand bg-brand-soft text-brand" : "border-line bg-bg text-ink hover:border-line-strong")}>
             <Plus className="size-3.5" aria-hidden="true" />Add document
           </NavLink>
           <ThemeButton />

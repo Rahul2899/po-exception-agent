@@ -153,7 +153,7 @@ export function DocumentPage() {
               {showEmail && <div className="mt-6"><SentEmail doc={doc} /></div>}
             </div>
             <div className="order-3 space-y-6 p-4 pb-8 sm:px-5">
-              <AllLines lines={doc.lines} />
+              <AllLines lines={doc.lines} defaultOpen={doc.changes.length === 0} />
               <section>
                 <h2 className="mb-3 text-xs font-semibold uppercase tracking-wide text-muted">How it was checked</h2>
                 <Stepper stages={doc.stages} />
