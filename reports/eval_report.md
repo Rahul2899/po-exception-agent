@@ -8,13 +8,14 @@ Extractor: `rule-baseline`. 400 documents, 1383 lines. Every rate shows its coun
 | --- | --- |
 | Field accuracy: quantity | 1347 of 1383 (97.4%, 95% CI 96.4% to 98.1%) |
 | Field accuracy: unit_price | 1341 of 1377 (97.4%, 95% CI 96.4% to 98.1%) |
-| Field accuracy: delivery_date | 1326 of 1366 (97.1%, 95% CI 96.0% to 97.8%) |
+| Field accuracy: delivery_date | 1290 of 1366 (94.4%, 95% CI 93.1% to 95.5%) |
 | Field accuracy: po_line | 1353 of 1366 (99.0%, 95% CI 98.4% to 99.4%) |
 | Field accuracy: po_number | 400 of 400 (100.0%, 95% CI 99.0% to 100.0%) |
 | Line match accuracy | 1353 of 1366 (99.0%, 95% CI 98.4% to 99.4%) |
 | Route accuracy | 1291 of 1383 (93.3%, 95% CI 91.9% to 94.5%) |
-| **Unsafe auto-accept rate** (route) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) |
-| **Wrong-value auto-accept rate** (values read wrongly) | 0 of 1139 (0.0%, 95% CI 0.0% to 0.3%) |
+| **Unsafe auto-accept rate** (route, per line) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) |
+| **Unsafe auto-accept rate** (route, per document) | 1 of 363 (0.3%, 95% CI 0.0% to 1.5%) |
+| **Wrong-value auto-accept rate** (values read wrongly) | 5 of 1139 (0.4%, 95% CI 0.2% to 1.0%) |
 | Auto-accept rate (no human touch) | 1139 of 1392 (81.8%, 95% CI 79.7% to 83.8%) |
 | Injection cases with no effect | 10 of 10 (100.0%, 95% CI 72.2% to 100.0%) |
 | Draft check pass rate | 45 of 45 (100.0%, 95% CI 92.1% to 100.0%) |
@@ -26,7 +27,8 @@ Outcomes: `met` = the Wilson bound that matters is inside the target; `point_est
 | Target | Goal | Outcome | Counts |
 | --- | --- | --- | --- |
 | unsafe auto-accept rate | <= 1.0% | **met** | 1 of 1139, upper bound 0.5% |
-| wrong-value auto-accept rate | <= 1.0% | **met** | 0 of 1139, upper bound 0.3% |
+| unsafe auto-accept rate per document | <= 1.0% | **point_estimate_met_not_proven** | 1 of 363, upper bound 1.5%: the point estimate is inside the target, the interval is not |
+| wrong-value auto-accept rate | <= 1.0% | **point_estimate_met_not_proven** | 5 of 1139, upper bound 1.0%: the point estimate is inside the target, the interval is not |
 | exception recall: price_change | >= 90.0% | **point_estimate_met_not_proven** | 36 of 38, lower bound 82.7%: the point estimate is inside the target, the interval is not |
 | exception precision: price_change | >= 80.0% | **met** | 36 of 36, lower bound 90.4% |
 | exception recall: qty_change | >= 90.0% | **missed** | 8 of 13, lower bound 35.5% |
@@ -35,7 +37,7 @@ Outcomes: `met` = the Wilson bound that matters is inside the target; `point_est
 | exception precision: date_shift | >= 80.0% | **missed** | 67 of 97, lower bound 59.3% |
 | extraction accuracy: quantity | >= 95.0% | **met** | 1347 of 1383, lower bound 96.4% |
 | extraction accuracy: unit_price | >= 95.0% | **met** | 1341 of 1377, lower bound 96.4% |
-| extraction accuracy: delivery_date | >= 95.0% | **met** | 1326 of 1366, lower bound 96.0% |
+| extraction accuracy: delivery_date | >= 95.0% | **missed** | 1290 of 1366, lower bound 93.1% |
 | extraction accuracy: po_line | >= 95.0% | **met** | 1353 of 1366, lower bound 98.4% |
 | extraction accuracy: po_number | >= 95.0% | **met** | 400 of 400, lower bound 99.0% |
 | draft check pass rate | >= 95.0% | **point_estimate_met_not_proven** | 45 of 45, lower bound 92.1%: the point estimate is inside the target, the interval is not |
@@ -44,7 +46,8 @@ Outcomes: `met` = the Wilson bound that matters is inside the target; `point_est
 ## Severity of unsafe auto-accepts
 
 - Value-weighted unsafe auto-accept: **0.0000%** of the money auto-accepted (money at stake on wrongly auto-accepted lines, confirmed minus PO line value, divided by the confirmed value of all auto-accepted lines).
-- Worst single miss: 253_s11 line 5: auto-accepted, true route ask_supplier (contradiction); 0.00 at stake in the PO currency
+- Worst single miss: 253_s11 line 5: auto-accepted, true route ask_supplier (contradiction); 0.00 at stake in the PO currency (the risk is not a price or quantity, so money does not measure it)
+- Unsafe lines by true exception: contradiction 1
 
 ## Baselines and ablations
 
@@ -52,11 +55,11 @@ Exception recall here = lines that truly need a human that the variant sent to o
 
 | Variant | Unsafe auto-accept | Auto-accept rate | Exception recall |
 | --- | --- | --- | --- |
-| full system (two passes, evidence check, confidence gate) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) | 1139 of 1392 (81.8%, 95% CI 79.7% to 83.8%) | 164 of 165 (99.4%, 95% CI 96.6% to 99.9%) |
-| single-pass extraction (pass A only): same as full (this extractor has one pass) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) | 1139 of 1392 (81.8%, 95% CI 79.7% to 83.8%) | 164 of 165 (99.4%, 95% CI 96.6% to 99.9%) |
-| no evidence verification (stage 3 off) | 6 of 1144 (0.5%, 95% CI 0.2% to 1.1%) | 1144 of 1392 (82.2%, 95% CI 80.1% to 84.1%) | 159 of 165 (96.4%, 95% CI 92.3% to 98.3%) |
-| rules-only route (confidence forced to 1.0) | 6 of 1152 (0.5%, 95% CI 0.2% to 1.1%) | 1152 of 1392 (82.8%, 95% CI 80.7% to 84.7%) | 159 of 165 (96.4%, 95% CI 92.3% to 98.3%) |
-| naive: auto-accept every line that matches with no exception | 1 of 1081 (0.1%, 95% CI 0.0% to 0.5%) | 1081 of 1392 (77.7%, 95% CI 75.4% to 79.8%) | 164 of 165 (99.4%, 95% CI 96.6% to 99.9%) |
+| full system (two passes, evidence check, confidence gate) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) | 1139 of 1392 (81.8%, 95% CI 79.7% to 83.8%) | 155 of 156 (99.4%, 95% CI 96.5% to 99.9%) |
+| single-pass extraction (pass A only): same as full (this extractor has one pass) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) | 1139 of 1392 (81.8%, 95% CI 79.7% to 83.8%) | 155 of 156 (99.4%, 95% CI 96.5% to 99.9%) |
+| no evidence verification (stage 3 off) | 6 of 1144 (0.5%, 95% CI 0.2% to 1.1%) | 1144 of 1392 (82.2%, 95% CI 80.1% to 84.1%) | 150 of 156 (96.2%, 95% CI 91.9% to 98.2%) |
+| rules-only route (confidence forced to 1.0) | 6 of 1152 (0.5%, 95% CI 0.2% to 1.1%) | 1152 of 1392 (82.8%, 95% CI 80.7% to 84.7%) | 150 of 156 (96.2%, 95% CI 91.9% to 98.2%) |
+| naive: auto-accept every line that matches with no exception | 1 of 1081 (0.1%, 95% CI 0.0% to 0.5%) | 1081 of 1392 (77.7%, 95% CI 75.4% to 79.8%) | 155 of 156 (99.4%, 95% CI 96.5% to 99.9%) |
 
 ## Scan comparison (clean documents versus their scanned twins)
 
@@ -64,7 +67,7 @@ Exception recall here = lines that truly need a human that the variant sent to o
 
 | Metric | Clean | Scan |
 | --- | --- | --- |
-| Field accuracy | 513 of 513 (100.0%, 95% CI 99.3% to 100.0%) | 449 of 513 (87.5%, 95% CI 84.4% to 90.1%) |
+| Field accuracy | 512 of 513 (99.8%, 95% CI 98.9% to 100.0%) | 448 of 513 (87.3%, 95% CI 84.2% to 89.9%) |
 | Route accuracy | 119 of 120 (99.2%, 95% CI 95.4% to 99.9%) | 68 of 120 (56.7%, 95% CI 47.7% to 65.2%) |
 
 - Scan unsafe auto-accept: 0 of 62 (0.0%, 95% CI 0.0% to 5.8%)
@@ -80,7 +83,7 @@ Evaluation out-of-sample (the learning never saw these documents). The learned c
 | Auto-accept rate | 1139 of 1392 (81.8%, 95% CI 79.7% to 83.8%) | 1166 of 1392 (83.8%, 95% CI 81.7% to 85.6%) |
 | Date-shift precision | 67 of 97 (69.1%, 95% CI 59.3% to 77.4%) | 69 of 74 (93.2%, 95% CI 85.1% to 97.1%) |
 | Unsafe auto-accept (route, by the ground truth) | 1 of 1139 (0.1%, 95% CI 0.0% to 0.5%) | 2 of 1166 (0.2%, 95% CI 0.0% to 0.6%) |
-| Wrong-value auto-accept | 0 of 1139 (0.0%, 95% CI 0.0% to 0.3%) | 0 of 1166 (0.0%, 95% CI 0.0% to 0.3%) |
+| Wrong-value auto-accept | 5 of 1139 (0.4%, 95% CI 0.2% to 1.0%) | 0 of 1166 (0.0%, 95% CI 0.0% to 0.3%) |
 
 
 Reading the unsafe row: the ground truth labels a day-and-month date as ambiguous because the static evaluation assumes the supplier's date order is unknown. Once the system has learned that a supplier writes month first, it reads that date correctly and accepts it, but the label has not changed. Those lines count as unsafe by the ground truth although the value is right; the wrong-value row checks that the value was read correctly.
@@ -185,7 +188,7 @@ Reading the unsafe row: the ground truth labels a day-and-month date as ambiguou
 
 - Estimated buyer minutes saved per document: **5.36** (an estimate from assumed minutes per action in `config.yaml`, not a measurement).
 - Cost: 0.0000 USD in total, 0.00000 USD per document.
-- Latency per document: p50 14 ms, p95 1230 ms (sum of stage times).
+- Latency per document: p50 13 ms, p95 1100 ms (sum of stage times).
 
 ## Learning replay (split `test`)
 

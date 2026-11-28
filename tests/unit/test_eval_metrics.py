@@ -1,12 +1,13 @@
 """Every metric formula, on small fixtures whose numbers were worked out by hand."""
 
+from datetime import date
 from decimal import Decimal
 
 import pytest
 from _eval_fixtures import ASK, AUTO, CFG, DAY, REVIEW, Row, X, make_po, make_run, make_truth
 
 from poagent.eval import metrics as m
-from poagent.models import CaseRun
+from poagent.models import CaseRun, NormalisedDate, NormalisedLine
 
 D = Decimal
 
@@ -306,3 +307,43 @@ def test_target_outcomes_use_the_wilson_bound(judge: object, iv: object, outcome
 def test_exactly_at_the_target_is_not_rounded_up() -> None:
     iv = m.wilson(1, 100)  # point estimate 1.0% equals the target, upper bound is 5.4%
     assert m.judge_upper("x", 0.01, iv).outcome == "point_estimate_met_not_proven"
+
+
+def test_unsafe_documents_count_a_document_once(scores: list[m.CaseScore]) -> None:
+    iv = m.unsafe_documents(scores, 1.96)
+    assert (iv.k, iv.n) == (1, 2)  # documents with an auto line: A, B; with an unsafe one: A
+
+
+def test_unsafe_by_exception_names_the_true_exception(scores: list[m.CaseScore]) -> None:
+    assert m.unsafe_by_exception(scores) == {"price_change": 1}
+
+
+def test_a_miss_with_no_money_at_stake_says_money_does_not_measure_it() -> None:
+    row = Row(raw=("10", "1,00", "01.04.2027"), true_route=REVIEW, true_exc=[X.DATE_SHIFT])
+    score = m.score_case("Z", make_run("Z", [row]), make_truth([row]))
+    assert "money does not measure it" in m.describe_miss(score.outcomes[0])
+
+
+def test_invented_lines_are_not_in_the_exception_recall() -> None:
+    real = Row(raw=("10", "1,00", "01.04.2027"), true_route=REVIEW, true_exc=[X.QTY_CHANGE])
+    invented = Row(raw=("77", "9,99", "09.09.2027"), po_line=2, route=REVIEW)
+    run = make_run("Z", [real, invented])
+    iv = m.exception_recall([m.score_case("Z", run, make_truth([real]))], 1.96)
+    assert iv.n == 1
+
+
+@pytest.mark.parametrize(("got", "same"), [(DAY, True), (DAY.replace(day=DAY.day + 1), False)])
+def test_a_calendar_week_date_must_name_the_right_day(got: date, same: bool) -> None:
+    when = NormalisedDate(value=got, precision="week", flags=[])
+    line = NormalisedLine(
+        index=0,
+        supplier_item_code=None,
+        description=None,
+        quantity=None,
+        unit=None,
+        unit_price=None,
+        currency=None,
+        delivery_date=when,
+        evidence_verified=True,
+    )
+    assert m._same_when(line, DAY) is same

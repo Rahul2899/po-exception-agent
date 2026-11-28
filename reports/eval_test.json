@@ -19,11 +19,11 @@
       "high": 0.9810567261473657
     },
     "delivery_date": {
-      "k": 1326,
+      "k": 1290,
       "n": 1366,
-      "rate": 0.9707174231332357,
-      "low": 0.9603719105425919,
-      "high": 0.9784227646957715
+      "rate": 0.9443631039531479,
+      "low": 0.9309144364444829,
+      "high": 0.9553194171631169
     },
     "po_line": {
       "k": 1353,
@@ -61,15 +61,25 @@
     "low": 0.00015499487819447665,
     "high": 0.00495647463779094
   },
+  "unsafe_documents": {
+    "k": 1,
+    "n": 363,
+    "rate": 0.0027548209366391185,
+    "low": 0.0004864466572460551,
+    "high": 0.015437592492076161
+  },
+  "unsafe_by_exception": {
+    "contradiction": 1
+  },
   "value_weighted_unsafe": 0.0,
   "wrong_value_auto_accept": {
-    "k": 0,
+    "k": 5,
     "n": 1139,
-    "rate": 0.0,
-    "low": 0.0,
-    "high": 0.0033614457156617324
+    "rate": 0.004389815627743635,
+    "low": 0.0018764528183602197,
+    "high": 0.010235111898919933
   },
-  "worst_miss": "253_s11 line 5: auto-accepted, true route ask_supplier (contradiction); 0.00 at stake in the PO currency",
+  "worst_miss": "253_s11 line 5: auto-accepted, true route ask_supplier (contradiction); 0.00 at stake in the PO currency (the risk is not a price or quantity, so money does not measure it)",
   "auto_accept_rate": {
     "k": 1139,
     "n": 1392,
@@ -497,14 +507,14 @@
       "low": 0.8,
       "high": 0.9,
       "predicted": 0.8571428571428571,
-      "observed": 1.0,
+      "observed": 0.8888888888888888,
       "n": 9
     },
     {
       "low": 0.9,
       "high": 1.0,
       "predicted": 0.9985468789486984,
-      "observed": 0.9878695981804397,
+      "observed": 0.9613343442001516,
       "n": 1319
     }
   ],
@@ -540,11 +550,11 @@
         "high": 0.8376213704014465
       },
       "exception_recall": {
-        "k": 164,
-        "n": 165,
-        "rate": 0.9939393939393939,
-        "low": 0.9664725120427381,
-        "high": 0.9989293794342436
+        "k": 155,
+        "n": 156,
+        "rate": 0.9935897435897436,
+        "low": 0.9645862554536858,
+        "high": 0.9988675638274022
       }
     },
     {
@@ -564,11 +574,11 @@
         "high": 0.8376213704014465
       },
       "exception_recall": {
-        "k": 164,
-        "n": 165,
-        "rate": 0.9939393939393939,
-        "low": 0.9664725120427381,
-        "high": 0.9989293794342436
+        "k": 155,
+        "n": 156,
+        "rate": 0.9935897435897436,
+        "low": 0.9645862554536858,
+        "high": 0.9988675638274022
       }
     },
     {
@@ -588,11 +598,11 @@
         "high": 0.8410470262832124
       },
       "exception_recall": {
-        "k": 159,
-        "n": 165,
-        "rate": 0.9636363636363636,
-        "low": 0.9229449779615346,
-        "high": 0.983229803608884
+        "k": 150,
+        "n": 156,
+        "rate": 0.9615384615384616,
+        "low": 0.9186360731442541,
+        "high": 0.9822558098198803
       }
     },
     {
@@ -612,11 +622,11 @@
         "high": 0.8465217984619611
       },
       "exception_recall": {
-        "k": 159,
-        "n": 165,
-        "rate": 0.9636363636363636,
-        "low": 0.9229449779615346,
-        "high": 0.983229803608884
+        "k": 150,
+        "n": 156,
+        "rate": 0.9615384615384616,
+        "low": 0.9186360731442541,
+        "high": 0.9822558098198803
       }
     },
     {
@@ -636,18 +646,18 @@
         "high": 0.7976845468942221
       },
       "exception_recall": {
-        "k": 164,
-        "n": 165,
-        "rate": 0.9939393939393939,
-        "low": 0.9664725120427381,
-        "high": 0.9989293794342436
+        "k": 155,
+        "n": 156,
+        "rate": 0.9935897435897436,
+        "low": 0.9645862554536858,
+        "high": 0.9988675638274022
       }
     }
   ],
   "minutes_saved_per_doc": 5.36025,
   "cost_usd": 0.0,
-  "p50_ms": 13.882708502933383,
-  "p95_ms": 1230.3803618618958,
+  "p50_ms": 12.661250599194318,
+  "p95_ms": 1100.2585662354243,
   "failures": [
     {
       "case_id": "253_s11",
@@ -738,10 +748,16 @@
       "detail": "1 of 1139, upper bound 0.5%"
     },
     {
+      "name": "unsafe auto-accept rate per document",
+      "target": "<= 1.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "1 of 363, upper bound 1.5%: the point estimate is inside the target, the interval is not"
+    },
+    {
       "name": "wrong-value auto-accept rate",
       "target": "<= 1.0%",
-      "outcome": "met",
-      "detail": "0 of 1139, upper bound 0.3%"
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "5 of 1139, upper bound 1.0%: the point estimate is inside the target, the interval is not"
     },
     {
       "name": "exception recall: price_change",
@@ -794,8 +810,8 @@
     {
       "name": "extraction accuracy: delivery_date",
       "target": ">= 95.0%",
-      "outcome": "met",
-      "detail": "1326 of 1366, lower bound 96.0%"
+      "outcome": "missed",
+      "detail": "1290 of 1366, lower bound 93.1%"
     },
     {
       "name": "extraction accuracy: po_line",
@@ -826,18 +842,18 @@
     "n_pairs": 34,
     "ocr_engine": "rapidocr",
     "clean_field_accuracy": {
-      "k": 513,
+      "k": 512,
       "n": 513,
-      "rate": 1.0,
-      "low": 0.9925671617764512,
-      "high": 0.9999999999999999
+      "rate": 0.9980506822612085,
+      "low": 0.9890416807331722,
+      "high": 0.9996558234924934
     },
     "scan_field_accuracy": {
-      "k": 449,
+      "k": 448,
       "n": 513,
-      "rate": 0.8752436647173489,
-      "low": 0.8438296004880422,
-      "high": 0.9010794780381445
+      "rate": 0.8732943469785575,
+      "low": 0.841707351219736,
+      "high": 0.8993320697556652
     },
     "clean_route_accuracy": {
       "k": 119,
@@ -890,11 +906,11 @@
         "high": 0.9810567261473657
       },
       "delivery_date": {
-        "k": 1326,
+        "k": 1323,
         "n": 1366,
-        "rate": 0.9707174231332357,
-        "low": 0.9603719105425919,
-        "high": 0.9784227646957715
+        "rate": 0.9685212298682284,
+        "low": 0.9578677685800795,
+        "high": 0.9765468381890535
       },
       "po_line": {
         "k": 1353,
@@ -932,6 +948,17 @@
       "low": 0.00047050401435643537,
       "high": 0.00623262570850519
     },
+    "unsafe_documents": {
+      "k": 2,
+      "n": 366,
+      "rate": 0.00546448087431694,
+      "low": 0.0014998076911427877,
+      "high": 0.019702782823282847
+    },
+    "unsafe_by_exception": {
+      "ambiguous_date": 1,
+      "contradiction": 1
+    },
     "value_weighted_unsafe": 0.0,
     "wrong_value_auto_accept": {
       "k": 0,
@@ -940,7 +967,7 @@
       "low": 0.0,
       "high": 0.0032838633880005637
     },
-    "worst_miss": "174_s11 line 2: auto-accepted, true route buyer_review (ambiguous_date); 0.00 at stake in the PO currency",
+    "worst_miss": "174_s11 line 2: auto-accepted, true route buyer_review (ambiguous_date); 0.00 at stake in the PO currency (the risk is not a price or quantity, so money does not measure it)",
     "auto_accept_rate": {
       "k": 1166,
       "n": 1392,
@@ -1375,7 +1402,7 @@
         "low": 0.9,
         "high": 1.0,
         "predicted": 0.9985490789805702,
-        "observed": 0.987887963663891,
+        "observed": 0.9856169568508706,
         "n": 1321
       }
     ],
@@ -1411,11 +1438,11 @@
           "high": 0.8560832214785876
         },
         "exception_recall": {
-          "k": 163,
-          "n": 165,
-          "rate": 0.9878787878787879,
-          "low": 0.9568867916396558,
-          "high": 0.9966696778560135
+          "k": 154,
+          "n": 156,
+          "rate": 0.9871794871794872,
+          "low": 0.9544642752871789,
+          "high": 0.9964771567305185
         }
       },
       {
@@ -1435,11 +1462,11 @@
           "high": 0.8560832214785876
         },
         "exception_recall": {
-          "k": 163,
-          "n": 165,
-          "rate": 0.9878787878787879,
-          "low": 0.9568867916396558,
-          "high": 0.9966696778560135
+          "k": 154,
+          "n": 156,
+          "rate": 0.9871794871794872,
+          "low": 0.9544642752871789,
+          "high": 0.9964771567305185
         }
       },
       {
@@ -1459,11 +1486,11 @@
           "high": 0.8594917417265487
         },
         "exception_recall": {
-          "k": 158,
-          "n": 165,
-          "rate": 0.9575757575757575,
-          "low": 0.9150289462090594,
-          "high": 0.9793004133800464
+          "k": 149,
+          "n": 156,
+          "rate": 0.9551282051282052,
+          "low": 0.9102825541627867,
+          "high": 0.9780969415379571
         }
       },
       {
@@ -1483,11 +1510,11 @@
           "high": 0.8656183308654373
         },
         "exception_recall": {
-          "k": 158,
-          "n": 165,
-          "rate": 0.9575757575757575,
-          "low": 0.9150289462090594,
-          "high": 0.9793004133800464
+          "k": 149,
+          "n": 156,
+          "rate": 0.9551282051282052,
+          "low": 0.9102825541627867,
+          "high": 0.9780969415379571
         }
       },
       {
@@ -1507,18 +1534,18 @@
           "high": 0.8149413640987455
         },
         "exception_recall": {
-          "k": 164,
-          "n": 165,
-          "rate": 0.9939393939393939,
-          "low": 0.9664725120427381,
-          "high": 0.9989293794342436
+          "k": 155,
+          "n": 156,
+          "rate": 0.9935897435897436,
+          "low": 0.9645862554536858,
+          "high": 0.9988675638274022
         }
       }
     ],
     "minutes_saved_per_doc": 5.4885,
     "cost_usd": 0.0,
-    "p50_ms": 13.182646041968837,
-    "p95_ms": 1067.3518250987397,
+    "p50_ms": 12.855977925937623,
+    "p95_ms": 1004.3371034786105,
     "failures": [
       {
         "case_id": "174_s11",
@@ -1609,6 +1636,12 @@
         "detail": "2 of 1166, upper bound 0.6%"
       },
       {
+        "name": "unsafe auto-accept rate per document",
+        "target": "<= 1.0%",
+        "outcome": "point_estimate_met_not_proven",
+        "detail": "2 of 366, upper bound 2.0%: the point estimate is inside the target, the interval is not"
+      },
+      {
         "name": "wrong-value auto-accept rate",
         "target": "<= 1.0%",
         "outcome": "met",
@@ -1666,7 +1699,7 @@
         "name": "extraction accuracy: delivery_date",
         "target": ">= 95.0%",
         "outcome": "met",
-        "detail": "1326 of 1366, lower bound 96.0%"
+        "detail": "1323 of 1366, lower bound 95.8%"
       },
       {
         "name": "extraction accuracy: po_line",

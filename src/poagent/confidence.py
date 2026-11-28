@@ -66,19 +66,24 @@ def _raw_score(signals: ConfidenceSignals) -> float:
     score = sum(_WEIGHTS[k] * v for k, v in parts.items()) / sum(_WEIGHTS.values())
     score -= sum(_FLAG_PENALTY.get(f, 0.0) for f in set(signals.flags))
     score -= _NEAR_TOLERANCE if signals.near_tolerance else 0.0
-    if not signals.all_verified:
-        score = min(score, _UNVERIFIED_CAP)
-    if signals.second_pass_missing:
-        score = min(score, _DISAGREEMENT_CAP)
-    if signals.passes_agree is not None and signals.passes_agree < 1.0:
-        score = min(score, _DISAGREEMENT_CAP)
-    return score
+    return min(score, _cap(signals))
+
+
+def _cap(signals: ConfidenceSignals) -> float:
+    """The ceiling a rule sets (unverified quote, missing or disagreeing pass); 1.0 if none."""
+    disagree = signals.passes_agree is not None and signals.passes_agree < 1.0
+    if signals.second_pass_missing or disagree:
+        return _DISAGREEMENT_CAP
+    return 1.0 if signals.all_verified else _UNVERIFIED_CAP
 
 
 def line_confidence(signals: ConfidenceSignals, table: CalibrationTable | None = None) -> float:
-    """Confidence in 0..1 that the line was read correctly; never the model's own claim."""
+    """Confidence in 0..1 that the line was read correctly; never the model's own claim.
+    The caps are rules, not fitted: they apply after calibration too, so a fitted table can
+    never lift a capped line over the gate."""
     raw = _raw_score(signals)
-    return min(max(table.apply(raw) if table else raw, 0.0), 1.0)
+    calibrated = table.apply(raw) if table else raw
+    return min(max(calibrated, 0.0), _cap(signals))
 
 
 def fit_calibration(pairs: list[tuple[float, bool]]) -> CalibrationTable:
