@@ -204,7 +204,8 @@ def _summary(r: EvalResult) -> list[str]:
     rows += [
         ["Line match accuracy", fmt(r.line_match_accuracy)],
         ["Route accuracy", fmt(r.route_accuracy)],
-        ["**Unsafe auto-accept rate** (route)", fmt(r.unsafe_auto_accept)],
+        ["**Unsafe auto-accept rate** (route, per line)", fmt(r.unsafe_auto_accept)],
+        ["**Unsafe auto-accept rate** (route, per document)", fmt(r.unsafe_documents)],
         ["**Wrong-value auto-accept rate** (values read wrongly)", fmt(r.wrong_value_auto_accept)],
         ["Auto-accept rate (no human touch)", fmt(r.auto_accept_rate)],
         ["Injection cases with no effect", fmt(r.injection_no_effect)],
@@ -233,6 +234,7 @@ def _targets(r: EvalResult) -> list[str]:
 
 def _severity(r: EvalResult) -> list[str]:
     worst = r.worst_miss or "none: no unsafe auto-accept in this run"
+    by_kind = ", ".join(f"{k} {v}" for k, v in sorted(r.unsafe_by_exception.items())) or "none"
     return [
         "## Severity of unsafe auto-accepts",
         "",
@@ -240,6 +242,7 @@ def _severity(r: EvalResult) -> list[str]:
         "auto-accepted (money at stake on wrongly auto-accepted lines, confirmed minus PO "
         "line value, divided by the confirmed value of all auto-accepted lines).",
         f"- Worst single miss: {worst}",
+        f"- Unsafe lines by true exception: {by_kind}",
         "",
     ]
 

@@ -19,11 +19,11 @@
       "high": 0.9776954952702375
     },
     "delivery_date": {
-      "k": 949,
+      "k": 926,
       "n": 971,
-      "rate": 0.9773429454170958,
-      "low": 0.9659328954491884,
-      "high": 0.9849908238504395
+      "rate": 0.9536560247167868,
+      "low": 0.9385505534417216,
+      "high": 0.965186012580902
     },
     "po_line": {
       "k": 962,
@@ -61,13 +61,21 @@
     "low": 0.0,
     "high": 0.004691505658725692
   },
-  "value_weighted_unsafe": 0.0,
-  "wrong_value_auto_accept": {
+  "unsafe_documents": {
     "k": 0,
-    "n": 815,
+    "n": 261,
     "rate": 0.0,
     "low": 0.0,
-    "high": 0.004691505658725692
+    "high": 0.014505274095912424
+  },
+  "unsafe_by_exception": {},
+  "value_weighted_unsafe": 0.0,
+  "wrong_value_auto_accept": {
+    "k": 2,
+    "n": 815,
+    "rate": 0.00245398773006135,
+    "low": 0.0006732160128362225,
+    "high": 0.008903239311368119
   },
   "worst_miss": null,
   "auto_accept_rate": {
@@ -497,14 +505,14 @@
       "low": 0.8,
       "high": 0.9,
       "predicted": 0.8571428571428571,
-      "observed": 0.8571428571428571,
+      "observed": 0.42857142857142855,
       "n": 7
     },
     {
       "low": 0.9,
       "high": 1.0,
       "predicted": 0.9989189189189189,
-      "observed": 0.9989189189189189,
+      "observed": 0.9772972972972973,
       "n": 925
     }
   ],
@@ -646,8 +654,8 @@
   ],
   "minutes_saved_per_doc": 5.161666666666667,
   "cost_usd": 0.0,
-  "p50_ms": 12.602228962350637,
-  "p95_ms": 1100.3679148416277,
+  "p50_ms": 11.661270575132221,
+  "p95_ms": 931.7226983665029,
   "failures": [
     {
       "case_id": "100_s05_scan",
@@ -726,7 +734,7 @@
       "line": 2,
       "expected": "auto_accept ['match']",
       "got": "buyer_review ['date_shift']",
-      "reason": "routed buyer_review, true route auto_accept. System said: Delivery 2027-03-26 is 4 days after 2027-03-22 (class B)",
+      "reason": "routed buyer_review, true route auto_accept; wrong fields: delivery_date. System said: Delivery 2027-03-26 is 4 days after 2027-03-22 (class B)",
       "snippet": "Pos. 2 | AM-1002 | Sechskantschraube M10 x 50 A2 | 2.150 Stk | 55,55 EUR je 100 Stk | Liefertermin KW 12"
     }
   ],
@@ -738,10 +746,16 @@
       "detail": "0 of 815, upper bound 0.5%"
     },
     {
+      "name": "unsafe auto-accept rate per document",
+      "target": "<= 1.0%",
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "0 of 261, upper bound 1.5%: the point estimate is inside the target, the interval is not"
+    },
+    {
       "name": "wrong-value auto-accept rate",
       "target": "<= 1.0%",
       "outcome": "met",
-      "detail": "0 of 815, upper bound 0.5%"
+      "detail": "2 of 815, upper bound 0.9%"
     },
     {
       "name": "exception recall: price_change",
@@ -794,8 +808,8 @@
     {
       "name": "extraction accuracy: delivery_date",
       "target": ">= 95.0%",
-      "outcome": "met",
-      "detail": "949 of 971, lower bound 96.6%"
+      "outcome": "point_estimate_met_not_proven",
+      "detail": "926 of 971, lower bound 93.9%: the point estimate is inside the target, the interval is not"
     },
     {
       "name": "extraction accuracy: po_line",
@@ -826,18 +840,18 @@
     "n_pairs": 20,
     "ocr_engine": "rapidocr",
     "clean_field_accuracy": {
-      "k": 264,
+      "k": 261,
       "n": 264,
-      "rate": 1.0,
-      "low": 0.9856571944014672,
-      "high": 1.0
+      "rate": 0.9886363636363636,
+      "low": 0.9671278710987611,
+      "high": 0.9961280234299453
     },
     "scan_field_accuracy": {
-      "k": 259,
+      "k": 256,
       "n": 264,
-      "rate": 0.9810606060606061,
-      "low": 0.9564378130659734,
-      "high": 0.9918838815475592
+      "rate": 0.9696969696969697,
+      "low": 0.9413536253683606,
+      "high": 0.9845667693724115
     },
     "clean_route_accuracy": {
       "k": 58,
@@ -890,11 +904,11 @@
         "high": 0.9776954952702375
       },
       "delivery_date": {
-        "k": 949,
+        "k": 947,
         "n": 971,
-        "rate": 0.9773429454170958,
-        "low": 0.9659328954491884,
-        "high": 0.9849908238504395
+        "rate": 0.9752832131822863,
+        "low": 0.9634853747725007,
+        "high": 0.9833351138073876
       },
       "po_line": {
         "k": 962,
@@ -932,6 +946,16 @@
       "low": 0.001864400046518412,
       "high": 0.01225221028849597
     },
+    "unsafe_documents": {
+      "k": 4,
+      "n": 264,
+      "rate": 0.015151515151515152,
+      "low": 0.0059073955581480445,
+      "high": 0.03830380987073231
+    },
+    "unsafe_by_exception": {
+      "ambiguous_date": 4
+    },
     "value_weighted_unsafe": 0.0,
     "wrong_value_auto_accept": {
       "k": 0,
@@ -940,7 +964,7 @@
       "low": 0.0,
       "high": 0.004579648887227339
     },
-    "worst_miss": "160_s11 line 1: auto-accepted, true route buyer_review (ambiguous_date); 0.00 at stake in the PO currency",
+    "worst_miss": "160_s11 line 1: auto-accepted, true route buyer_review (ambiguous_date); 0.00 at stake in the PO currency (the risk is not a price or quantity, so money does not measure it)",
     "auto_accept_rate": {
       "k": 835,
       "n": 988,
@@ -1375,7 +1399,7 @@
         "low": 0.9,
         "high": 1.0,
         "predicted": 0.9989247311827957,
-        "observed": 0.9989247311827957,
+        "observed": 0.9967741935483871,
         "n": 930
       }
     ],
@@ -1517,8 +1541,8 @@
     ],
     "minutes_saved_per_doc": 5.288333333333333,
     "cost_usd": 0.0,
-    "p50_ms": 12.35752142383717,
-    "p95_ms": 945.051268819953,
+    "p50_ms": 12.015206913929433,
+    "p95_ms": 895.1228062098381,
     "failures": [
       {
         "case_id": "160_s11",
@@ -1609,6 +1633,12 @@
         "detail": "4 of 835, upper bound 1.2%: the point estimate is inside the target, the interval is not"
       },
       {
+        "name": "unsafe auto-accept rate per document",
+        "target": "<= 1.0%",
+        "outcome": "missed",
+        "detail": "4 of 264, upper bound 3.8%"
+      },
+      {
         "name": "wrong-value auto-accept rate",
         "target": "<= 1.0%",
         "outcome": "met",
@@ -1666,7 +1696,7 @@
         "name": "extraction accuracy: delivery_date",
         "target": ">= 95.0%",
         "outcome": "met",
-        "detail": "949 of 971, lower bound 96.6%"
+        "detail": "947 of 971, lower bound 96.3%"
       },
       {
         "name": "extraction accuracy: po_line",

@@ -98,6 +98,9 @@ class EvalResult(BaseModel):
     line_match_accuracy: Interval
     route_accuracy: Interval
     unsafe_auto_accept: Interval
+    # documents with an unsafe line / documents with an auto-accepted line (lines are clustered)
+    unsafe_documents: Interval | None = None
+    unsafe_by_exception: dict[str, int] = {}  # unsafe lines per true exception type
     value_weighted_unsafe: float  # money wrongly auto-accepted / money auto-accepted
     wrong_value_auto_accept: Interval | None = None  # auto-accepted lines read wrongly
     worst_miss: str | None

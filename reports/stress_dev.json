@@ -33,18 +33,18 @@
             "high": 0.0046800746940700855
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 817,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.0046800746940700855
+            "rate": 0.0024479804161566705,
+            "low": 0.0006715673623178039,
+            "high": 0.008881554701671155
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 817,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.0046800746940700855
+            "rate": 0.0024479804161566705,
+            "low": 0.0006715673623178039,
+            "high": 0.008881554701671155
           },
           "corrupted_caught": {
             "k": 0,
@@ -91,7 +91,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "no confidence gate",
@@ -110,18 +110,18 @@
             "high": 0.0046800746940700855
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 817,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.0046800746940700855
+            "rate": 0.0024479804161566705,
+            "low": 0.0006715673623178039,
+            "high": 0.008881554701671155
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 817,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.0046800746940700855
+            "rate": 0.0024479804161566705,
+            "low": 0.0006715673623178039,
+            "high": 0.008881554701671155
           },
           "corrupted_caught": {
             "k": 0,
@@ -168,7 +168,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "no evidence verification",
@@ -187,18 +187,18 @@
             "high": 0.0046800746940700855
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 817,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.0046800746940700855
+            "rate": 0.0024479804161566705,
+            "low": 0.0006715673623178039,
+            "high": 0.008881554701671155
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 817,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.0046800746940700855
+            "rate": 0.0024479804161566705,
+            "low": 0.0006715673623178039,
+            "high": 0.008881554701671155
           },
           "corrupted_caught": {
             "k": 0,
@@ -245,7 +245,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "single pass",
@@ -264,18 +264,18 @@
             "high": 0.004691505658725692
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 815,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.004691505658725692
+            "rate": 0.00245398773006135,
+            "low": 0.0006732160128362225,
+            "high": 0.008903239311368119
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 815,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.004691505658725692
+            "rate": 0.00245398773006135,
+            "low": 0.0006732160128362225,
+            "high": 0.008903239311368119
           },
           "corrupted_caught": {
             "k": 0,
@@ -322,7 +322,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "naive",
@@ -341,18 +341,18 @@
             "high": 0.004913527241323562
           },
           "wrong_value": {
-            "k": 0,
+            "k": 1,
             "n": 778,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.004913527241323562
+            "rate": 0.0012853470437017994,
+            "low": 0.0002269255216556165,
+            "high": 0.007244664631643977
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 1,
             "n": 778,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.004913527241323562
+            "rate": 0.0012853470437017994,
+            "low": 0.0002269255216556165,
+            "high": 0.007244664631643977
           },
           "corrupted_caught": {
             "k": 0,
@@ -399,7 +399,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         }
       ],
       "catch_breakdown": {},
@@ -441,18 +441,18 @@
             "high": 0.005839703661185306
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 654,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005839703661185306
+            "rate": 0.0030581039755351682,
+            "low": 0.0008390258348313561,
+            "high": 0.01108116893545985
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 654,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005839703661185306
+            "rate": 0.0030581039755351682,
+            "low": 0.0008390258348313561,
+            "high": 0.01108116893545985
           },
           "corrupted_caught": {
             "k": 85,
@@ -499,7 +499,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "no confidence gate",
@@ -518,18 +518,18 @@
             "high": 0.005096030784185961
           },
           "wrong_value": {
-            "k": 7,
+            "k": 9,
             "n": 750,
-            "rate": 0.009333333333333334,
-            "low": 0.004528219710066195,
-            "high": 0.01913935183281496
+            "rate": 0.012,
+            "low": 0.0063257951592903885,
+            "high": 0.022647930886075113
           },
           "unsafe_any": {
-            "k": 7,
+            "k": 9,
             "n": 750,
-            "rate": 0.009333333333333334,
-            "low": 0.004528219710066195,
-            "high": 0.01913935183281496
+            "rate": 0.012,
+            "low": 0.0063257951592903885,
+            "high": 0.022647930886075113
           },
           "corrupted_caught": {
             "k": 67,
@@ -595,18 +595,18 @@
             "high": 0.005839703661185306
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 654,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005839703661185306
+            "rate": 0.0030581039755351682,
+            "low": 0.0008390258348313561,
+            "high": 0.01108116893545985
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 654,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005839703661185306
+            "rate": 0.0030581039755351682,
+            "low": 0.0008390258348313561,
+            "high": 0.01108116893545985
           },
           "corrupted_caught": {
             "k": 85,
@@ -653,7 +653,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "single pass",
@@ -672,18 +672,18 @@
             "high": 0.005109586912988054
           },
           "wrong_value": {
-            "k": 7,
+            "k": 9,
             "n": 748,
-            "rate": 0.009358288770053475,
-            "low": 0.0045403464226356,
-            "high": 0.019190184050804544
+            "rate": 0.012032085561497326,
+            "low": 0.006342742545003013,
+            "high": 0.022708057517137732
           },
           "unsafe_any": {
-            "k": 7,
+            "k": 9,
             "n": 748,
-            "rate": 0.009358288770053475,
-            "low": 0.0045403464226356,
-            "high": 0.019190184050804544
+            "rate": 0.012032085561497326,
+            "low": 0.006342742545003013,
+            "high": 0.022708057517137732
           },
           "corrupted_caught": {
             "k": 67,
@@ -749,18 +749,18 @@
             "high": 0.005329326165415536
           },
           "wrong_value": {
-            "k": 0,
+            "k": 1,
             "n": 717,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005329326165415536
+            "rate": 0.001394700139470014,
+            "low": 0.00024623492659395837,
+            "high": 0.007857625893869232
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 1,
             "n": 717,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005329326165415536
+            "rate": 0.001394700139470014,
+            "low": 0.00024623492659395837,
+            "high": 0.007857625893869232
           },
           "corrupted_caught": {
             "k": 64,
@@ -807,7 +807,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         }
       ],
       "catch_breakdown": {
@@ -857,18 +857,18 @@
             "high": 0.007890862243489461
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 483,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.007890862243489461
+            "rate": 0.004140786749482402,
+            "low": 0.0011362647274301765,
+            "high": 0.014970822259384422
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 483,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.007890862243489461
+            "rate": 0.004140786749482402,
+            "low": 0.0011362647274301765,
+            "high": 0.014970822259384422
           },
           "corrupted_caught": {
             "k": 185,
@@ -915,7 +915,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "no confidence gate",
@@ -934,18 +934,18 @@
             "high": 0.005778218450830994
           },
           "wrong_value": {
-            "k": 8,
+            "k": 10,
             "n": 661,
-            "rate": 0.012102874432677761,
-            "low": 0.006145125421005572,
-            "high": 0.02369897579047097
+            "rate": 0.015128593040847202,
+            "low": 0.008237850098875236,
+            "high": 0.02762272180276269
           },
           "unsafe_any": {
-            "k": 8,
+            "k": 10,
             "n": 661,
-            "rate": 0.012102874432677761,
-            "low": 0.006145125421005572,
-            "high": 0.02369897579047097
+            "rate": 0.015128593040847202,
+            "low": 0.008237850098875236,
+            "high": 0.02762272180276269
           },
           "corrupted_caught": {
             "k": 154,
@@ -1011,18 +1011,18 @@
             "high": 0.007890862243489461
           },
           "wrong_value": {
-            "k": 0,
+            "k": 2,
             "n": 483,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.007890862243489461
+            "rate": 0.004140786749482402,
+            "low": 0.0011362647274301765,
+            "high": 0.014970822259384422
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 2,
             "n": 483,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.007890862243489461
+            "rate": 0.004140786749482402,
+            "low": 0.0011362647274301765,
+            "high": 0.014970822259384422
           },
           "corrupted_caught": {
             "k": 185,
@@ -1069,7 +1069,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "single pass",
@@ -1088,18 +1088,18 @@
             "high": 0.0057956531394529245
           },
           "wrong_value": {
-            "k": 8,
+            "k": 10,
             "n": 659,
-            "rate": 0.012139605462822459,
-            "low": 0.00616381311043635,
-            "high": 0.023770337069636834
+            "rate": 0.015174506828528073,
+            "low": 0.00826291273963053,
+            "high": 0.027705861700597724
           },
           "unsafe_any": {
-            "k": 8,
+            "k": 10,
             "n": 659,
-            "rate": 0.012139605462822459,
-            "low": 0.00616381311043635,
-            "high": 0.023770337069636834
+            "rate": 0.015174506828528073,
+            "low": 0.00826291273963053,
+            "high": 0.027705861700597724
           },
           "corrupted_caught": {
             "k": 154,
@@ -1165,18 +1165,18 @@
             "high": 0.005975966707817291
           },
           "wrong_value": {
-            "k": 0,
+            "k": 1,
             "n": 639,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005975966707817291
+            "rate": 0.001564945226917058,
+            "low": 0.00027629758693941634,
+            "high": 0.008810855453560761
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 1,
             "n": 639,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.005975966707817291
+            "rate": 0.001564945226917058,
+            "low": 0.00027629758693941634,
+            "high": 0.008810855453560761
           },
           "corrupted_caught": {
             "k": 144,
@@ -1223,7 +1223,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "065_s02 line 1: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         }
       ],
       "catch_breakdown": {
@@ -1274,18 +1274,18 @@
             "high": 0.014183936293390674
           },
           "wrong_value": {
-            "k": 0,
+            "k": 1,
             "n": 267,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.014183936293390674
+            "rate": 0.003745318352059925,
+            "low": 0.0006614298649481199,
+            "high": 0.020906896418754234
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 1,
             "n": 267,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.014183936293390674
+            "rate": 0.003745318352059925,
+            "low": 0.0006614298649481199,
+            "high": 0.020906896418754234
           },
           "corrupted_caught": {
             "k": 348,
@@ -1332,7 +1332,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "078_s02 line 6: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "no confidence gate",
@@ -1351,18 +1351,18 @@
             "high": 0.01091608800139515
           },
           "wrong_value": {
-            "k": 10,
+            "k": 11,
             "n": 515,
-            "rate": 0.019417475728155338,
-            "low": 0.01058061341873298,
-            "high": 0.03537098336918842
+            "rate": 0.021359223300970873,
+            "low": 0.01196758569486003,
+            "high": 0.037838752116140476
           },
           "unsafe_any": {
-            "k": 10,
+            "k": 11,
             "n": 515,
-            "rate": 0.019417475728155338,
-            "low": 0.01058061341873298,
-            "high": 0.03537098336918842
+            "rate": 0.021359223300970873,
+            "low": 0.01196758569486003,
+            "high": 0.037838752116140476
           },
           "corrupted_caught": {
             "k": 301,
@@ -1428,18 +1428,18 @@
             "high": 0.014183936293390674
           },
           "wrong_value": {
-            "k": 0,
+            "k": 1,
             "n": 267,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.014183936293390674
+            "rate": 0.003745318352059925,
+            "low": 0.0006614298649481199,
+            "high": 0.020906896418754234
           },
           "unsafe_any": {
-            "k": 0,
+            "k": 1,
             "n": 267,
-            "rate": 0.0,
-            "low": 0.0,
-            "high": 0.014183936293390674
+            "rate": 0.003745318352059925,
+            "low": 0.0006614298649481199,
+            "high": 0.020906896418754234
           },
           "corrupted_caught": {
             "k": 348,
@@ -1486,7 +1486,7 @@
             }
           },
           "value_weighted_unsafe": 0.0,
-          "worst_miss": null
+          "worst_miss": "078_s02 line 6: auto-accepted, true route auto_accept, wrong fields ['delivery_date'], faults none, 0.00 wrongly accepted"
         },
         {
           "config": "single pass",
@@ -1505,18 +1505,18 @@
             "high": 0.01095831926682753
           },
           "wrong_value": {
-            "k": 10,
+            "k": 11,
             "n": 513,
-            "rate": 0.01949317738791423,
-            "low": 0.010621994240995195,
-            "high": 0.03550741949040723
+            "rate": 0.021442495126705652,
+            "low": 0.012014403381109793,
+            "high": 0.037984667901078004
           },
           "unsafe_any": {
-            "k": 10,
+            "k": 11,
             "n": 513,
-            "rate": 0.01949317738791423,
-            "low": 0.010621994240995195,
-            "high": 0.03550741949040723
+            "rate": 0.021442495126705652,
+            "low": 0.012014403381109793,
+            "high": 0.037984667901078004
           },
           "corrupted_caught": {
             "k": 301,
