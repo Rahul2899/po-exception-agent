@@ -84,18 +84,17 @@ export async function resolveSession(
   const secret = signingSecret(env);
   const raw = readCookie(request.headers.get("Cookie"), COOKIE_NAME);
   const verified = raw ? await verifySessionToken(raw, secret) : null;
+  const readOnly = request.method === "GET" || request.method === "HEAD";
+  if (verified && readOnly) return { sid: verified, setCookieHeader: null };
+
   const now = new Date().toISOString();
 
   if (verified) {
-    ctx.waitUntil(
-      env.DB.prepare(
-        "INSERT INTO sessions (sid, created_at, last_seen_at, feed_running) VALUES (?, ?, ?, 0) " +
-          "ON CONFLICT(sid) DO UPDATE SET last_seen_at = excluded.last_seen_at",
-      )
-        .bind(verified, now, now)
-        .run()
-        .catch(() => {}),
-    );
+    // The session row must exist before a mutation writes its foreign keys.
+    await env.DB.prepare(
+      "INSERT INTO sessions (sid, created_at, last_seen_at, feed_running) VALUES (?, ?, ?, 0) " +
+        "ON CONFLICT(sid) DO UPDATE SET last_seen_at = excluded.last_seen_at",
+    ).bind(verified, now, now).run();
     return { sid: verified, setCookieHeader: null };
   }
 

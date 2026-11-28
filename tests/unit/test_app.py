@@ -308,6 +308,8 @@ def test_quality_summary(client: TestClient) -> None:
     rate = body["summary"]["unsafe_auto_accept"]
     assert rate["k"] <= rate["n"] and rate["low"] <= rate["rate"] <= rate["high"]
     assert body["summary"]["stress_unsafe_without_gate"]["n"] > 0
+    assert body["summary"]["stress_unsafe_naive"]["n"] > 0
+    assert body["summary"]["unsafe_documents"]["n"] <= body["summary"]["documents"]
     assert client.get(body["report_url"]).status_code == 200
 
 

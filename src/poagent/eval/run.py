@@ -63,7 +63,15 @@ def _git_commit(where: Path) -> str:
         )
     except (OSError, subprocess.CalledProcessError):
         return "unknown"
-    return done.stdout.strip()
+    commit = done.stdout.strip()
+    dirty = subprocess.run(
+        ["git", "status", "--porcelain", "--untracked-files=no"],  # noqa: S607
+        cwd=where,
+        capture_output=True,
+        text=True,
+        check=False,
+    ).stdout.strip()
+    return f"{commit}-dirty" if dirty else commit
 
 
 def guard_test_run(kind: str, cfg: Config, root: Path, *, final: bool) -> None:
@@ -93,6 +101,13 @@ def _targets(
     """Every target of SPEC section 9, each judged on the Wilson bound that matters."""
     z, ev = cfg.eval.wilson_z, cfg.eval
     checks = [m.judge_upper("unsafe auto-accept rate", ev.unsafe_target, unsafe)]
+    checks.append(
+        m.judge_upper(
+            "unsafe auto-accept rate per document",
+            ev.unsafe_target,
+            m.unsafe_documents(scores, z),
+        )
+    )
     checks.append(
         m.judge_upper(
             "wrong-value auto-accept rate", ev.unsafe_target, m.wrong_value_auto_accept(scores, z)
@@ -171,6 +186,10 @@ def evaluate(
     for case in case_dirs(split, root) if cases is None else cases:
         truth, result = load_truth(case), run(case)
         profile = profiles.get(result.po.supplier_id) if result.po else None
+        if truth.supplier_mode == "review" and profile is not None:
+            # the truth route assumes a supplier in review mode (e.g. a new supplier)
+            profile = profile.model_copy(update={"mode": dict.fromkeys(ExceptionType, "review")})
+            result = rederive_run(result, cfg, profile)
         rules = m.score_case(case.name, rederive_run(result, cfg, profile, confidence=1.0), truth)
         scores.append(_with_rules_route(m.score_case(case.name, result, truth), rules))
         variants[RULES_ONLY].append(rules)
@@ -209,6 +228,8 @@ def _build(
         line_match_accuracy=fields["po_line"],
         route_accuracy=m.route_accuracy(scores, z),
         unsafe_auto_accept=unsafe,
+        unsafe_documents=m.unsafe_documents(scores, z),
+        unsafe_by_exception=m.unsafe_by_exception(scores),
         wrong_value_auto_accept=m.wrong_value_auto_accept(scores, z),
         value_weighted_unsafe=weighted,
         worst_miss=m.describe_miss(worst) if worst else None,

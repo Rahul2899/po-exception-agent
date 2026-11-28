@@ -1,10 +1,11 @@
 import { BarChart3, Files, Inbox, LayoutDashboard, Moon, Package, Plus, Search, Sun, WifiOff } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router-dom";
-import { api } from "@/api/client";
+import { announceChange, api } from "@/api/client";
 import { onLive, startLive, useLiveState } from "@/api/live";
+import type { ApiStatus } from "@/api/types";
 import { useResource } from "@/api/useResource";
-import { AgentPanel, AgentSwitch, useOverview } from "@/features/overview/AgentPanel";
+import { AgentPanel, AgentSwitch, OverviewContext, useOverviewResource } from "@/features/overview/AgentPanel";
 import { cx, int } from "@/lib/format";
 import { docPath } from "@/lib/labels";
 import { useTheme } from "@/lib/useTheme";
@@ -25,8 +26,9 @@ const NAV: NavEntry[] = [
 const NEW_WITHIN_MS = 5 * 60 * 1000;
 
 /** Exceptions waiting for a person: the "Needs you" badge. */
-function useNeedsYouCount(): number | null {
-  const { data } = useResource(() => api.documents({ limit: 1 }), "needs-you", 30000);
+function useLocalNeedsYouCount(local: boolean): number | null {
+  const { data } = useResource(() => local ? api.documents({ limit: 1 }) : Promise.resolve(null),
+    local ? "needs-you-local" : "needs-you-hosted", local ? 30000 : undefined);
   return data ? data.counts.needs_review ?? 0 : null;
 }
 
@@ -41,9 +43,8 @@ function NavItem({ entry, active, badge }: { entry: NavEntry; active: boolean; b
   );
 }
 
-function ReaderDot() {
-  const { data, error } = useResource(api.status, "status", 60000);
-  if (error || !data) return null;
+function ReaderDot({ data }: { data: ApiStatus | null }) {
+  if (!data) return null;
   const label = data.model_ready ? "AI models" : "Offline reader";
   return (
     <Tooltip text={`${data.reader} · v${data.version}`} side="bottom">
@@ -80,10 +81,11 @@ function useSearchShortcut(open: () => void) {
 }
 
 /** Start the live stream and toast every new exception once: "New: Hartwig Verbindungstechnik needs you". */
-function useLiveToasts() {
+function useLiveToasts(enabled: boolean) {
   const navigate = useNavigate();
   const told = useRef(new Set<string>());
   useEffect(() => {
+    if (!enabled) return;
     startLive();
     return onLive((e) => {
       if (e.kind !== "document" || e.doc.status !== "needs_review" || told.current.has(e.doc.id)) return;
@@ -92,16 +94,25 @@ function useLiveToasts() {
       const path = docPath(e.doc.id, e.doc.status);
       toast(`New: ${e.doc.supplier ?? "a supplier"} needs you`, { info: true, action: { label: "Open", run: () => navigate(path) } });
     });
-  }, [navigate]);
+  }, [enabled, navigate]);
 }
 
 export function Shell({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
-  const needsYou = useNeedsYouCount();
-  const overview = useOverview();
+  const { data: status } = useResource(api.status, "status");
+  const local = status !== null && status.live_events !== false;
+  const overview = useOverviewResource(local);
+  const localNeedsYou = useLocalNeedsYouCount(local);
+  const needsYou = local ? localNeedsYou : overview.data?.last_24h.needs_review ?? null;
   const [searching, setSearching] = useState(false);
   useSearchShortcut(() => setSearching(true));
-  useLiveToasts();
+  useLiveToasts(local);
+  useEffect(() => {
+    if (local) return;
+    const refreshWhenVisible = () => { if (!document.hidden) announceChange(); };
+    document.addEventListener("visibilitychange", refreshWhenVisible);
+    return () => document.removeEventListener("visibilitychange", refreshWhenVisible);
+  }, [local]);
   const mac = /Mac|iP/.test(navigator.platform);
   return (
     <div className="flex h-dvh overflow-hidden">
@@ -131,13 +142,15 @@ export function Shell({ children }: { children: ReactNode }) {
             <span className="hidden gap-0.5 sm:flex"><Kbd>{mac ? "⌘" : "Ctrl"}</Kbd><Kbd>K</Kbd></span>
           </button>
           <div className="ml-auto flex shrink-0 items-center gap-1.5">
-            <LivePill />
-            <ReaderDot />
+            {local && <LivePill />}
+            <ReaderDot data={status} />
             <span className="md:hidden"><AgentSwitch overview={overview} compact /></span>
             <span className="md:hidden"><ThemeButton /></span>
           </div>
         </header>
-        <main id="main" className="min-h-0 flex-1 overflow-hidden pb-14 md:pb-0">{children}</main>
+        <main id="main" className="min-h-0 flex-1 overflow-hidden pb-14 md:pb-0">
+          <OverviewContext value={overview}>{children}</OverviewContext>
+        </main>
       </div>
       <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 grid h-14 grid-cols-5 border-t border-line bg-bg md:hidden">
         {NAV.map((n) => (

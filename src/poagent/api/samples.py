@@ -136,6 +136,8 @@ def quality(reports: Path) -> dict[str, Any] | None:
         key: _rate(result.get(key))
         for key in (
             "unsafe_auto_accept",
+            "unsafe_documents",
+            "wrong_value_auto_accept",
             "auto_accept_rate",
             "route_accuracy",
             "injection_no_effect",
@@ -204,8 +206,10 @@ def _stress(path: Path) -> dict[str, Any]:
     top = max(rates, key=lambda r: r["rate"])
     configs = {c["config"]: c for c in top["configs"]}
     with_gate, without = configs.get("full system"), configs.get("no confidence gate")
+    naive = configs.get("naive")
     return {
         "stress_error_rate": top["rate"],
         "stress_unsafe_with_gate": _rate(with_gate["unsafe_any"]) if with_gate else None,
         "stress_unsafe_without_gate": _rate(without["unsafe_any"]) if without else None,
+        "stress_unsafe_naive": _rate(naive["unsafe_any"]) if naive else None,
     }

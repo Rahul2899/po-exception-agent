@@ -2,6 +2,7 @@ import {
   SEED,
   buildCounts,
   buildOverview,
+  countDocuments,
   createOrderDetail,
   filterSummaries,
   getDocument,
@@ -76,13 +77,19 @@ async function handleApi(
     return limited;
   }
 
-  // 3. Per-visitor signed session cookie (isolates every visitor's inbox & ERP in D1)
-  const session = await resolveSession(request, env, ctx);
-  const cookieHeader = session.setCookieHeader ? { "Set-Cookie": session.setCookieHeader } : undefined;
-  const reply = (data: unknown, status = 200) => jsonResponse(data, requestId, status, cookieHeader);
+  // A previous client may try to reconnect. The hosted demo has no event stream.
+  if (method === "GET" && path === "/api/events") {
+    return withSecurityHeaders(new Response(null, { status: 204 }), requestId, { "Cache-Control": "no-store" });
+  }
 
+  let cookieHeader: Record<string, string> | undefined;
+  let sidPrefix = "none";
   let response: Response;
   try {
+    const session = await resolveSession(request, env, ctx);
+    sidPrefix = session.sid.slice(0, 8);
+    cookieHeader = session.setCookieHeader ? { "Set-Cookie": session.setCookieHeader } : undefined;
+    const reply = (data: unknown, status = 200) => jsonResponse(data, requestId, status, cookieHeader);
     response = await routeApi(method, path, url, request, env, session.sid, requestId, reply, cookieHeader);
   } catch (err) {
     const message = err instanceof Error ? err.message : "Unexpected server error.";
@@ -96,7 +103,7 @@ async function handleApi(
     path,
     status: response.status,
     ms: Date.now() - started,
-    sid_prefix: session.sid.slice(0, 8),
+    sid_prefix: sidPrefix,
   });
   return response;
 }
@@ -112,15 +119,15 @@ async function routeApi(
   reply: (data: unknown, status?: number) => Response,
   cookieHeader?: Record<string, string>,
 ): Promise<Response> {
-  // ---- Health / Status / Overview / Feed / SSE ----
+  // ---- Health / Status / Overview / Feed ----
   if (method === "GET" && path === "/api/status") {
-    const docs = await listDocuments(env, sid);
     return reply({
       reader: env.OPENROUTER_API_KEY ? "OpenRouter AI + deterministic rules" : "Deterministic rules",
       model_ready: Boolean(env.OPENROUTER_API_KEY),
-      documents: docs.length,
+      documents: await countDocuments(env, sid),
       version: SEED.version,
       gate: 0.9,
+      live_events: false,
     });
   }
 
@@ -156,21 +163,6 @@ async function routeApi(
     await saveDocument(env, sid, copy);
     await logAudit(env, sid, "agent", "feed_arrival", copy.po_number, docId, entry.meta.title);
     return reply({ running: true, document: toSummary(copy) });
-  }
-
-  if (method === "GET" && path === "/api/events") {
-    // Edge-friendly SSE greeting that cleanly confirms connectivity without holding idle Worker CPU.
-    return withSecurityHeaders(
-      new Response(": connected\nretry: 15000\n\n", {
-        status: 200,
-        headers: {
-          "Content-Type": "text/event-stream; charset=utf-8",
-          "Cache-Control": "no-cache, no-store",
-        },
-      }),
-      requestId,
-      cookieHeader,
-    );
   }
 
   // ---- Documents ----
