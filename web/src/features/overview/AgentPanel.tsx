@@ -1,5 +1,5 @@
 import { Mail, Pause, Play, Send, Server, type LucideIcon } from "lucide-react";
-import { useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { announceChange, api } from "@/api/client";
 import type { Connector, Overview } from "@/api/types";
@@ -9,9 +9,17 @@ import { Tooltip } from "@/components/ui";
 import { ago, cx, when } from "@/lib/format";
 import { docPath } from "@/lib/labels";
 
-const OVERVIEW_POLL_MS = 30000;
-/** The overview is refreshed by live events; the slow poll only keeps "last: 2 min ago" honest when nothing happens. */
-export const useOverview = () => useResource(api.overview, "overview", OVERVIEW_POLL_MS);
+export const OverviewContext = createContext<Resource<Overview> | null>(null);
+
+/** Share the shell's overview with the dashboard. */
+export function useOverview(): Resource<Overview> {
+  const overview = useContext(OverviewContext);
+  if (!overview) throw new Error("Overview requires the Plumbline shell.");
+  return overview;
+}
+
+/** Poll only the local backend, where the mailbox can change independently. */
+export const useOverviewResource = (local: boolean) => useResource(api.overview, "overview", local ? 30000 : undefined);
 
 /** Re-render every `ms` so relative times ("2 min ago") move on their own. */
 export function useNow(ms = 30000): number {
@@ -88,6 +96,7 @@ export function AgentPanel({ overview }: { overview: Resource<Overview> }) {
   useEffect(() => {
     if (!running) return;
     const tick = async () => {
+      if (document.hidden) return;
       try {
         const res = await api.feedTick();
         if (!res.running) {
