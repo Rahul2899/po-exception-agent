@@ -115,7 +115,7 @@ export interface SearchHit { kind: HitKind; id: string; title: string; subtitle:
 
 export interface Sample { id: string; title: string; description: string; filename: string; kind: "pdf" | "scan" | "email"; download_url: string }
 
-export interface ApiStatus { reader: string; model_ready: boolean; documents: number; version: string; gate: number }
+export interface ApiStatus { reader: string; model_ready: boolean; documents: number; version: string; gate: number; live_events?: boolean }
 
 export interface DocumentList { items: DocumentSummary[]; total: number; counts: Record<Status, number> }
 

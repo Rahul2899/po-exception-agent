@@ -182,14 +182,9 @@ def _in_po_unit(nl: NormalisedLine | None, po_line: POLine | None) -> Normalised
 
 
 def _same_when(nl: NormalisedLine | None, truth: date | None) -> bool:
-    """Equal dates; a calendar-week date (precision 'week') only claims the week, so it matches
-    any day of the same ISO week."""
-    got = _when(nl)
-    if got is None or truth is None or nl is None or nl.delivery_date is None:
-        return got == truth
-    if nl.delivery_date.precision == "week":
-        return got.isocalendar()[:2] == truth.isocalendar()[:2]
-    return got == truth
+    """Equal dates, to the day. A calendar-week date is decided on as one day (the weekday the
+    supplier profile names), so a wrong weekday is a wrong value, not a match."""
+    return _when(nl) == truth
 
 
 def _field_checks(t: LineTruth, nl: NormalisedLine | None) -> dict[str, bool]:
@@ -390,6 +385,24 @@ def unsafe_auto_accept(scores: list[CaseScore], z: float) -> Interval:
     return wilson(sum(o.unsafe for o in auto), len(auto), z)
 
 
+def unsafe_documents(scores: list[CaseScore], z: float) -> Interval:
+    """Documents with an unsafe auto-accepted line, among documents with any auto-accepted line.
+    Lines of one document share supplier, layout and email, so they fail together; counting
+    documents avoids treating them as independent trials."""
+    auto = [s for s in scores if any(o.pred_route is Route.AUTO_ACCEPT for o in s.outcomes)]
+    return wilson(sum(any(o.unsafe for o in s.outcomes) for s in auto), len(auto), z)
+
+
+def unsafe_by_exception(scores: list[CaseScore]) -> dict[str, int]:
+    """Unsafe auto-accepted lines per true exception type, so unpriced risks (dates,
+    contradictions) stay visible next to the money-weighted rate."""
+    found: Counter[str] = Counter()
+    for o in all_outcomes(scores):
+        if o.unsafe:
+            found.update([x.value for x in o.true_exceptions] or ["invented_line"])
+    return dict(found)
+
+
 def wrong_value_auto_accept(scores: list[CaseScore], z: float) -> Interval:
     """Auto-accepted lines whose values were read wrongly, even if the route happens to be right."""
     auto = [o for o in all_outcomes(scores) if o.pred_route is Route.AUTO_ACCEPT]
@@ -409,10 +422,13 @@ def value_weighted_unsafe(scores: list[CaseScore]) -> tuple[float, LineOutcome |
 def describe_miss(o: LineOutcome) -> str:
     """One sentence for the worst single miss."""
     exceptions = ", ".join(x.value for x in o.true_exceptions) or "none"
-    return (
-        f"{o.case_id} line {o.po_line_no}: auto-accepted, true route {o.true_route.value} "
-        f"({exceptions}); {o.value_at_stake:.2f} at stake in the PO currency"
-    )
+    stake = f"{o.value_at_stake:.2f} at stake in the PO currency"
+    if not o.value_at_stake:
+        stake += " (the risk is not a price or quantity, so money does not measure it)"
+    if o.true_date and o.pred_date and o.true_date != o.pred_date:
+        stake += f"; delivery booked {o.pred_date}, truth {o.true_date}"
+    head = f"{o.case_id} line {o.po_line_no}: auto-accepted, true route {o.true_route.value}"
+    return f"{head} ({exceptions}); {stake}"
 
 
 def confusion(scores: list[CaseScore]) -> dict[str, dict[str, int]]:
@@ -460,7 +476,7 @@ def f1(stat: ExceptionStats) -> float:
 
 def exception_recall(scores: list[CaseScore], z: float) -> Interval:
     """Share of lines that truly need a human (true route not auto) that the system sent to one."""
-    needed = [o for o in all_outcomes(scores) if o.true_route is not Route.AUTO_ACCEPT]
+    needed = [o for o in truth_outcomes(scores) if o.true_route is not Route.AUTO_ACCEPT]
     return wilson(sum(o.pred_route is not Route.AUTO_ACCEPT for o in needed), len(needed), z)
 
 

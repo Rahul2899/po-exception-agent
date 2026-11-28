@@ -18,6 +18,12 @@ from poagent.results import Interval
 log = structlog.get_logger()
 _COLOURS = ["#1b6ca8", "#d1495b", "#2e8b57", "#8d6e63", "#7b5ea7"]
 _LIMITS = [
+    "This runs on dev, the split the confidence threshold and the calibration were fitted on, so "
+    "it is optimistic; it is a check of the mechanism, not a held-out result.",
+    "Here the confidence gate catches faults mostly because the two passes disagree, and the "
+    "faults hit each pass independently. On real model replies for dev (reports/model/"
+    "compare_dev.json) the two passes agreed on every line both read, so that disagreement "
+    "never fired on real data.",
     "The faults are simulated: five fields are damaged by four fixed recipes, independently and "
     "at random. Real model errors are correlated, depend on the layout and are not uniform over "
     "fields, so the absolute numbers here do not predict real error rates.",

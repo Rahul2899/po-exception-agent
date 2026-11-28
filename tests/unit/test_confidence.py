@@ -178,3 +178,9 @@ def test_invalid_calibration_tables_are_rejected(bad: dict[str, list[float]]) ->
 def test_any_disagreement_between_the_passes_blocks_auto_accept(agree: float) -> None:
     assert line_confidence(signals(passes_agree=agree)) < GATE
     assert line_confidence(signals(passes_agree=1.0)) >= GATE
+
+
+@pytest.mark.parametrize("weak", [{"all_verified": False}, {"passes_agree": 0.8}])
+def test_a_fitted_table_cannot_lift_a_capped_line_over_the_gate(weak: dict[str, object]) -> None:
+    lifts_everything = CalibrationTable(bounds=[0.0, 0.5], values=[0.99, 1.0])
+    assert line_confidence(signals(**weak), lifts_everything) <= 0.6 < GATE

@@ -151,7 +151,7 @@ function WeaknessesPanel({ weaknesses, missed, worstMiss }: { weaknesses?: Weakn
       </div>
       {worstMiss && (
         <p className="mt-3 text-xs text-ink-2">
-          <span className="font-medium text-ink">The 1 unsafe booking:</span> {worstMiss}
+          <span className="font-medium text-ink">Worst unsafe booking:</span> {worstMiss}
         </p>
       )}
     </section>
@@ -210,12 +210,20 @@ export default function QualityPage() {
             <span className="num text-xs text-muted">{scopeParts}</span>
           </div>
           <p className="mb-3 max-w-3xl text-sm text-ink-2">
-            Uses the offline reader to isolate the deterministic code (normalisation, line matching, tolerances, learning loop). Why 400 documents? Statistically, proving an unsafe rate is under 1% at 95% confidence requires at least ~380 auto-accepted items — it is a sample-size floor, not a production benchmark.
+            Uses the offline reader to isolate the deterministic code (normalisation, line matching, tolerances, learning loop). Why 400 documents? Proving an unsafe rate under 1% at 95% confidence needs at least ~380 independent trials. Items in one document fail together, so the per-document rate is the stricter test, and with about 360 documents it does not prove 1%. It is a sample-size floor on synthetic templates, not a production benchmark.
           </p>
-          <div className="grid overflow-hidden rounded-lg border border-line sm:grid-cols-2 xl:grid-cols-4">
+          <div className="grid overflow-hidden rounded-lg border border-line sm:grid-cols-2 xl:grid-cols-3">
             {isRate(s.unsafe_auto_accept) && (
               <CountCard label="Booked in error" rate={s.unsafe_auto_accept}
-                meaning="Auto-accepted items that truly needed a buyer or supplier question. 1 date conflict slipped through." />
+                meaning="Auto-accepted items that truly needed a buyer or supplier question, counted per item." />
+            )}
+            {isRate(s.unsafe_documents) && (
+              <CountCard label="Documents booked in error" rate={s.unsafe_documents}
+                meaning="The same errors counted per document: items in one document are not independent, so this is the honest test of the 1% target." />
+            )}
+            {isRate(s.wrong_value_auto_accept) && (
+              <CountCard label="Booked with a misread value" rate={s.wrong_value_auto_accept}
+                meaning="Auto-accepted items with a value read wrongly, mostly calendar-week dates recorded on the wrong weekday before learning." />
             )}
             {isRate(s.auto_accept_rate) && (
               <CountCard label="Cleared automatically" rate={s.auto_accept_rate}
@@ -251,13 +259,17 @@ export default function QualityPage() {
           <section className="mt-6">
             <h2 className="mb-1 text-sm font-semibold">3. Confidence-gate mechanism check (10% synthetic reading errors, dev split)</h2>
             <p className="mb-3 max-w-3xl text-xs text-muted">
-              Deliberately corrupts 10% of extracted fields to test whether the confidence gate blocks bad readings before ERP booking. Synthetic ablation — does not predict real supplier error rates.
+              Deliberately corrupts 10% of extracted fields to test whether the confidence gate blocks bad readings before ERP booking. Synthetic ablation on the dev split the threshold was tuned on: faults hit the two passes independently, while the real models agreed on every dev line, so it overstates the gate. It does not predict real supplier error rates.
             </p>
-            <div className="grid overflow-hidden rounded-lg border border-line sm:grid-cols-2">
+            <div className="grid overflow-hidden rounded-lg border border-line sm:grid-cols-3">
               <CountCard label="With confidence check" rate={s.stress_unsafe_with_gate}
-                meaning="Observed errors among auto-accepted items when the gate is active (note upper bound 1.4%; trades away automation for safety)." />
+                meaning="Wrong or unsafe auto-accepts with the gate active; it halves automation to get there." />
               <CountCard label="Without confidence check" rate={s.stress_unsafe_without_gate}
-                meaning="Observed errors when the confidence gate is disabled — 10 corrupted items slipped through into automatic booking." />
+                meaning="Wrong or unsafe auto-accepts with the confidence gate disabled." />
+              {isRate(s.stress_unsafe_naive) && (
+                <CountCard label="Naive baseline" rate={s.stress_unsafe_naive}
+                  meaning="Book only exact matches, no gate: as safe here as the full system, with more automation." />
+              )}
             </div>
           </section>
         )}

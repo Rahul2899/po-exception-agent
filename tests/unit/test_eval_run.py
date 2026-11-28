@@ -1,6 +1,7 @@
 """evaluate on the golden set with a fake pipeline built from truth, the guard, the scan twins."""
 
 import shutil
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -75,7 +76,7 @@ def test_targets_never_round_a_small_sample_up_to_met(perfect: ev.EvalResult) ->
     assert unsafe.outcome == "point_estimate_met_not_proven"  # 0 of ~90 is not proof of <= 1%
     assert by_name["injection cases with no effect"].outcome == "point_estimate_met_not_proven"
     assert "extraction accuracy: quantity" in by_name
-    assert len(perfect.targets) == 1 + 1 + 6 + 5 + 2  # incl. wrong-value auto-accept
+    assert len(perfect.targets) == 1 + 1 + 1 + 6 + 5 + 2  # incl. per-document and wrong-value
 
 
 def test_baselines_are_present_with_counts(perfect: ev.EvalResult) -> None:
@@ -100,8 +101,11 @@ def test_risk_coverage_covers_the_configured_threshold(perfect: ev.EvalResult) -
 
 def test_a_deliberately_wrong_pipeline_is_flagged() -> None:
     result = ev.evaluate("golden", auto_accept_everything, CFG, ROOT)
-    wrong = sum(line.route is not AUTO for t in FOUND for line in t.lines)
-    total = sum(len(t.lines) for t in FOUND)
+    # cases whose truth assumes a supplier in review mode are re-decided in that mode by
+    # decide.py, so their lines leave the auto-accepted set
+    auto_mode = [t for t in FOUND if t.supplier_mode == "auto"]
+    wrong = sum(line.route is not AUTO for t in auto_mode for line in t.lines)
+    total = sum(len(t.lines) for t in auto_mode)
     assert (result.unsafe_auto_accept.k, result.unsafe_auto_accept.n) == (wrong, total)
     assert result.unsafe_auto_accept.rate > 0.3
     unsafe = next(t for t in result.targets if t.name == "unsafe auto-accept rate")
@@ -214,3 +218,21 @@ def test_no_twins_means_no_scan_comparison(tmp_root: Path) -> None:
     assert (
         ev.evaluate("dev", lambda c: make_run(c.name, [row]), CFG, tmp_root).scan_comparison is None
     )
+
+
+def test_the_log_marks_a_run_from_uncommitted_code(tmp_path: Path) -> None:
+    git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+    (tmp_path / "f.txt").write_text("a")
+    for args in (["init", "-q"], ["add", "f.txt"], ["commit", "-qm", "x"]):
+        subprocess.run([*git, *args], cwd=tmp_path, check=True)
+    assert not ev._git_commit(tmp_path).endswith("-dirty")
+    (tmp_path / "f.txt").write_text("b")
+    assert ev._git_commit(tmp_path).endswith("-dirty")
+
+
+def test_a_case_whose_truth_assumes_review_mode_is_decided_in_review_mode() -> None:
+    review = [c for c, t in zip(GOLDEN, TRUTHS, strict=True) if t.supplier_mode == "review"]
+    assert review  # g17: a supplier the system has never seen
+    result = ev.evaluate("golden", auto_accept_everything, CFG, ROOT, cases=review)
+    assert result.auto_accept_rate.k == 0
+    assert result.route_accuracy.k == result.route_accuracy.n

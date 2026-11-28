@@ -4,7 +4,7 @@ import { describe, it } from "node:test";
 import { parseConfirmationDate, parseScaled, evaluateConfirmation, restampDocument } from "./engine.ts";
 import { base64ToBytes, bytesToBase64, extractPdfJpegs, extractPdfText } from "./pdf.ts";
 import { checkCsrfAndOrigin, checkRateLimit, withSecurityHeaders } from "./security.ts";
-import { signSessionId, verifySessionToken } from "./session.ts";
+import { resolveSession, signSessionId, verifySessionToken } from "./session.ts";
 import { ago } from "../src/lib/format.ts";
 
 const SAMPLE_ORDER = {
@@ -37,6 +37,25 @@ describe("Worker security & session signing", () => {
     assert.equal(await verifySessionToken(`${token}x`, "test-secret"), null);
     assert.equal(await verifySessionToken(token, "wrong-secret"), null);
     assert.equal(await verifySessionToken("not-a-uuid.abc", "test-secret"), null);
+  });
+
+  it("skips session writes on reads and awaits the session write on mutations", async () => {
+    const sid = crypto.randomUUID();
+    const secret = "test-secret";
+    const headers = { Cookie: `plumbline_sid=${await signSessionId(sid, secret)}` };
+    let writes = 0;
+    const db = { prepare: () => ({ bind: () => ({ run: async () => { writes++; } }) }) };
+    const env = { DB: db, SESSION_SECRET: secret };
+    const pending = [];
+    const ctx = { waitUntil: (work) => pending.push(work) };
+    const url = "https://plumbline.example/api/overview";
+    const read = await resolveSession(new Request(url, { headers }), env, ctx);
+    assert.deepEqual(read, { sid, setCookieHeader: null });
+    assert.equal(writes, 0);
+    const write = await resolveSession(new Request(url, { headers, method: "POST" }), env, ctx);
+    assert.deepEqual(write, read);
+    assert.equal(writes, 1);
+    assert.equal(pending.length, 0);
   });
 
   it("enforces X-Plumbline-Client and same-origin CSRF checks on mutations", () => {
