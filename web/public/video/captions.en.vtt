@@ -57,14 +57,14 @@ Upload a digital or scanned PDF, or create a custom purchase order, pick a scena
 00:01:44.005 --> 00:01:48.675
 Plumbline catches the price change and ignores the hidden command in seconds.
 
-00:01:49.225 --> 00:01:52.952
+00:01:49.225 --> 00:01:53.281
 Finally, the Quality page reports both strengths and misses.
 
-00:01:52.952 --> 00:02:05.067
-On twenty unseen free-form emails, simple rules read twenty-two of ninety-nine fields, while two independent models via OpenRouter read ninety-eight of ninety-nine with both misses failing safe.
+00:01:53.281 --> 00:02:06.673
+On twenty unseen free-form emails, simple rules read twenty-two of ninety-nine fields, while a free model read ninety-eight of ninety-nine, booked only six of the twenty on its own, and sent every miss to a person.
 
-00:02:05.067 --> 00:02:14.634
-On four hundred synthetic orders, scanned PDFs dropped to fifty-seven percent accuracy while the confidence gate cut stress-test errors from ten to zero.
+00:02:06.673 --> 00:02:17.065
+On four hundred synthetic confirmations, scanned PDFs dropped to fifty-seven percent route accuracy, and the one-percent error target is not yet proven per document.
 
-00:02:14.634 --> 00:02:16.373
+00:02:17.065 --> 00:02:19.249
 Try the live demo yourself.
