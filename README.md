@@ -2,7 +2,7 @@
 
 Suppliers confirm orders by email and PDF. The original purchase order lives in the purchasing system (ERP). Plumbline compares the two, books confirmations it can verify, drafts supplier queries when details are missing, and shows buyers the exact source of every discrepancy they need to review.
 
-[Try the live demo](https://plumbline.po-agent.workers.dev) · [Live LLM report](reports/unseen_llm_report.md) · [Held-out pipeline report](reports/eval_report.md)
+[Try the live demo](https://plumbline.po-agent.workers.dev) · [Watch the 2:20 walkthrough](https://plumbline.po-agent.workers.dev/video) · [Live LLM report](reports/unseen_llm_report.md) · [Held-out pipeline report](reports/eval_report.md)
 
 ## Run it locally
 
