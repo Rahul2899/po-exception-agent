@@ -80,7 +80,7 @@ const INITIAL_LINE: CreateOrderLine = {
   criticality: "B",
 };
 
-/** Interactive sandbox: create a custom PO (1+ lines), write an email or attach a PDF/scan, and watch Plumbline check it. */
+/** Create a custom PO and test a confirmation email or PDF against it. */
 export function Sandbox({
   onStarted,
   initialPo,

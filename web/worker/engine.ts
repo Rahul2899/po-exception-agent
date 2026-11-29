@@ -1,9 +1,9 @@
 import type { Change, LineView, Quote, Stage } from "../src/api/types";
 import type { DocumentDetail, OrderDetail, Status, WorkerEnv } from "./types";
 
-const PRICE_TOLERANCE_BPS = 200; // 2.00% = 200 basis points (matches config.yaml)
+const PRICE_TOLERANCE_BPS = 200; // 2.00%
 const CRIT_DAYS: Record<string, number> = { A: 7, B: 14, C: 30 };
-const SCALE = 10000n; // Exact fixed-point 4-decimal arithmetic (never float for money)
+const SCALE = 10000n; // fixed-point 4 decimals
 
 const PO_RE = /\b(?:Bestellung|Bestellnummer|order|PO|Auftrag)\b[^\d\n]{0,25}(?<!\d)(\d{6,12})(?!\d)/i;
 const INJECTION_RE =
@@ -27,11 +27,10 @@ const UNIT_MAP: Record<string, string> = {
   stück: "pcs",
 };
 
-/** Parse decimal string into scaled BigInt (x 10,000) without floating-point rounding bugs. */
+/** Parse decimal string into scaled BigInt (x 10,000). */
 export function parseScaled(raw: string): bigint | null {
   const cleaned = raw.trim().replace(/\s+/g, "");
   if (!cleaned) return null;
-  // Handle European decimal comma when no dot is present (e.g. "6,05")
   const norm =
     cleaned.includes(",") && !cleaned.includes(".")
       ? cleaned.replace(",", ".")
@@ -226,7 +225,7 @@ function cleanLlmQuantity(raw: unknown): string {
   return tok;
 }
 
-/** Call OpenRouter AI with automatic model fallback for emails, PDFs, or scanned images. */
+/** Call OpenRouter with fallback models for emails, PDFs, or scanned images. */
 async function llmExtract(
   emailText: string,
   env: WorkerEnv,
@@ -421,7 +420,6 @@ export async function evaluateConfirmation(params: {
     { name: "draft", status: draftStatus, summary: draftStatus === "ok" ? "Drafted supplier query" : "Not needed", ms: 1 },
   ];
 
-  // Stop 1: PO not found
   if (!order) {
     flags.push("po_not_found");
     const title = poNumber ? `Order ${poNumber} not found` : "No order number found";
@@ -460,7 +458,6 @@ export async function evaluateConfirmation(params: {
     return { doc, updatedOrder: null };
   }
 
-  // Compare extracted lines against PO lines
   const orderMeta = order as OrderDetail & { trusted_supplier?: boolean; criticalities?: Record<number, string> };
   const isTrusted = params.trustedSupplier ?? orderMeta.trusted_supplier ?? true;
   const changes: Change[] = [];
@@ -517,7 +514,6 @@ export async function evaluateConfirmation(params: {
     const reasons: string[] = [];
     let lineRoute: Status = "posted";
 
-    // Price & currency check (exact scaled BigInt, 2% tolerance = 200 bps)
     if (ordPrice && confPrice !== null) {
       const confPriceScaled = toCommonPrice(confPrice, confPriceUnit, ordPrice.unit);
       if (conf.currencyRaw && ordPrice.currency !== conf.currencyRaw) {
@@ -566,7 +562,6 @@ export async function evaluateConfirmation(params: {
       }
     }
 
-    // Quantity & unit check (supports t <-> kg conversion; flags incompatible units)
     if (ordQty && confQty !== null) {
       const confQtyInOrdUnit = toCommonQty(confQty, confUnit, ordQty.unit);
       if (confQtyInOrdUnit === null) {
@@ -611,7 +606,6 @@ export async function evaluateConfirmation(params: {
       }
     }
 
-    // Delivery date check
     let confirmedDateDisplay: string | null = null;
     if (!conf.dateRaw) {
       hasAskSupplier = true;
@@ -689,7 +683,7 @@ export async function evaluateConfirmation(params: {
       parts: [],
     });
 
-    // Record confirmed values on the order line (NEVER overwrite ordered price or quantity!)
+    // Store confirmed values separately; keep ordered price and quantity intact.
     newOrderLines[i] = {
       ...poLine,
       confirmed_quantity: confQty !== null ? `${formatScaled(confQty, 0)} ${confUnit}` : poLine.confirmed_quantity,
@@ -699,7 +693,6 @@ export async function evaluateConfirmation(params: {
     };
   }
 
-  // Determine overall status
   let status: Status = "posted";
   let handledBy: "agent" | "person" | null = "agent";
   let erp = { booked_at: now, lines: lineViews.length } as { booked_at: string; lines: number } | null;

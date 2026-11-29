@@ -55,7 +55,7 @@ How to read it:
 
 ### 2. Deterministic pipeline & rules benchmark (400 held-out synthetic confirmations, offline reader)
 
-This benchmark tests the code around the reader: normalisation, line matching, tolerances, routing and learning. The reader is the offline regex reader, and the documents come from the same generator whose formats that reader was written for. Clean PDFs score 513 of 513 fields, so it says little about reading real documents.
+This benchmark tests the code around the reader: normalisation, line matching, tolerances, routing and learning. The reader is the offline regex reader, and the documents come from the same generator whose formats that reader was written for. Clean PDFs score 512 of 513 fields, so it says little about reading real documents.
 
 | Measure | Result | Target ≤ 1% |
 | --- | --- | --- |

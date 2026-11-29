@@ -174,7 +174,7 @@ describe("Exact decimal money math, dates, and all 6 Sandbox scenarios", () => {
     assert.equal(inj.doc.status, "needs_review");
     assert.ok(inj.doc.flags.includes("hidden_instruction"));
     assert.match(inj.doc.title, /Price 8% above order/);
-    // Record is not accept: ordered price MUST stay 5.60 EUR per kg!
+    // Record is not accept: ordered price stays 5.60 EUR per kg.
     assert.equal(inj.updatedOrder?.lines[0].unit_price, "5.60 EUR per kg");
 
     const late = await evaluateConfirmation({
@@ -241,7 +241,7 @@ describe("Native PDF text extraction, scanned PDF JPEG extraction, and edge rule
     });
     assert.equal(untrusted.doc.status, "needs_review");
     assert.ok(untrusted.doc.flags.includes("untrusted_supplier"));
-    assert.equal(untrusted.doc.changes.length, 0); // 1 t === 1000 kg converted cleanly!
+    assert.equal(untrusted.doc.changes.length, 0); // 1 t == 1000 kg
 
     const critLate = await evaluateConfirmation({
       docId: "u2",

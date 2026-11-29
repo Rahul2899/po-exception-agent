@@ -1,4 +1,4 @@
-// The JSON shapes of the Plumbline API, exactly as in ../PRODUCT_CONTRACT.md.
+// JSON shapes returned by the Plumbline API.
 
 // posted: booked to the ERP by the agent; waiting_supplier: the agent emailed the supplier; approved: a person approved (booked).
 // auto_accepted, ask_supplier and accepted are the pre-autonomy names, still accepted so older data shows.

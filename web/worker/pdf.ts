@@ -1,8 +1,6 @@
 /**
- * Lightweight zero-dependency PDF text extractor for Cloudflare Workers.
- * Decodes ASCII85 + FlateDecode (via Web Streams DecompressionStream) and extracts Tj/TJ text operators.
- * Used for deterministic quote/injection verification and offline fallback; OpenRouter file-parser / vision
- * handles arbitrary complex PDFs and scanned images.
+ * Minimal PDF text and embedded-JPEG extractor for Cloudflare Workers.
+ * Decodes ASCII85 and FlateDecode streams via DecompressionStream.
  */
 
 function decodeAscii85(input: string): Uint8Array {
@@ -103,7 +101,7 @@ function extractOperators(streamText: string): string[] {
   return lines;
 }
 
-/** Extract readable text from digital PDFs (supports plain, FlateDecode, and ASCII85+FlateDecode). */
+/** Extract text from digital PDFs (plain, FlateDecode, and ASCII85+FlateDecode). */
 export async function extractPdfText(pdfBytes: Uint8Array): Promise<string> {
   const latin = bytesToLatin1(pdfBytes);
   const streamRe = /stream\r?\n([\s\S]*?)\r?\n?endstream/g;
@@ -128,10 +126,7 @@ export async function extractPdfText(pdfBytes: Uint8Array): Promise<string> {
   return lines.join("\n");
 }
 
-/**
- * Extract embedded JPEG images (/DCTDecode, with or without /ASCII85Decode) from scanned PDFs
- * so Cloudflare Workers can OCR scanned PDFs via Vision without a native PDF rasterizer.
- */
+/** Extract embedded JPEG streams (/DCTDecode) from scanned PDFs for vision OCR. */
 export function extractPdfJpegs(pdfBytes: Uint8Array): Uint8Array[] {
   const latin = bytesToLatin1(pdfBytes);
   const streamRe = /stream\r?\n([\s\S]*?)\r?\n?endstream/g;
@@ -145,7 +140,6 @@ export function extractPdfJpegs(pdfBytes: Uint8Array): Uint8Array[] {
     if (!/\/DCTDecode\b/.test(dict)) continue;
 
     const bytes = /\/ASCII85Decode\b/.test(dict) ? decodeAscii85(m[1]) : latin1ToBytes(m[1]);
-    // Verify JPEG SOI marker (0xFF 0xD8 0xFF)
     if (bytes.length > 100 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) {
       images.push(bytes);
       if (images.length >= 3) break;

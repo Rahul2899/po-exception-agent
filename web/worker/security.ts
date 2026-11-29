@@ -17,7 +17,7 @@ const CSP = [
   "frame-ancestors 'self'",
 ].join("; ");
 
-/** Attach strict production security headers and request correlation ID to every response. */
+/** Attach security headers and request ID to a response. */
 export function withSecurityHeaders(
   response: Response,
   requestId: string,
@@ -42,7 +42,7 @@ export function withSecurityHeaders(
   });
 }
 
-/** Build a JSON response with security headers, no-store caching, and correlation ID. */
+/** Build a no-store JSON response with security headers. */
 export function jsonResponse(
   data: unknown,
   requestId: string,
@@ -59,16 +59,12 @@ export function jsonResponse(
   return withSecurityHeaders(res, requestId, extraHeaders);
 }
 
-/** Extract caller IP from Cloudflare headers without trusting spoofable X-Forwarded-For. */
+/** Read caller IP from CF-Connecting-IP (ignores X-Forwarded-For). */
 export function clientIp(request: Request): string {
   return request.headers.get("CF-Connecting-IP") ?? "127.0.0.1";
 }
 
-/**
- * Enforce CSRF defense on state-changing routes:
- * 1) Require custom X-Plumbline-Client header (blocks simple cross-site HTML forms).
- * 2) If Origin or Sec-Fetch-Site is present, require same-origin match.
- */
+/** Require the custom client header and same-origin headers on mutating requests. */
 export function checkCsrfAndOrigin(request: Request): string | null {
   if (!request.headers.get(CLIENT_HEADER)) {
     return "Requests that change data must include the X-Plumbline-Client header.";
@@ -89,7 +85,7 @@ export function checkCsrfAndOrigin(request: Request): string | null {
 
 export type RateBucket = "api" | "write" | "upload";
 
-/** Apply native Cloudflare Workers Rate Limiting binding per IP and endpoint tier. */
+/** Check per-IP Cloudflare rate limit for the given bucket. */
 export async function checkRateLimit(
   env: WorkerEnv,
   request: Request,
@@ -116,7 +112,7 @@ export async function checkRateLimit(
   );
 }
 
-/** Emit one structured JSON log line per API request (never logs secrets or document text). */
+/** Log one JSON line per API request without secrets or document text. */
 export function logApiRequest(entry: {
   request_id: string;
   method: string;

@@ -1,7 +1,7 @@
-"""Stage 11: the learning loop with a gate (SPEC section 7, ADR 0008).
+"""Stage 11: the learning loop with a gate.
 
 Learning may change only the supplier mode per exception type, supplier profile values, and (as a
-proposal that a human must approve) a per-material price tolerance. EVERY change goes through the
+proposal that a human must approve) a per-material price tolerance. Every change goes through the
 gate: replay the frozen golden and dev sets with the proposed state and reject the change if it
 adds one unsafe auto-accept. Rejected proposals are logged with the reason. Tolerance proposals
 are never applied here. `gate` takes the replay as a function, so this module does no I/O.

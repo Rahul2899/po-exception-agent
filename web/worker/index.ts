@@ -61,7 +61,6 @@ async function handleApi(
   const path = url.pathname;
   const method = request.method;
 
-  // 1. CSRF & same-origin enforcement on all mutating methods
   if (method !== "GET" && method !== "HEAD") {
     const csrfError = checkCsrfAndOrigin(request);
     if (csrfError) {
@@ -70,7 +69,6 @@ async function handleApi(
     }
   }
 
-  // 2. Native Cloudflare Rate Limiting per IP and endpoint tier
   const limited = await checkRateLimit(env, request, rateBucket(method, path), requestId);
   if (limited) {
     logApiRequest({ request_id: requestId, method, path, status: 429, ms: Date.now() - started, sid_prefix: "rate", rate_limited: true });
@@ -119,7 +117,6 @@ async function routeApi(
   reply: (data: unknown, status?: number) => Response,
   cookieHeader?: Record<string, string>,
 ): Promise<Response> {
-  // ---- Health / Status / Overview / Feed ----
   if (method === "GET" && path === "/api/status") {
     return reply({
       reader: env.OPENROUTER_API_KEY ? "OpenRouter AI + deterministic rules" : "Deterministic rules",
@@ -165,7 +162,6 @@ async function routeApi(
     return reply({ running: true, document: toSummary(copy) });
   }
 
-  // ---- Documents ----
   if (method === "GET" && path === "/api/documents") {
     const docs = await listDocuments(env, sid);
     const status = url.searchParams.get("status");
@@ -216,7 +212,7 @@ async function routeApi(
               modelAttachment = { filename: f.name, contentType: "application/pdf", base64: pdfB64, kind: "pdf" };
             }
           } else {
-            // Scanned PDF (no selectable text layer): extract embedded JPEG scan pages for Vision OCR!
+            // Scanned PDF: pull embedded JPEG pages for vision OCR.
             const jpegs = extractPdfJpegs(bytes);
             if (jpegs.length > 0) {
               isScanned = true;
@@ -297,7 +293,6 @@ async function routeApi(
     return reply({ id: docId }, 202);
   }
 
-  // Document sub-routes
   const docMatch = /^\/api\/documents\/([^/]+)(?:\/(events|actions|link|file|pages\/(\d+)\.png))?$/.exec(path);
   if (docMatch) {
     const docId = decodeURIComponent(docMatch[1]);
@@ -463,7 +458,6 @@ async function routeApi(
     }
   }
 
-  // ---- Orders ----
   if (method === "GET" && path === "/api/orders") {
     const orders = await listOrders(env, sid);
     const q = (url.searchParams.get("q") ?? "").trim().toLowerCase();
@@ -500,13 +494,11 @@ async function routeApi(
     return found ? reply(found) : reply({ detail: "There is no such order." }, 404);
   }
 
-  // ---- Search ----
   if (method === "GET" && path === "/api/search") {
     const q = (url.searchParams.get("q") ?? "").slice(0, 200);
     return reply({ hits: await searchAll(env, sid, q) });
   }
 
-  // ---- Samples ----
   if (method === "GET" && path === "/api/samples") {
     return reply(SEED.samples.map((s) => s.meta));
   }
@@ -524,7 +516,6 @@ async function routeApi(
     return reply({ id: docId }, 202);
   }
 
-  // ---- Quality & Reports ----
   if (method === "GET" && path === "/api/quality") {
     return reply(SEED.quality);
   }
@@ -545,7 +536,6 @@ async function routeApi(
     );
   }
 
-  // ---- Per-visitor Reset ----
   if (method === "POST" && path === "/api/admin/reset") {
     const count = await resetSession(env, sid);
     return reply({ documents: count });
@@ -563,7 +553,6 @@ export default {
       return handleApi(request, env, ctx, requestId);
     }
 
-    // Serve static assets (SPA, video, PDFs, page PNGs) with strict security headers & X-Request-Id
     const assetResponse = await env.ASSETS.fetch(request);
     return withSecurityHeaders(assetResponse, requestId);
   },

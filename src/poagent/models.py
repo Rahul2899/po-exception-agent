@@ -186,7 +186,7 @@ class DocumentDecision(BaseModel):
     supplier_email_draft: str | None
 
 
-# ---- shared pipeline shapes (CONTRACT.md) -------------------------------------------------
+# Shared pipeline shapes
 
 
 class RawDocument(BaseModel):

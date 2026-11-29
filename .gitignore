@@ -2,8 +2,9 @@
 .env
 .env.*
 !.env.example
-# Local-only: agent rules, decision notes, video script, optional integrations
+# Local-only files
 AGENTS.md
+LINKEDIN_POST.md
 docs/decisions/
 docs/video/
 integrations/

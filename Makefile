@@ -28,12 +28,12 @@ api: fixtures            ## The agent and API on http://127.0.0.1:8000 with the 
 	uv run poagent serve --port 8000 --feed
 serve: api
 app: fixtures            ## API plus the built web app on http://127.0.0.1:4173 (Ctrl-C stops both)
-	cd web && pnpm build
-	uv run poagent serve --port 8000 --feed & api=$$!; trap 'kill $$api' EXIT INT TERM; cd web && pnpm preview
+	cd web && PLUMBLINE_API=http://127.0.0.1:8000 pnpm build
+	uv run poagent serve --port 8000 --feed & api=$$!; trap 'kill $$api' EXIT INT TERM; cd web && PLUMBLINE_API=http://127.0.0.1:8000 pnpm preview
 web-install:
 	cd web && pnpm install
 web-dev:        ## Frontend on http://127.0.0.1:5173
-	cd web && pnpm dev
+	cd web && PLUMBLINE_API=http://127.0.0.1:8000 pnpm dev
 web-build:
 	cd web && pnpm build
 demo:           ## Everything local: export, then serve the built site

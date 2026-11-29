@@ -1,4 +1,4 @@
-"""Stage 7: confidence from observable signals, then calibrated (ADR 0006). Pure.
+"""Stage 7: confidence from observable signals, then calibrated. Pure.
 
 The weights below are a starting point, not truth: `fit_calibration` maps the raw score to the
 share of lines that were really right on the dev split, so "0.9" means about 90% correct.
@@ -13,7 +13,7 @@ from poagent.models import ConfidenceSignals
 
 _WEIGHTS = {"verified": 0.3, "match": 0.4, "agree": 0.3}
 _UNSURE_AGREEMENT = 0.9  # one pass only: no disagreement seen, but no confirmation either
-_UNVERIFIED_CAP = 0.6  # SPEC stage 7: all fields verified is required for more than 0.8
+_UNVERIFIED_CAP = 0.6  # all fields verified is required to score above 0.8
 _DISAGREEMENT_CAP = (
     0.6  # two independent passes disagree: at least one is wrong (a rule, not fitted)
 )

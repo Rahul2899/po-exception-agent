@@ -63,7 +63,6 @@ def main_export() -> None:
                 det: dict[str, Any] = client.get(f"/api/documents/{doc_id}").json()
                 doc_dir = PUBLIC_SEED / "docs" / doc_id
 
-                # Export attachment file if present
                 if det.get("attachment_url"):
                     file_resp = client.get(det["attachment_url"])
                     if file_resp.status_code == 200:
@@ -73,7 +72,6 @@ def main_export() -> None:
                         (doc_dir / out_name).write_bytes(file_resp.content)
                         det["attachment_url"] = f"/seed/docs/{doc_id}/{out_name}"
 
-                # Export rendered PDF/scan page PNGs
                 for pg in det.get("pages", []):
                     pg_num = pg["page"]
                     img_resp = client.get(pg["image_url"])
@@ -100,7 +98,6 @@ def main_export() -> None:
                 fname = s["filename"]
                 if f_resp.status_code == 200:
                     (PUBLIC_SEED / "samples" / f"{sid}-{fname}").write_bytes(f_resp.content)
-                # Capture the submitted sample result so sample submits match 1:1 on edge.
                 sub_resp = client.post(
                     f"/api/samples/{sid}/submit", headers={main.CLIENT_HEADER: "web"}
                 )
@@ -142,7 +139,6 @@ def main_export() -> None:
         "eval_report_md": eval_report,
         "unseen_report_md": unseen_report,
     }
-    # Write seed JSON as a TypeScript/JSON module imported by the Worker (zero runtime file I/O)
     seed_file = SEED_DIR / "seed.json"
     seed_file.write_text(json.dumps(bundle, separators=(",", ":")), encoding="utf-8")
     size_kb = seed_file.stat().st_size / 1024

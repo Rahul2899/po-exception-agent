@@ -59,7 +59,6 @@ def route_and_reasons(run: Any) -> tuple[Route, list[str]]:
     return run.decision.route, [r for d in run.decision.line_decisions for r in d.reasons]
 
 
-# ---- H1: a missing second pass cannot auto-accept ------------------------------------------
 def test_h1_second_pass_failure_blocks_auto_accept(ctx: pipeline.RunContext) -> None:
     class SecondFails(Echo):
         def complete(self, model: str, *args: Any, **kwargs: Any) -> LLMReply:
@@ -81,7 +80,6 @@ def test_h1_the_rule_extractor_is_one_pass_by_design(ctx: pipeline.RunContext) -
     assert run.decision.route is Route.AUTO_ACCEPT
 
 
-# ---- H2: every API error becomes an LLMError -------------------------------------------------
 @pytest.mark.parametrize(
     ("error", "status"),
     [
@@ -123,7 +121,6 @@ def _cfg(tmp_path: Path) -> Config:
     return CFG.model_copy(update={"llm": llm})
 
 
-# ---- H3: an uploaded image is read by OCR, never silently ignored ---------------------------
 def test_h3_png_attachment_is_read_by_ocr(tmp_path: Path) -> None:
     import pdfplumber
 
@@ -143,7 +140,6 @@ def test_h3_unreadable_image_is_flagged_not_ok(tmp_path: Path) -> None:
     assert ingest_case(tmp_path, CFG).attachment_unreadable
 
 
-# ---- H4: a numeric date beats a stray month word --------------------------------------------
 def _date(raw: str) -> Any:
     return parse_date(raw, po_date=date(2027, 3, 1), locale="dmy", kw_weekday="friday")
 
@@ -164,7 +160,6 @@ def test_h4_numeric_date_first(raw: str, value: date, flags: list[str]) -> None:
     assert (found.value, found.flags) == (value, flags)
 
 
-# ---- M1: a currency written in the price text is read ---------------------------------------
 @pytest.mark.parametrize(
     ("price", "code"),
     [
@@ -185,7 +180,6 @@ def test_m1_foreign_currency_and_unknown_currency_cannot_auto_accept() -> None:
     assert unknown.route is Route.BUYER_REVIEW and "currency" in unknown.reasons[0].lower()
 
 
-# ---- M2: a bare short number is not evidence -------------------------------------------------
 def _quantity_extract(value: str, quote: str) -> ConfirmationExtract:
     empty = ExtractedField(value=None, evidence=None)
     row = make_line(quantity=value).model_copy(
@@ -223,7 +217,6 @@ def test_m2_the_old_rule_verified_the_probe() -> None:
     assert old.lines[0].quantity.evidence.verified  # type: ignore[union-attr]
 
 
-# ---- M3: PO number and supplier identity ----------------------------------------------------
 G02_EMAIL = (G02 / "email.txt").read_text()
 
 
@@ -292,7 +285,6 @@ def test_m3_an_unknown_supplier_name_is_no_evidence(ctx: pipeline.RunContext, na
     )
 
 
-# ---- L4, L6 ------------------------------------------------------------------------------
 def test_l4_review_mode_alone_gives_a_reason() -> None:
     d = decide(line(), profile=None)
     assert d.route is Route.BUYER_REVIEW
@@ -306,7 +298,6 @@ def test_l6_a_po_line_nobody_confirmed_has_confidence_zero() -> None:
     assert d.exceptions == [ExceptionType.UNMATCHED_LINE] and d.confidence == 0.0
 
 
-# ---- M6: only eval code reads truth ------------------------------------------------------
 def test_m6_export_lives_in_eval_and_nothing_else_outside_reads_truth() -> None:
     src = BASE / "src" / "poagent"
     assert (src / "eval" / "export.py").is_file()
@@ -314,7 +305,6 @@ def test_m6_export_lives_in_eval_and_nothing_else_outside_reads_truth() -> None:
     assert [p.name for p in outside if "load_truth" in p.read_text()] == []
 
 
-# ---- L9: the spend ledger and Retry-After -------------------------------------------------------
 def test_l9_concurrent_spend_is_not_lost(tmp_path: Path) -> None:
     client = make(_cfg(tmp_path), FakeOpenAI())
     threads = [
@@ -350,7 +340,6 @@ def test_l9_retry_after_is_clamped(tmp_path: Path, header: str, wait: float) -> 
     assert sleeps == [wait]
 
 
-# ---- CLI --------------------------------------------------------------------------------------
 runner = CliRunner()
 
 

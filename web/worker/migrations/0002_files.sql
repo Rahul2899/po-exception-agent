@@ -1,4 +1,4 @@
--- Per-visitor uploaded attachment storage (size-capped <= 2 MB, cleaned up with 24h session TTL).
+-- Uploaded attachments per visitor (<= 2 MB, pruned with 24h session TTL).
 
 CREATE TABLE IF NOT EXISTS session_files (
   sid TEXT NOT NULL,

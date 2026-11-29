@@ -33,7 +33,6 @@ async function importHmacKey(secret: string): Promise<CryptoKey> {
 }
 
 function signingSecret(env: WorkerEnv): string {
-  // Production uses encrypted Worker secret SESSION_SECRET; local dev falls back to an ephemeral dev key.
   return env.SESSION_SECRET || "local-dev-plumbline-session-secret-not-for-prod";
 }
 
@@ -43,7 +42,7 @@ export async function signSessionId(sid: string, secret: string): Promise<string
   return `${sid}.${toBase64Url(new Uint8Array(sig))}`;
 }
 
-/** Verify HMAC-SHA256 session token using constant-time Web Crypto verify. */
+/** Verify an HMAC-SHA256 signed session token. */
 export async function verifySessionToken(token: string, secret: string): Promise<string | null> {
   const dot = token.indexOf(".");
   if (dot <= 0) return null;
@@ -72,10 +71,7 @@ export interface SessionContext {
   setCookieHeader: string | null;
 }
 
-/**
- * Resolve or mint an isolated per-visitor signed session cookie.
- * Keeps every visitor's approvals, custom POs, and uploads completely isolated in D1.
- */
+/** Resolve or mint a per-visitor signed session cookie. */
 export async function resolveSession(
   request: Request,
   env: WorkerEnv,
@@ -103,14 +99,12 @@ export async function resolveSession(
   const secure = new URL(request.url).protocol === "https:" ? "; Secure" : "";
   const setCookieHeader = `${COOKIE_NAME}=${signed}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${SESSION_TTL_SECONDS}${secure}`;
 
-  // Ensure row exists immediately so first write in this request satisfies FK constraints.
   await env.DB.prepare(
     "INSERT OR IGNORE INTO sessions (sid, created_at, last_seen_at, feed_running) VALUES (?, ?, ?, 0)",
   )
     .bind(sid, now, now)
     .run();
 
-  // Background prune of expired visitor sessions (> 24h old) to keep Free D1 clean.
   const cutoff = new Date(Date.now() - SESSION_TTL_SECONDS * 1000).toISOString();
   ctx.waitUntil(
     env.DB.prepare("DELETE FROM sessions WHERE last_seen_at < ?").bind(cutoff).run().catch(() => {}),

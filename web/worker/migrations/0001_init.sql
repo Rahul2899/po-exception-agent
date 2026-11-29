@@ -1,6 +1,4 @@
--- Per-visitor isolated demo state on Cloudflare D1 (SQLite).
--- Base 25 docs and 429 orders come from the real Python pipeline export;
--- D1 stores only per-session mutations, custom orders, uploads, and audit entries.
+-- Per-visitor demo state on Cloudflare D1 (mutations, custom orders, uploads, audit).
 
 CREATE TABLE IF NOT EXISTS sessions (
   sid TEXT PRIMARY KEY,

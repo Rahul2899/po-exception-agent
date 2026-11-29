@@ -13,7 +13,7 @@ const isRate = (v: unknown): v is Rate => typeof v === "object" && v !== null &&
 const fmtRate = (r: Rate) => `${int(r.k)} of ${int(r.n)} (${pct(r.rate)})`;
 const fmtLatency = (ms: number) => (ms >= 1000 ? `${(ms / 1000).toFixed(1)} s` : `${Math.round(ms)} ms`);
 
-/** Counts-first card: leads with exact counts (e.g. "1 of 1,139") so 0% or 100% never hides sample size. */
+/** Metric card that leads with exact counts (e.g. "1 of 1,139"). */
 function CountCard({ label, meaning, rate, note }: { label: string; meaning: string; rate: Rate; note?: string }) {
   return (
     <div className="-mb-px -mr-px flex flex-col gap-1 border-b border-r border-line p-4 sm:p-5">
@@ -30,7 +30,7 @@ function CountCard({ label, meaning, rate, note }: { label: string; meaning: str
   );
 }
 
-/** Real OpenRouter LLM evaluation on unseen free-form emails where template regexes fail. */
+/** OpenRouter LLM evaluation on unseen free-form emails. */
 function UnseenLlmSection({ report, reportUrl }: { report: UnseenReport; reportUrl?: string | null }) {
   return (
     <section className="mt-6">
@@ -107,7 +107,7 @@ function UnseenLlmSection({ report, reportUrl }: { report: UnseenReport; reportU
   );
 }
 
-/** Honest weak spots from the held-out report, shown right on the main screen. */
+/** Held-out weak spots and missed targets. */
 function WeaknessesPanel({ weaknesses, missed, worstMiss }: { weaknesses?: Weaknesses; missed: MissedTarget[]; worstMiss?: string | null }) {
   const scanClean = weaknesses?.scan_clean_route;
   const scanOcr = weaknesses?.scan_route;
@@ -164,7 +164,7 @@ const TALLY = [
   { key: "missed", label: "Missed", dot: "bg-warn", tip: "Target not reached." },
 ] as const;
 
-/** Honest evaluation screen: live LLMs on unseen prose, deterministic pipeline benchmark, real misses, and limits. */
+/** Evaluation page: unseen LLM results, held-out benchmark, misses, and limits. */
 export default function QualityPage() {
   const { data, error, reload } = useResource(api.quality, "quality");
   const video = useVideoFiles();
