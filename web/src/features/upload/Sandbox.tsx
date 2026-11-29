@@ -273,7 +273,7 @@ export function Sandbox({
           <button type="button" onClick={() => fileInput.current?.click()} className="ml-auto inline-flex h-7 items-center gap-1.5 rounded-md border border-line bg-canvas px-2.5 text-xs font-medium text-ink-2 hover:border-line-strong hover:text-ink">
             <FileUp className="size-3.5" /> Attach PDF / scan
           </button>
-          <input ref={fileInput} type="file" multiple accept=".pdf,.png,.jpg,.jpeg,.eml,.txt" className="sr-only" onChange={(e) => { setFiles((prev) => [...prev, ...(e.target.files ?? [])]); e.target.value = ""; }} />
+          <input ref={fileInput} type="file" multiple accept=".pdf,.png,.jpg,.jpeg,.eml,.txt" className="sr-only" onChange={(e) => { const picked = Array.from(e.target.files ?? []); if (picked.length) setFiles((prev) => [...prev, ...picked]); e.target.value = ""; }} />
         </div>
         <div className="mb-3 flex flex-wrap gap-1.5">
           {PRESETS.map((p) => (
